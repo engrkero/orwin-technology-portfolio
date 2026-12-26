@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Your enquiry was received — Orwin Technology Ltd</title>
+<style>
+  @media only screen and (max-width:620px){
+    .email-wrap{width:100%!important}
+    .email-pad{padding-left:22px!important;padding-right:22px!important}
+    .field-label,.field-value{display:block!important;width:100%!important}
+    .field-label{padding-bottom:2px!important}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#F1F5F9;font-family:Arial,Helvetica,sans-serif;color:#0B172A;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Thank you, {{from_name}} — your {{project_type}} enquiry was received. Here is your copy and what happens next.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#F1F5F9;padding:28px 12px;">
+  <tr><td align="center">
+    <table role="presentation" class="email-wrap" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:100%;background-color:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;overflow:hidden;">
+      <!-- Header -->
+      <tr><td class="email-pad" style="background-color:#0B172A;padding:28px 36px;">
+        <img src="https://orwin-technology-portfolio.onrender.com/assets/logo.svg" alt="Orwin Technology Ltd" width="220" style="display:block;width:220px;max-width:100%;height:auto;border:0;color:#FFFFFF;font-size:20px;font-weight:bold;">
+        <p style="margin:14px 0 0;color:#CBD5E1;font-size:13px;letter-spacing:2px;text-transform:uppercase;">ICT &middot; Software &middot; Web &middot; UI/UX &middot; Graphics</p>
+      </td></tr>
+      <tr><td style="height:4px;background-color:#C8A24A;font-size:0;line-height:0;">&nbsp;</td></tr>
+      <!-- Body -->
+      <tr><td class="email-pad" style="padding:34px 36px 8px;">
+        <p style="margin:0 0 8px;color:#007A52;font-size:13px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;">Enquiry received &#10003;</p>
+        <h1 style="margin:0 0 14px;font-size:27px;line-height:1.2;color:#0B172A;">Thank you, {{from_name}}.</h1>
+        <p style="margin:0 0 16px;font-size:16px;line-height:1.65;color:#334155;">Your message has reached <strong style="color:#0B172A;">Onen Keren Godwin</strong> at <strong style="color:#0B172A;">Orwin Technology Ltd</strong>. This email is your confirmation copy &mdash; please keep it for your records.</p>
+        <p style="margin:0 0 24px;font-size:16px;line-height:1.65;color:#334155;">I read every enquiry myself. Expect a reply at <strong style="color:#0B172A;">{{from_email}}</strong> with plain words: what I understood, what it will take, and the exact price arithmetic before anything starts. No hidden fees, no inflated talk.</p>
+      </td></tr>
+      <tr><td class="email-pad" style="padding:0 36px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #E2E8F0;border-radius:14px;background-color:#F8FAFC;">
+          <tr>
+            <td class="field-label" width="150" style="padding:14px 18px 6px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Project type</td>
+            <td class="field-value" style="padding:14px 18px 6px;font-size:16px;font-weight:bold;color:#0B172A;">{{project_type}}</td>
+          </tr>
+          <tr>
+            <td class="field-label" width="150" style="padding:6px 18px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Your email</td>
+            <td class="field-value" style="padding:6px 18px;font-size:16px;color:#0B172A;">{{from_email}}</td>
+          </tr>
+          <tr>
+            <td class="field-label" width="150" style="padding:6px 18px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Phone / WhatsApp</td>
+            <td class="field-value" style="padding:6px 18px;font-size:16px;color:#0B172A;">{{phone}}</td>
+          </tr>
+          <tr>
+            <td class="field-label" width="150" style="padding:6px 18px 14px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Submitted</td>
+            <td class="field-value" style="padding:6px 18px 14px;font-size:16px;color:#0B172A;">{{submitted_at}}</td>
+          </tr>
+        </table>
+      </td></tr>
+      <tr><td class="email-pad" style="padding:24px 36px 0;">
+        <p style="margin:0 0 8px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Your message</p>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+          <tr><td style="border-left:4px solid #00B67A;background-color:#F8FAFC;border-radius:0 12px 12px 0;padding:18px 20px;font-size:16px;line-height:1.65;color:#0B172A;white-space:pre-wrap;">{{message}}</td></tr>
+        </table>
+      </td></tr>
+      <tr><td class="email-pad" style="padding:28px 36px 0;">
+        <h2 style="margin:0 0 14px;font-size:19px;color:#0B172A;">What happens next</h2>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+          <tr>
+            <td width="42" valign="top" style="padding:0 12px 14px 0;"><span style="display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background-color:#00B67A;color:#FFFFFF;font-weight:bold;">1</span></td>
+            <td style="padding:0 0 14px;font-size:15px;line-height:1.6;color:#334155;"><strong style="color:#0B172A;">Talk plainly.</strong> I restate your project back to you until we agree on exactly what is being built &mdash; and what is not.</td>
+          </tr>
+          <tr>
+            <td width="42" valign="top" style="padding:0 12px 14px 0;"><span style="display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background-color:#00B67A;color:#FFFFFF;font-weight:bold;">2</span></td>
+            <td style="padding:0 0 14px;font-size:15px;line-height:1.6;color:#334155;"><strong style="color:#0B172A;">Price exactly.</strong> One clear price with the full arithmetic shown before we start.</td>
+          </tr>
+          <tr>
+            <td width="42" valign="top" style="padding:0 12px 0 0;"><span style="display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background-color:#00B67A;color:#FFFFFF;font-weight:bold;">3</span></td>
+            <td style="padding:0;font-size:15px;line-height:1.6;color:#334155;"><strong style="color:#0B172A;">Design first, then build.</strong> You see the screens at phone width before code is written, and done means shown.</td>
+          </tr>
+        </table>
+      </td></tr>
+      <tr><td class="email-pad" align="center" style="padding:30px 36px 36px;">
+        <a href="https://wa.me/2349015183471?text=Hello%20Keren%2C%20I%20just%20sent%20the%20project%20form%20on%20your%20website." style="display:inline-block;background-color:#0B172A;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:bold;padding:15px 34px;border-radius:999px;">Continue on WhatsApp</a>
+        <p style="margin:16px 0 0;font-size:14px;line-height:1.6;color:#475569;">Need to add something? Reply to this email or message <a href="tel:+2349015183471" style="color:#007A52;">0901 518 3471</a>.<br>Sent from <a href="{{website}}" style="color:#007A52;">{{website}}</a></p>
+      </td></tr>
+      <!-- Footer -->
+      <tr><td class="email-pad" style="background-color:#060D1C;padding:26px 36px;">
+        <p style="margin:0 0 6px;color:#FFFFFF;font-size:16px;font-weight:bold;">Onen Keren Godwin</p>
+        <p style="margin:0 0 12px;color:#CBD5E1;font-size:14px;line-height:1.6;">Founder, Orwin Technology Ltd &middot; Calabar, Cross River State, Nigeria<br>We build software that works.</p>
+        <p style="margin:0 0 14px;font-size:14px;">
+          <a href="tel:+2349015183471" style="color:#7EE2BC;text-decoration:none;">0901 518 3471</a>
+          <span style="color:#475569;">&nbsp;|&nbsp;</span>
+          <a href="mailto:kerenonen4@gmail.com" style="color:#7EE2BC;text-decoration:none;">kerenonen4@gmail.com</a>
+          <span style="color:#475569;">&nbsp;|&nbsp;</span>
+          <a href="https://orwin-technology-portfolio.onrender.com" style="color:#7EE2BC;text-decoration:none;">Portfolio website</a>
+        </p>
+        <p style="margin:0;font-size:12px;line-height:1.6;color:#94A3B8;">You received this confirmation because this email address was entered in the contact form on the Orwin Technology Ltd website. If that was not you, please ignore this email &mdash; no account was created and nothing further will be sent.</p>
+      </td></tr>
+    </table>
+  </td></tr>
+</table>
+</body>
+</html>

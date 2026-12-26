@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>New project enquiry — Orwin Technology Ltd</title>
+<style>
+  @media only screen and (max-width:620px){
+    .email-wrap{width:100%!important}
+    .email-pad{padding-left:22px!important;padding-right:22px!important}
+    .field-label,.field-value{display:block!important;width:100%!important}
+    .field-label{padding-bottom:2px!important}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#F1F5F9;font-family:Arial,Helvetica,sans-serif;color:#0B172A;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">New {{project_type}} enquiry from {{from_name}} via the Orwin Technology Ltd website.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#F1F5F9;padding:28px 12px;">
+  <tr><td align="center">
+    <table role="presentation" class="email-wrap" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:100%;background-color:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;overflow:hidden;">
+      <!-- Header -->
+      <tr><td class="email-pad" style="background-color:#0B172A;padding:28px 36px;">
+        <img src="https://orwin-technology-portfolio.onrender.com/assets/logo.svg" alt="Orwin Technology Ltd" width="220" style="display:block;width:220px;max-width:100%;height:auto;border:0;color:#FFFFFF;font-size:20px;font-weight:bold;">
+        <p style="margin:14px 0 0;color:#CBD5E1;font-size:13px;letter-spacing:2px;text-transform:uppercase;">ICT &middot; Software &middot; Web &middot; UI/UX &middot; Graphics</p>
+      </td></tr>
+      <tr><td style="height:4px;background-color:#C8A24A;font-size:0;line-height:0;">&nbsp;</td></tr>
+      <!-- Body -->
+      <tr><td class="email-pad" style="padding:34px 36px 8px;">
+        <p style="margin:0 0 8px;color:#007A52;font-size:13px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;">New project enquiry</p>
+        <h1 style="margin:0 0 14px;font-size:27px;line-height:1.2;color:#0B172A;">{{from_name}} wants to build something.</h1>
+        <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:#334155;">A visitor just sent the contact form on your portfolio website. Their details and message are below &mdash; reply to this email and it goes straight to them.</p>
+      </td></tr>
+      <tr><td class="email-pad" style="padding:0 36px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #E2E8F0;border-radius:14px;background-color:#F8FAFC;">
+          <tr>
+            <td class="field-label" width="150" style="padding:14px 18px 6px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Name</td>
+            <td class="field-value" style="padding:14px 18px 6px;font-size:16px;font-weight:bold;color:#0B172A;">{{from_name}}</td>
+          </tr>
+          <tr>
+            <td class="field-label" width="150" style="padding:6px 18px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Email</td>
+            <td class="field-value" style="padding:6px 18px;font-size:16px;"><a href="mailto:{{from_email}}" style="color:#007A52;text-decoration:underline;">{{from_email}}</a></td>
+          </tr>
+          <tr>
+            <td class="field-label" width="150" style="padding:6px 18px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Phone / WhatsApp</td>
+            <td class="field-value" style="padding:6px 18px;font-size:16px;color:#0B172A;">{{phone}}</td>
+          </tr>
+          <tr>
+            <td class="field-label" width="150" style="padding:6px 18px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Project type</td>
+            <td class="field-value" style="padding:6px 18px;font-size:16px;color:#0B172A;">{{project_type}}</td>
+          </tr>
+          <tr>
+            <td class="field-label" width="150" style="padding:6px 18px 14px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Submitted</td>
+            <td class="field-value" style="padding:6px 18px 14px;font-size:16px;color:#0B172A;">{{submitted_at}}</td>
+          </tr>
+        </table>
+      </td></tr>
+      <tr><td class="email-pad" style="padding:24px 36px 0;">
+        <p style="margin:0 0 8px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#475569;">Their message</p>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+          <tr><td style="border-left:4px solid #00B67A;background-color:#F8FAFC;border-radius:0 12px 12px 0;padding:18px 20px;font-size:16px;line-height:1.65;color:#0B172A;white-space:pre-wrap;">{{message}}</td></tr>
+        </table>
+      </td></tr>
+      <tr><td class="email-pad" align="center" style="padding:30px 36px 36px;">
+        <a href="mailto:{{reply_to}}?subject=Re%3A%20Your%20project%20enquiry%20%E2%80%94%20Orwin%20Technology%20Ltd" style="display:inline-block;background-color:#0B172A;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:bold;padding:15px 34px;border-radius:999px;">Reply to {{from_name}}</a>
+        <p style="margin:16px 0 0;font-size:14px;color:#475569;">Sent from <a href="{{website}}" style="color:#007A52;">{{website}}</a></p>
+      </td></tr>
+      <!-- Footer -->
+      <tr><td class="email-pad" style="background-color:#060D1C;padding:26px 36px;">
+        <p style="margin:0 0 6px;color:#FFFFFF;font-size:16px;font-weight:bold;">Orwin Technology Ltd</p>
+        <p style="margin:0 0 12px;color:#CBD5E1;font-size:14px;line-height:1.6;">We build software that works.<br>Onen Keren Godwin &middot; Calabar, Cross River State, Nigeria</p>
+        <p style="margin:0;font-size:14px;">
+          <a href="tel:+2349015183471" style="color:#7EE2BC;text-decoration:none;">0901 518 3471</a>
+          <span style="color:#475569;">&nbsp;|&nbsp;</span>
+          <a href="mailto:kerenonen4@gmail.com" style="color:#7EE2BC;text-decoration:none;">kerenonen4@gmail.com</a>
+          <span style="color:#475569;">&nbsp;|&nbsp;</span>
+          <a href="https://orwin-technology-portfolio.onrender.com" style="color:#7EE2BC;text-decoration:none;">Portfolio website</a>
+        </p>
+      </td></tr>
+    </table>
+  </td></tr>
+</table>
+</body>
+</html>
