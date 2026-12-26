@@ -8,7 +8,7 @@
 
 **ICT · Software · Web · UI/UX · Graphics**
 
-[![Live Site](https://img.shields.io/badge/Live-orwin--technology--portfolio.onrender.com-00B67A?style=for-the-badge)](https://orwin-technology-portfolio.onrender.com)
+[![Live Site](https://img.shields.io/badge/Live-rivug.store-00B67A?style=for-the-badge)](https://rivug.store/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0901_518_3471-0B172A?style=for-the-badge)](https://wa.me/2349015183471)
 [![Calabar](https://img.shields.io/badge/Calabar-Cross_River,_Nigeria-C8A24A?style=for-the-badge)](#about)
 

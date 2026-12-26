@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://orwin-technology-portfolio.onrender.com/sitemap.xml
+Sitemap: https://rivug.store/sitemap.xml
