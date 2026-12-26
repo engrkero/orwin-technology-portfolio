@@ -21,10 +21,13 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="bg-orbit" id="bgOrbit" aria-hidden="true"><span></span><span></span><i></i></div>
 <header class="site-header" id="top">
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="Orwin Technology Ltd — home"><img src="assets/logo.svg" alt="Orwin Technology Ltd" width="220" height="52"></a>
-    <nav class="main-nav" aria-label="Main">
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <span class="nav-pill" id="navPill" aria-hidden="true"></span>
       <a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a>
     </nav>
     <div class="header-cta">
@@ -39,17 +42,19 @@
 
 <main id="main">
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="hero">
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+  <div class="hero-orbit" aria-hidden="true"><span class="orbit-ring orbit-ring-a"></span><span class="orbit-ring orbit-ring-b"></span><span class="orbit-slash"></span><span class="orbit-dot orbit-dot-e"></span><span class="orbit-dot orbit-dot-b"></span></div>
   <div class="wrap hero-grid">
-    <div class="hero-copy reveal">
-      <p class="eyebrow"><span class="dot dot-e"></span><span class="dot dot-b"></span> ICT · Software · Web · UI/UX · Graphics</p>
-      <h1>We build software<br>that <em>works.</em></h1>
-      <p class="lead">I am <strong>Onen Keren Godwin</strong> — software and web developer, UI/UX and graphics designer, and a crypto-aware builder in Calabar, Nigeria. Through <strong>Orwin Technology Ltd</strong> I design and build complete products: the interface people touch, the system behind it, and the brand around it.</p>
-      <div class="hero-actions">
+    <div class="hero-copy">
+      <p class="eyebrow hero-item" style="--d:0"><span class="dot dot-e"></span><span class="dot dot-b"></span> ICT · Software · Web · UI/UX · Graphics</p>
+      <h1 class="hero-item" style="--d:1">We build software<br>that <em>works.</em></h1>
+      <p class="lead hero-item" style="--d:2">I am <strong>Onen Keren Godwin</strong> — software and web developer, UI/UX and graphics designer, and a crypto-aware builder in Calabar, Nigeria. Through <strong>Orwin Technology Ltd</strong> I design and build complete products: the interface people touch, the system behind it, and the brand around it.</p>
+      <div class="hero-actions hero-item" style="--d:3">
         <a class="btn btn-primary" href="https://wa.me/2349015183471?text=Hello%20Keren%2C%20I%20want%20to%20discuss%20a%20project%20with%20Orwin%20Technology%20Ltd." target="_blank" rel="noopener">Chat on WhatsApp</a>
         <a class="btn btn-ghost" href="#work">See the work</a>
       </div>
-      <ul class="hero-points">
+      <ul class="hero-points hero-item" style="--d:4">
         <li>Plain words, exact prices, honest timelines</li>
         <li>Design and code from one builder — nothing lost between hands</li>
         <li>Responsive first: every screen checked on real phone widths</li>
@@ -96,7 +101,8 @@
     <p class="eyebrow reveal">Selected work</p>
     <h2 class="reveal">Built, shipped, and in use</h2>
     <p class="section-lead reveal">Real products, described exactly as they are. Tap any project for the full story.</p>
-    <div class="filters reveal" role="group" aria-label="Filter projects">
+    <div class="filters reveal" id="filters" role="group" aria-label="Filter projects">
+      <span class="chip-pill" id="chipPill" aria-hidden="true"></span>
       <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
       <button class="chip" data-filter="platform" aria-pressed="false">Platforms</button>
       <button class="chip" data-filter="brand" aria-pressed="false">Brand &amp; design</button>
@@ -189,25 +195,42 @@
     <div class="reveal">
       <p class="eyebrow">Contact</p>
       <h2>Tell me what<br>you want to build.</h2>
-      <p class="section-lead">Fill the form and it opens WhatsApp or your email with the message ready — no account, no waiting on a server.</p>
+      <p class="section-lead">Send the form and it lands in my Gmail at once, with a confirmation email back to you. Prefer chat? WhatsApp and email buttons are right below the form.</p>
       <ul class="contact-list">
         <li><span>WhatsApp / Call</span><a href="tel:+2349015183471">0901 518 3471</a></li>
         <li><span>Email</span><a href="mailto:kerenonen4@gmail.com">kerenonen4@gmail.com</a></li>
         <li><span>Location</span><strong>Calabar, Cross River State, Nigeria</strong></li>
       </ul>
     </div>
-    <form class="contact-form reveal" id="contactForm" novalidate>
-      <label>Your name<input name="name" autocomplete="name" required placeholder="e.g. Adaeze Okafor"></label>
-      <label>Project type
-        <select name="type">
-          <option>Software / web application</option><option>Website</option><option>UI/UX design</option><option>Logo / branding / graphics</option><option>ICT / API integration</option><option>Something else</option>
-        </select></label>
-      <label>What do you want to build?<textarea name="message" rows="5" required placeholder="Describe the product, who will use it, and anything it must connect to (payments, identity, messaging…)."></textarea></label>
-      <p class="form-error" id="formError" role="alert" hidden></p>
-      <div class="form-actions">
-        <button class="btn btn-primary" type="submit" data-channel="whatsapp">Send via WhatsApp</button>
-        <button class="btn btn-ghost" type="submit" data-channel="email">Send via email</button>
+    <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/kerenonen4@gmail.com" method="POST">
+      <div class="form-row">
+        <label>Your name<input name="name" autocomplete="name" required placeholder="e.g. Adaeze Okafor"></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com" aria-describedby="emailHint"></label>
       </div>
+      <p class="field-note" id="emailHint">Your confirmation email goes to this address, and I reply to it directly.</p>
+      <div class="form-row">
+        <label><span>Phone / WhatsApp <span class="optional">(optional)</span></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 0803 000 0000"></label>
+        <label>Project type
+          <select name="type">
+            <option>Software / web application</option><option>Website</option><option>UI/UX design</option><option>Logo / branding / graphics</option><option>ICT / API integration</option><option>Something else</option>
+          </select></label>
+      </div>
+      <label>What do you want to build?<textarea name="message" rows="5" required placeholder="Describe the product, who will use it, and anything it must connect to (payments, identity, messaging…)."></textarea></label>
+      <input type="hidden" name="_subject" value="New project enquiry — Orwin Technologies">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://orwin-technology-portfolio.onrender.com/thank-you.html">
+      <input type="hidden" name="_autoresponse" value="Hello, thank you for your enquiry to Orwin Technologies. Your message has been received, and a copy of what you sent is included below for your records. I will reply to this email address as soon as I can. If your project is urgent, reach me faster on WhatsApp or call: 0901 518 3471. Email: kerenonen4@gmail.com. Location: Calabar, Cross River State, Nigeria. Orwin Technologies — We build software that works.">
+      <div class="hp" aria-hidden="true"><label>Leave this field empty<input name="_honey" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <p class="form-error" id="formError" role="alert" hidden></p>
+      <p class="form-status" id="formStatus" role="status" aria-live="polite" hidden></p>
+      <div class="form-actions">
+        <button class="btn btn-primary" type="submit" id="sendBtn">Send enquiry</button>
+      </div>
+      <div class="form-actions form-fallback">
+        <button class="btn btn-ghost" type="button" data-fallback="whatsapp">Send via WhatsApp</button>
+        <button class="btn btn-ghost" type="button" data-fallback="email">Send via email</button>
+      </div>
+      <p class="field-note">Send enquiry emails me directly; you get a confirmation copy by email, and a quick security check may appear before sending. The WhatsApp and email buttons open your own apps instead.</p>
     </form>
   </div>
 </section>
@@ -222,6 +245,7 @@
   </div>
 </footer>
 
+<button class="back-top" id="backTop" type="button" aria-label="Back to top" hidden><span aria-hidden="true">↑</span></button>
 <div class="modal-backdrop" id="modalBackdrop" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <button class="modal-close" id="modalClose" aria-label="Close project details">×</button>
