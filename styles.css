@@ -350,3 +350,23 @@ main,footer{position:relative;z-index:1}
 .thankyou p{color:var(--slate);line-height:1.6}
 .thankyou-meta{font-size:.9rem}
 .thankyou-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+
+/* ===== KGSC borrowings, toned down: particles, stats, WhatsApp float ===== */
+.hero-particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
+.hero .wrap,.hero .ticker{position:relative;z-index:1}
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:26px 0}
+.stat{text-align:center;padding:14px 8px;border-radius:18px;background:linear-gradient(180deg,#fff,var(--mist));border:1px solid var(--line)}
+.stat-num{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:2.15rem;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat-num::after{content:"";display:block;width:34px;height:3px;margin:10px auto 0;border-radius:99px;background:linear-gradient(90deg,var(--emerald),var(--gold))}
+.stat span{display:block;margin-top:8px;color:var(--slate);font-weight:650;font-size:.9rem;line-height:1.35}
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:89;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#128C4B;color:#fff;box-shadow:0 14px 32px rgba(18,140,75,.35);transition:transform .2s var(--ease),box-shadow .2s}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 0 rgba(0,182,122,.45);animation:waPulse 2.6s ease-out infinite;pointer-events:none}
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(0,182,122,.45)}70%{box-shadow:0 0 0 16px rgba(0,182,122,0)}100%{box-shadow:0 0 0 0 rgba(0,182,122,0)}}
+.wa-float:hover{transform:translateY(-2px) scale(1.04)}
+.wa-float:active{transform:scale(.95)}
+.wa-float:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.back-top{bottom:calc(84px + env(safe-area-inset-bottom))}
+body.modal-open .wa-float,body.modal-open .back-top{opacity:0;pointer-events:none;transform:translateY(16px) scale(.9)}
+@media (max-width:640px){.stats-grid{grid-template-columns:repeat(2,1fr);padding:18px 0}.stat-num{font-size:1.8rem}.wa-float{width:54px;height:54px;right:14px}}
+@media (prefers-reduced-motion:reduce){.hero-particles{display:none}.wa-float::after{animation:none}.wa-float{transition:none}}
