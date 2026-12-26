@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Inter,Arial,sans-serif">
+<rect width="900" height="560" fill="#0B172A"/>
+<text x="450" y="60" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">Phase 0 — software proof first</text>
+<text x="450" y="94" text-anchor="middle" font-size="16" fill="#B7E8D4">No hardware bought · no fake device photo · prototype labelled honestly</text>
+<g font-size="17" font-weight="700" fill="#0B172A" text-anchor="middle">
+<rect x="70" y="170" width="220" height="170" rx="18" fill="#fff"/>
+<text x="180" y="225">1 · Protocol</text><text x="180" y="258" font-size="14" font-weight="400" fill="#475569">rotating identity,</text><text x="180" y="280" font-size="14" font-weight="400" fill="#475569">owner-only decode</text>
+<rect x="340" y="170" width="220" height="170" rx="18" fill="#fff"/>
+<text x="450" y="225">2 · Two-phone test</text><text x="450" y="258" font-size="14" font-weight="400" fill="#475569">Android test build,</text><text x="450" y="280" font-size="14" font-weight="400" fill="#475569">broadcast + relay</text>
+<rect x="610" y="170" width="220" height="170" rx="18" fill="#fff"/>
+<text x="720" y="225">3 · Module next</text><text x="720" y="258" font-size="14" font-weight="400" fill="#475569">small Bluetooth board</text><text x="720" y="280" font-size="14" font-weight="400" fill="#475569">only after proof</text>
+</g>
+<g stroke="#00B67A" stroke-width="4" fill="none"><path d="M292 255 H332"/><path d="M562 255 H602"/></g>
+<g fill="#00B67A"><path d="M332 255 l-14 -8 v16 z"/><path d="M602 255 l-14 -8 v16 z"/></g>
+<text x="450" y="440" text-anchor="middle" font-size="16" fill="#fff">Lawful tracking and lock only — harmful variants rejected by design.</text>
+<text x="450" y="472" text-anchor="middle" font-size="14" fill="#94A3B8">Open-source module first, so the idea can be inspected before hardware.</text>
+</svg>

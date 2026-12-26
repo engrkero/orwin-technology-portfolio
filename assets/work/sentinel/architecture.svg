@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Inter,Arial,sans-serif">
+<rect width="900" height="560" fill="#F8FAFC"/>
+<text x="450" y="52" text-anchor="middle" font-size="30" font-weight="800" fill="#0B172A">Sentinel — how it works</text>
+<text x="450" y="84" text-anchor="middle" font-size="16" fill="#475569">Phase 0 prototype diagram · lawful tracking &amp; lock only</text>
+<g font-size="17" font-weight="700" fill="#0B172A" text-anchor="middle">
+<rect x="60" y="180" width="200" height="130" rx="18" fill="#0B172A"/>
+<text x="160" y="232" fill="#fff">Sentinel module</text><text x="160" y="262" font-size="14" font-weight="400" fill="#B7E8D4">broadcasts rotating</text><text x="160" y="284" font-size="14" font-weight="400" fill="#B7E8D4">private identity</text>
+<rect x="350" y="180" width="200" height="130" rx="18" fill="#fff" stroke="#DCE5EF" stroke-width="2"/>
+<text x="450" y="232">Nearby phones</text><text x="450" y="262" font-size="14" font-weight="400" fill="#475569">relay encrypted</text><text x="450" y="284" font-size="14" font-weight="400" fill="#475569">sightings only</text>
+<rect x="640" y="180" width="200" height="130" rx="18" fill="#fff" stroke="#00B67A" stroke-width="2"/>
+<text x="740" y="232">Owner</text><text x="740" y="262" font-size="14" font-weight="400" fill="#475569">only the owner can</text><text x="740" y="284" font-size="14" font-weight="400" fill="#475569">turn sightings into</text><text x="740" y="304" font-size="14" font-weight="400" fill="#475569">a location</text>
+</g>
+<g stroke="#00B67A" stroke-width="4" fill="none"><path d="M262 245 H342"/><path d="M552 245 H632"/></g>
+<g fill="#00B67A"><path d="M342 245 l-14 -8 v16 z"/><path d="M632 245 l-14 -8 v16 z"/></g>
+<rect x="190" y="390" width="520" height="96" rx="18" fill="#fff" stroke="#C8A24A" stroke-width="2"/>
+<text x="450" y="428" text-anchor="middle" font-size="17" font-weight="700" fill="#0B172A">Make it unsellable, prove ownership</text>
+<text x="450" y="458" text-anchor="middle" font-size="15" fill="#475569">Activation lock + shop/buyer stolen check + signed ownership record</text>
+</svg>
