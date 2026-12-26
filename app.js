@@ -67,14 +67,14 @@ stack:"Brand strategy · SVG identity · Print & document systems",
 downloads:BRAND_DOWNLOADS,downloadLabel:"Download brand pack"},
 {id:"portfolio",cat:"platform",status:"Live",
 title:"This Portfolio Website",meta:["Current work","Web"],
-summary:"The site you are reading: a fast, build-free static portfolio with an interactive project showcase, accessible modals, motion that responds as you move, and a contact form with WhatsApp/email fallback — hosted as a static site.",
+summary:"The site you are reading: a fast, build-free static portfolio with an interactive project showcase, accessible modals, motion that responds as you move, and WhatsApp-first contact — hosted as a static site.",
 slides:[
 S("assets/work/portfolio/desktop.webp","Desktop home — portrait hero, services, work"),
 S("assets/work/portfolio/hero-motion.webp","Interactive hero — orbit, glow and parallax"),
 S("assets/work/portfolio/phone.webp","Phone layout — responsive first"),
-S("assets/work/portfolio/contact-phone.webp","Contact form on phone — email, phone, project type")],
-detail:["Vanilla HTML, CSS and JavaScript — no framework, no build step, nothing to break","Interactive showcase: carousels, galleries, downloads, filter animation","Responsive from 320px phones to desktop, with reduced-motion support","Accessible modals: focus trap, Escape and backdrop close, bottom-sheet on phones","Contact form via FormSubmit with confirmation auto-reply; WhatsApp/email fallback always available","SEO and social meta, favicon and manifest from the F1 brand pack"],
-deliverables:["Static site, no build step","Interactive showcase + galleries","Motion system, reduced-motion safe","Contact form + email templates"],
+S("assets/work/portfolio/contact-phone.webp","Contact section on phone — WhatsApp-first")],
+detail:["Vanilla HTML, CSS and JavaScript — no framework, no build step, nothing to break","Interactive showcase: carousels, galleries, downloads, filter animation","Responsive from 320px phones to desktop, with reduced-motion support","Accessible modals: focus trap, Escape and backdrop close, bottom-sheet on phones","WhatsApp-first contact: one tap opens a prefilled chat, project-type quick chips included","SEO and social meta, favicon and manifest from the F1 brand pack"],
+deliverables:["Static site, no build step","Interactive showcase + galleries","Motion system, reduced-motion safe","WhatsApp contact + quick chips"],
 stack:"HTML · CSS · JavaScript · Render Static Site"},
 {id:"marketing",cat:"brand",status:"Finished",aspect:"portrait",
 title:"Marketing & Occasion Design Systems",meta:["Design system","Graphics"],
@@ -440,103 +440,6 @@ addEventListener("resize",()=>{moveNavPill();moveChipPill();onScroll()},{passive
 backTop.addEventListener("click",()=>scrollTo({top:0,behavior:reducedMotion?"auto":"smooth"}));
 requestAnimationFrame(()=>{moveNavPill();moveChipPill();onScroll()});
 setTimeout(()=>{moveNavPill();moveChipPill()},600);
-/* contact form — FormSubmit native POST primary (autoresponse needs
-   non-AJAX submit + captcha enabled), WhatsApp/email fallback */
-const contactForm=document.getElementById("contactForm");
-const sendBtn=document.getElementById("sendBtn");
-const formError=document.getElementById("formError");
-const formStatus=document.getElementById("formStatus");
-let sending=false;
-function showError(text){formStatus.hidden=true;formError.textContent=text;formError.hidden=false}
-function showStatus(text,warning){
-  formError.hidden=true;formStatus.textContent=text;
-  formStatus.classList.toggle("is-warning",!!warning);formStatus.hidden=false;
-}
-function readForm(){
-  const fd=new FormData(contactForm);
-  return{
-    name:String(fd.get("name")||"").trim(),
-    email:String(fd.get("email")||"").trim(),
-    phone:String(fd.get("phone")||"").trim(),
-    type:String(fd.get("type")||""),
-    message:String(fd.get("message")||"").trim(),
-    honeypot:String(fd.get("_honey")||"").trim()
-  };
-}
-function markInvalid(fieldName,invalid){
-  const el=contactForm.elements[fieldName];
-  if(el)el.setAttribute("aria-invalid",invalid?"true":"false");
-}
-function validate(data,requireEmail){
-  ["name","email","phone","message"].forEach(f=>markInvalid(f,false));
-  if(!data.name){markInvalid("name",true);return"Please add your name."}
-  if(requireEmail&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email)){
-    markInvalid("email",true);return"Please add a correct email address so your confirmation can reach you.";
-  }
-  if(!requireEmail&&data.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email)){
-    markInvalid("email",true);return"That email address does not look correct. Please check it, or leave it and use WhatsApp.";
-  }
-  if(data.phone&&!/^[+()\-.\s\d]{7,20}$/.test(data.phone)){
-    markInvalid("phone",true);return"That phone number does not look correct. Please check it, or leave it empty.";
-  }
-  if(!data.message){markInvalid("message",true);return"Please describe what you want to build."}
-  return"";
-}
-function sendTimestamps(){
-  try{return JSON.parse(sessionStorage.getItem("orwin-contact-sends")||"[]")}catch(e){return[]}
-}
-function rateLimited(){
-  const now=Date.now(),recent=sendTimestamps().filter(t=>now-t<10*60*1000);
-  return recent.length>=3||(recent.length&&now-recent[recent.length-1]<20000);
-}
-function recordSend(){
-  try{
-    const now=Date.now(),recent=sendTimestamps().filter(t=>now-t<10*60*1000);
-    recent.push(now);sessionStorage.setItem("orwin-contact-sends",JSON.stringify(recent));
-  }catch(e){/* sessionStorage unavailable — sending still works */}
-}
-function setSending(on){
-  sending=on;
-  contactForm.setAttribute("aria-busy",on?"true":"false");
-  contactForm.querySelectorAll("button").forEach(b=>b.disabled=on);
-  sendBtn.innerHTML=on?'<span class="spinner" aria-hidden="true"></span>Processing…':"Send enquiry";
-}
-contactForm.addEventListener("submit",e=>{
-  if(sending){e.preventDefault();return}
-  const data=readForm();
-  if(data.honeypot){e.preventDefault();showError("Your message could not be sent just now. Please use the WhatsApp or email button below.");return}
-  const problem=validate(data,true);
-  if(problem){e.preventDefault();showError(problem);return}
-  if(rateLimited()){
-    e.preventDefault();
-    showError("You have sent a few messages already. Please wait a little, or reach me faster on WhatsApp below.");
-    return;
-  }
-  /* Valid: record for rate-limit, show Processing, block duplicates,
-     then let the browser do the native FormSubmit POST. Success is
-     only shown on thank-you.html after FormSubmit redirects there —
-     never optimistically here. */
-  recordSend();
-  setSending(true);formError.hidden=true;formStatus.hidden=true;
-});
-/* WhatsApp / email fallback — opens the visitor's own apps */
-document.querySelectorAll("#contactForm [data-fallback]").forEach(btn=>btn.addEventListener("click",()=>{
-  if(sending)return;
-  const data=readForm();
-  const problem=validate(data,false);
-  if(problem){showError(problem);return}
-  formError.hidden=true;
-  const lines=["Hello Keren, my name is "+data.name+".","Project type: "+data.type];
-  if(data.email)lines.push("My email: "+data.email);
-  if(data.phone)lines.push("My phone/WhatsApp: "+data.phone);
-  lines.push("",data.message);
-  const text=lines.join("\n");
-  if(btn.dataset.fallback==="email"){
-    location.href="mailto:kerenonen4@gmail.com?subject="+encodeURIComponent("Project enquiry — "+data.type)+"&body="+encodeURIComponent(text);
-  }else{
-    window.open("https://wa.me/2349015183471?text="+encodeURIComponent(text),"_blank","noopener");
-  }
-}));
 document.getElementById("year").textContent=new Date().getFullYear();
 
 /* ===== KGSC borrowings: truthful count-up + subtle hero particles ===== */

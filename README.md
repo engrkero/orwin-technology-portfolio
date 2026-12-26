@@ -55,7 +55,7 @@ Portfolio website of **Orwin Technology Limited**, founded by **Onen Keren Godwi
 - 🖼️ Real project slideshows, galleries, tabs and downloads — nothing forged
 - 📱 Responsive first: checked at 360 / 390 / 430px and desktop
 - ♿ Accessible modals, focus trap, reduced-motion support
-- 📩 FormSubmit contact form with visitor autoresponse + WhatsApp fallback
+- 💬 WhatsApp-first contact: big prefilled chat button + project-type quick chips
 - 🔎 SEO: canonical, Open Graph, Twitter cards, sitemap, robots, JSON-LD structured data
 - ⭐ Favicon: SVG + ICO + Apple touch + app icons
 
@@ -75,66 +75,28 @@ Render Static Site · branch `main` · build command empty · publish directory 
 ```text
 index.html          page content, SEO, structured data
 styles.css          F1 brand styling + responsive system
-app.js              projects, carousels, filters, modals, form
-thank-you.html      FormSubmit success page (noindex)
+app.js              projects, carousels, filters, modals
+thank-you.html      unused legacy page (noindex, not linked)
 robots.txt          crawler rules
 sitemap.xml         sitemap
 assets/             logo, favicons, portrait
 assets/work/        real project previews
 assets/downloads/   brand ZIP, PDFs, SVG logos, DOCX templates
-email-templates/    branded HTML templates for future EmailJS upgrade
 ```
 
 ---
 
-## Contact form — FormSubmit (live plan)
+## Contact — WhatsApp only
 
-Keren chose free **FormSubmit** for Orwin. The existing EmailJS account
-and its **GreenDeck templates are untouched** — the EmailJS free plan's
-2-template limit is full, so no Orwin EmailJS templates exist and none
-of GreenDeck's IDs are wired into this form.
+Keren removed the email contact form entirely (2026-12-26): no
+FormSubmit, no EmailJS, no form fields, no autoresponse promises.
+The contact section is WhatsApp-first:
 
-How it works:
-
-- Normal HTML `POST` to `https://formsubmit.co/kerenonen4@gmail.com`
-  (no AJAX). This is required: FormSubmit's `_autoresponse` does **not**
-  work with AJAX submissions or with captcha disabled.
-- reCAPTCHA stays **enabled** (there is deliberately no
-  `_captcha=false`); visitors may see a quick security check.
-- Visitor email input is named exactly `email`, so FormSubmit uses it
-  as the reply-to and autoresponse address.
-- Hidden fields: `_subject` = "New project enquiry — Orwin
-  Technologies", `_template` = `table`, `_honey` honeypot,
-  `_next` = `https://orwin-technology-portfolio.onrender.com/thank-you.html`,
-  `_autoresponse` = plain-English follow-up message (thank-you,
-  received, copy/next steps, WhatsApp 0901 518 3471, email, Calabar,
-  tagline).
-- Honest limit: FormSubmit autoresponse is a custom plain-text message
-  plus a copy of the submission — **not** full custom HTML. The branded
-  HTML templates in `email-templates/` are kept for a future EmailJS
-  upgrade and are not sent today.
-- JavaScript validates and shows Processing / blocks duplicate submits
-  before the native POST. Success is only shown on `thank-you.html`
-  after FormSubmit redirects — never optimistically.
-- WhatsApp/email fallback buttons are separate and never trigger
-  FormSubmit.
-
-### Activation (one time, required)
-
-1. After deploy, send one real test enquiry from the live site.
-2. FormSubmit sends an **activation email** to `kerenonen4@gmail.com` —
-   Keren must click/confirm it before enquiries are delivered.
-3. If FormSubmit then provides a random alias endpoint (so the Gmail
-   address is not exposed in the form action), replace the form
-   `action` email with that alias, commit, push, re-test.
-4. Confirm: admin email arrives in Gmail, visitor autoresponse copy
-   arrives, and the browser lands on `thank-you.html` (check
-   Spam/Promotions on the first test).
-
-### Future EmailJS upgrade (optional)
-
-If Orwin later gets its own EmailJS templates (paid plan or a separate
-account — never by deleting GreenDeck's), `email-templates/` holds the
-branded admin-notification and visitor auto-reply HTML with variables
-`{{from_name}}`, `{{from_email}}`, `{{reply_to}}`, `{{phone}}`,
-`{{project_type}}`, `{{message}}`, `{{submitted_at}}`, `{{website}}`.
+- Big button opens `https://wa.me/2349015183471` prefilled with
+  "Hello Orwin Technology Limited, I want to discuss a project."
+- Project-type quick chips (software/web app, website, UI/UX,
+  logo/branding, ICT/API, something else) each open WhatsApp with a
+  prefilled message for that type.
+- Phone 0901 518 3471 and Calabar location shown; email address kept
+  only as a plain `mailto:` text link.
+- `thank-you.html` remains in the repo unused and unlinked.
