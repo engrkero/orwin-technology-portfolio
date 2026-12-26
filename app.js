@@ -108,21 +108,27 @@ stack:"In progress"}
 ];
 /* ---- interactive carousel (card + modal gallery share this) ---- */
 function carouselHTML(p,large){
-  if(!p.slides.length)return `<div class="carousel carousel-empty" role="img" aria-label="${p.title} — in progress, visuals coming when ready"><div class="empty-panel"><span class="pill pill-progress">${p.status}</span><strong>${p.title}</strong><span>Visuals coming when ready — nothing forged.</span></div></div>`;
+  if(!p.slides.length)return `<div class="carousel carousel-empty" role="img" aria-label="${p.title} — in progress, visuals coming when ready"><div class="car-stage"><div class="empty-panel"><span class="pill pill-progress">${p.status}</span><strong>${p.title}</strong><span>Visuals coming when ready — nothing forged.</span></div></div><div class="car-bar"><span class="car-count">In progress</span><span class="car-caption">Details published when ready</span></div></div>`;
   return `<div class="carousel${large?" carousel-large":""}${p.aspect?" carousel-"+p.aspect:""}" data-carousel tabindex="0" role="region" aria-roledescription="carousel" aria-label="${p.title} preview">
-    <div class="carousel-track">${p.slides.map((sl,i)=>`<figure class="slide${i===0?" is-active":""}" data-tab="${sl.tab}"><img src="${sl.src}" alt="${sl.caption}" loading="${large||i<2?"eager":"lazy"}"${i===0?' fetchpriority="high"':""} decoding="async"></figure>`).join("")}</div>
-    ${p.logo?`<img class="carousel-logo" src="${p.logo}" alt="Örwin Multipurpose Cooperative Society LTD logo" width="54" height="54">`:""}
-    <span class="pill status-pill status-${p.status.toLowerCase().replace(" ","-")}">${p.status}</span>
-    <button class="car-btn car-prev" type="button" aria-label="Previous preview">‹</button>
-    <button class="car-btn car-next" type="button" aria-label="Next preview">›</button>
-    <div class="car-caption" aria-live="polite">${p.slides[0].caption}</div>
-    <div class="car-dots" role="tablist" aria-label="Preview slides">${p.slides.map((sl,i)=>`<button type="button" class="car-dot${i===0?" is-active":""}" data-dot="${i}" aria-label="Show preview ${i+1}: ${sl.caption}"></button>`).join("")}</div>
-  </div>${large?`<div class="car-thumbs">${p.slides.map((sl,i)=>`<button type="button" class="car-thumb${i===0?" is-active":""}" data-thumb="${i}" aria-label="Preview ${i+1}: ${sl.caption}"><img src="${sl.src}" alt="" loading="lazy"></button>`).join("")}</div>`:""}`;
+    <div class="car-stage">
+      <div class="carousel-track">${p.slides.map((sl,i)=>`<figure class="slide${i===0?" is-active":""}" data-tab="${sl.tab}"><div class="slide-frame"><div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>${p.title}</span></div><img src="${sl.src}" alt="${sl.caption}" loading="${large||i<2?"eager":"lazy"}"${i===0?' fetchpriority="high"':""} decoding="async"></div></figure>`).join("")}</div>
+      ${p.logo?`<img class="carousel-logo" src="${p.logo}" alt="Örwin Multipurpose Cooperative Society LTD logo" width="46" height="46">`:""}
+      <span class="pill status-pill status-${p.status.toLowerCase().replace(" ","-")}">${p.status}</span>
+      <button class="car-btn car-prev" type="button" aria-label="Previous preview">‹</button>
+      <button class="car-btn car-next" type="button" aria-label="Next preview">›</button>
+    </div>
+    <div class="car-bar">
+      <span class="car-count" aria-label="Slide 1 of ${p.slides.length}">1 / ${p.slides.length}</span>
+      <span class="car-caption" aria-live="polite">${p.slides[0].caption}</span>
+      <span class="car-dots" role="tablist" aria-label="Preview slides">${p.slides.map((sl,i)=>`<button type="button" class="car-dot${i===0?" is-active":""}" data-dot="${i}" aria-label="Show preview ${i+1}: ${sl.caption}"></button>`).join("")}</span>
+      <span class="car-progress" aria-hidden="true"><i style="width:${100/p.slides.length}%"></i></span>
+    </div>
+  </div>${large?`<div class="car-thumbs">${p.slides.map((sl,i)=>`<button type="button" class="car-thumb${i===0?" is-active":""}" data-thumb="${i}" aria-label="Preview ${i+1}: ${sl.caption}"><img src="${sl.src}" alt="" loading="lazy"><span>${i+1}</span></button>`).join("")}</div>`:""}`;
 }
 function initCarousel(root,p){
   const el=root.querySelector("[data-carousel]");if(!el)return null;
   const slides=[...el.querySelectorAll(".slide")],dots=[...el.querySelectorAll(".car-dot")],
-        thumbs=[...root.querySelectorAll(".car-thumb")],caption=el.querySelector(".car-caption");
+        thumbs=[...root.querySelectorAll(".car-thumb")],caption=el.querySelector(".car-caption"),count=el.querySelector(".car-count"),progress=el.querySelector(".car-progress i");
   let idx=0,timer=null,visible=false,paused=false;
   const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
   function show(n){
@@ -131,6 +137,9 @@ function initCarousel(root,p){
     dots.forEach((d,i)=>d.classList.toggle("is-active",i===idx));
     thumbs.forEach((t,i)=>t.classList.toggle("is-active",i===idx));
     if(caption)caption.textContent=p.slides[idx].caption;
+    if(count){count.textContent=(idx+1)+" / "+slides.length;count.setAttribute("aria-label","Slide "+(idx+1)+" of "+slides.length)}
+    if(progress)progress.style.width=((idx+1)/slides.length*100)+"%";
+    const activeThumb=thumbs[idx];if(activeThumb)activeThumb.scrollIntoView({block:"nearest",inline:"nearest",behavior:reduced?"auto":"smooth"});
   }
   function play(){stop();if(reduced||slides.length<2)return;
     timer=setInterval(()=>{if(visible&&!paused&&!document.hidden)show(idx+1)},4200)}

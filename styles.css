@@ -438,3 +438,72 @@ body.modal-open .wa-float,body.modal-open .back-top{opacity:0;pointer-events:non
 .ty-step span{font-size:.9rem;line-height:1.45;color:#24344d}
 @media (max-width:640px){.thankyou-card{padding:32px 20px}.ty-steps{grid-template-columns:1fr}.thankyou-actions .btn{flex:1 1 100%}}
 @media (prefers-reduced-motion:reduce){.thankyou-check{animation:none}}
+
+/* ===== Premium slide stage (cards + modal) ===== */
+.carousel{display:flex;flex-direction:column;aspect-ratio:auto;background:#fff;overflow:hidden}
+.car-stage{position:relative;aspect-ratio:16/10;overflow:hidden;background:
+ radial-gradient(420px 240px at 12% -10%,rgba(0,182,122,.20),transparent 62%),
+ radial-gradient(420px 260px at 92% 110%,rgba(200,162,74,.20),transparent 62%),
+ linear-gradient(145deg,#0B172A 0%,#12263F 52%,#0B3B2E 100%)}
+.car-stage::before{content:"";position:absolute;inset:0;background:
+ linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+ background-size:34px 34px;mask-image:radial-gradient(70% 80% at 50% 45%,#000,transparent)}
+.car-stage::after{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-130px;top:-170px;box-shadow:0 0 0 34px rgba(255,255,255,.025),0 0 0 78px rgba(255,255,255,.018);pointer-events:none}
+.carousel-portrait .car-stage{aspect-ratio:4/3}
+.carousel-large .car-stage{aspect-ratio:16/9}
+.carousel-large.carousel-portrait .car-stage{aspect-ratio:4/3}
+.carousel-track{position:absolute;inset:0;z-index:1}
+.slide{position:absolute;inset:0;margin:0;padding:20px 58px 18px;display:grid;place-items:center;opacity:0;transform:translateX(22px) scale(.985);transition:opacity .45s var(--ease),transform .45s var(--ease);pointer-events:none;background:transparent!important}
+.slide.is-active{opacity:1;transform:none;pointer-events:auto}
+.slide-frame{height:100%;max-width:100%;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(255,255,255,.65);border-radius:16px;overflow:hidden;box-shadow:0 24px 54px rgba(0,0,0,.38),0 4px 14px rgba(0,0,0,.24)}
+.frame-bar{flex:0 0 28px;display:flex;align-items:center;gap:6px;padding:0 12px;background:linear-gradient(180deg,#fff,#EEF2F7);border-bottom:1px solid var(--line)}
+.frame-bar i{width:9px;height:9px;border-radius:50%;background:#CBD5E1;flex:0 0 auto}
+.frame-bar i:first-child{background:var(--emerald)}
+.frame-bar i:nth-child(2){background:var(--gold)}
+.frame-bar i:nth-child(3){background:var(--royal,#3B82F6)}
+.frame-bar span{margin-left:8px;font-size:.68rem;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:#64748B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:260px}
+.slide img{flex:1 1 auto;min-height:0;width:auto;max-width:100%;height:auto;object-fit:contain;object-position:center;display:block;background:#fff;margin:auto}
+.carousel-logo{right:14px;top:14px;bottom:auto;width:42px;height:42px;z-index:5;border:2px solid rgba(255,255,255,.85)}
+.status-pill{top:14px;left:14px;right:auto;z-index:5;box-shadow:0 8px 20px rgba(0,0,0,.24)}
+.car-btn{z-index:6;opacity:.96;border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.car-prev{left:12px}.car-next{right:12px}
+.car-bar{position:relative;display:flex;align-items:center;gap:12px;padding:13px 16px 15px;background:linear-gradient(180deg,#fff,#F8FAFC);border-top:1px solid var(--line);min-height:58px}
+.car-count{flex:0 0 auto;padding:5px 10px;border-radius:999px;background:var(--navy);color:#fff;font-size:.74rem;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.car-caption{position:static;flex:1 1 auto;padding:0;background:none;color:var(--navy);font-size:.88rem;font-weight:650;line-height:1.35}
+.car-dots{position:static;flex:0 0 auto;display:flex;gap:5px;align-items:center}
+.car-dot{width:8px;height:8px;min-width:8px;padding:0;border-radius:99px;background:#CBD5E1;transition:width .3s var(--spring),background .25s}
+.car-dot.is-active{width:24px;background:var(--emerald)}
+.car-progress{position:absolute;left:0;right:0;bottom:0;height:3px;background:#E2E8F0}
+.car-progress i{display:block;height:100%;background:linear-gradient(90deg,var(--emerald),var(--gold));border-radius:0 99px 99px 0;transition:width .45s var(--ease)}
+.car-thumbs{gap:10px;padding:12px 4px 6px}
+.car-thumb{position:relative;width:88px;height:62px;border-radius:13px;border:2px solid var(--line);background:linear-gradient(180deg,#fff,var(--mist));box-shadow:0 4px 12px rgba(11,23,42,.07)}
+.car-thumb img{object-fit:contain;object-position:center;padding:3px}
+.car-thumb span{position:absolute;right:5px;bottom:5px;min-width:20px;height:20px;padding:0 5px;display:grid;place-items:center;border-radius:99px;background:rgba(11,23,42,.82);color:#fff;font-size:.68rem;font-weight:800}
+.car-thumb.is-active{border-color:var(--emerald);box-shadow:0 0 0 2px #fff,0 0 0 5px rgba(0,182,122,.55),0 10px 22px rgba(11,23,42,.14);transform:translateY(-2px)}
+.carousel-empty .car-stage{display:grid;place-items:center;aspect-ratio:16/10}
+.carousel-empty .empty-panel{color:#E2E8F0;position:relative;z-index:1}
+.carousel-empty .empty-panel strong{color:#fff}
+.modal-hero{border-radius:20px}
+.modal-hero .carousel{border-radius:0}
+@media (max-width:640px){
+ .car-stage,.carousel-large .car-stage{aspect-ratio:4/3}
+ .carousel-portrait .car-stage,.carousel-large.carousel-portrait .car-stage{aspect-ratio:1/1}
+ .carousel-empty .car-stage{aspect-ratio:4/3}
+ .slide{padding:16px 50px 14px}
+ .slide-frame{border-radius:14px}
+ .frame-bar{flex-basis:24px;padding:0 10px}
+ .frame-bar span{display:none}
+ .car-bar{gap:9px;padding:11px 12px 13px;min-height:54px}
+ .car-caption{font-size:.8rem}
+ .car-dots{display:none}
+ .car-thumb{width:78px;height:56px}
+}
+@media (prefers-reduced-motion:reduce){.slide,.car-progress i,.car-dot{transition:none}}
+.car-stage{container-type:size}
+.slide-frame{height:auto;max-height:100%}
+.slide img{flex:none;max-height:calc(100cqh - 78px)}
+.frame-bar{background:linear-gradient(180deg,#F1F5F9,#E2E8F0)}
+@media (max-width:640px){.slide img{max-height:calc(100cqh - 66px)}}
+
+.modal-hero .status-pill{display:none}
