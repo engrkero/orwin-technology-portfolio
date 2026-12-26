@@ -14,7 +14,7 @@ p{margin:0 0 1em}.wrap{width:min(1140px,100% - 40px);margin-inline:auto}.narrow{
 /* header */
 .site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;gap:24px;min-height:72px}
-.brand img{display:block;height:52px;width:auto;max-width:220px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}.brand img{display:block;width:48px;height:48px}.brand-text{display:flex;flex-direction:column;line-height:1.05;color:var(--navy)}.brand-text strong{font-family:"Space Grotesk",Inter,sans-serif;font-size:1.55rem;font-weight:700;letter-spacing:-.01em}.brand-text small{font-size:.66rem;font-weight:700;letter-spacing:.22em;margin-top:3px;white-space:nowrap}.brand-text-light{color:#fff}.footer-brand,.thankyou-brand{display:flex;align-items:center;gap:12px}.footer-brand img{width:52px;height:52px}.thankyou-brand{justify-content:center}.thankyou-brand img{width:54px;height:54px}
 .main-nav{display:flex;gap:6px;margin-left:auto}.main-nav a{color:var(--navy);text-decoration:none;font-weight:600;padding:12px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
 .main-nav a:hover{background:var(--mist)}.main-nav a.is-active{background:var(--navy);color:#fff}
 .header-cta{display:flex;align-items:center;gap:10px;margin-left:auto}.main-nav+.header-cta{margin-left:0}
@@ -120,7 +120,7 @@ p{margin:0 0 1em}.wrap{width:min(1140px,100% - 40px);margin-inline:auto}.narrow{
 /* footer */
 .site-footer{background:var(--deep);color:#CBD5E1;padding:56px 0 40px}
 .footer-in{display:grid;gap:18px;justify-items:start}
-.footer-logo{height:48px;width:auto}
+
 .site-footer nav{display:flex;gap:8px;flex-wrap:wrap}
 .site-footer nav a{color:#fff;text-decoration:none;font-weight:600;padding:12px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
 .site-footer nav a:hover{background:rgba(255,255,255,.1)}
@@ -144,13 +144,13 @@ body.modal-open{overflow:hidden}
 /* responsive */
 @media (max-width:960px){.cards-3{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{display:flex;flex-direction:column;gap:34px;align-items:stretch}.hero-copy{display:contents}.hero-copy .eyebrow{order:1}.hero-copy h1{order:2}.hero-copy .lead{order:3}.hero-copy .hero-actions{order:4}.hero-portrait{order:5;align-self:center}.hero-copy .hero-points{order:6}.hero{padding-top:44px}.main-nav{display:none}.main-nav+.header-cta{margin-left:auto}.menu-btn{display:flex}.header-cta .btn{display:none}}
 @media (max-width:640px){.cards-3,.cards-2{grid-template-columns:1fr}.section{padding:60px 0}.wrap,.narrow{width:calc(100% - 32px)}
-.brand img{height:40px;max-width:180px}.hero .eyebrow{font-size:.68rem;letter-spacing:.11em;white-space:nowrap}.hero-actions{margin:4px 0 0}.hero-actions .btn{flex:1 1 0;padding-inline:12px;white-space:nowrap}.form-actions .btn{flex:1 1 100%}.form-row{grid-template-columns:1fr}
+.brand{gap:9px}.brand img{width:42px;height:42px}.brand-text strong{font-size:1.35rem}.brand-text small{font-size:.58rem;letter-spacing:.18em}.hero .eyebrow{font-size:.68rem;letter-spacing:.11em;white-space:nowrap}.hero-actions{margin:4px 0 0}.hero-actions .btn{flex:1 1 0;padding-inline:12px;white-space:nowrap}.form-actions .btn{flex:1 1 100%}.form-row{grid-template-columns:1fr}
 .modal-backdrop{padding:0;align-items:end}.modal{width:100%;max-height:92dvh;border-radius:24px 24px 0 0}.modal-body{padding:34px 22px 28px}
 .steps li{padding:20px;gap:14px}.principles,.contact-form{padding:24px}.project-visual{min-height:160px}
 .portrait-frame{border-radius:24px}.portrait-frame figcaption{left:22px;right:22px;bottom:22px}.portrait-chip{top:14px;left:14px;width:46px;height:46px}
 .about-card{padding:22px}.about-mark{top:36px;right:36px;width:50px;height:50px}}
 @media (max-width:380px){.portrait-role{font-size:.7rem;letter-spacing:.045em;white-space:nowrap}}
-@media (max-width:360px){h1{font-size:2.15rem}.brand img{max-width:150px}.chip{padding:10px 14px}}
+@media (max-width:360px){h1{font-size:2.15rem}.brand img{width:38px;height:38px}.brand-text strong{font-size:1.22rem}.brand-text small{font-size:.52rem;letter-spacing:.15em}.chip{padding:10px 14px}}
 
 /* ============================================================
    Motion & interaction upgrade — calm, premium, transform/opacity.
