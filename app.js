@@ -252,19 +252,26 @@ let lastFocus=null,modalClosing=false;
 let modalCarousel=null;
 function openModal(p,trigger){
   lastFocus=document.activeElement;modalClosing=false;
+  document.getElementById("modalHead").innerHTML=`
+  <div class="modal-head-in">
+    <span class="pill status-${p.status.toLowerCase().replace(" ","-")}">${p.status}</span>
+    <h3 id="modalTitle">${p.logo?`<img class="modal-logo" src="${p.logo}" alt="" width="36" height="36">`:""}<span>${p.title}</span></h3>
+  </div>`;
   modalBody.innerHTML=`
-  ${carouselHTML(p,true)}
+  <div class="modal-hero">${carouselHTML(p,true)}</div>
   ${p.tabs?`<div class="gallery-tabs" role="tablist" aria-label="Gallery sections">${p.tabs.map((t,i)=>`<button type="button" class="gallery-tab${i===0?" is-active":""}" data-gtab="${t}">${t}</button>`).join("")}</div>`:""}
-  <div class="project-meta"><span class="pill status-${p.status.toLowerCase().replace(" ","-")}">${p.status}</span>${p.meta.map(m=>`<span class="pill">${m}</span>`).join("")}</div>
-  <h3 id="modalTitle">${p.logo?`<img class="modal-logo" src="${p.logo}" alt="Örwin Multipurpose Cooperative Society LTD logo" width="44" height="44">`:""}${p.title}</h3>
-  <p>${p.summary}</p>
+  <div class="project-meta">${p.meta.map(m=>`<span class="pill">${m}</span>`).join("")}</div>
+  <p class="modal-summary">${p.summary}</p>
   ${p.note?`<p class="legal-note">${p.note}</p>`:""}
-  <h4>What was built</h4><ul>${p.detail.map(d=>`<li>${d}</li>`).join("")}</ul>
-  <h4>Deliverables</h4><ul class="deliverables">${p.deliverables.map(d=>`<li>${d}</li>`).join("")}</ul>
-  <p><strong>Stack:</strong> ${p.stack}</p>
-  ${p.downloads?`<h4>Downloads — real files</h4><div class="download-grid">${p.downloads.map(d=>`<a class="download-item" href="${d.href}" download>${d.label}<span>Download</span></a>`).join("")}</div>`:""}
-  <div class="modal-actions">${p.link?`<a class="btn btn-primary" href="${p.link}" target="_blank" rel="noopener">${p.linkLabel}</a>`:""}
-  <a class="btn btn-ghost" href="#contact" data-close-link>Discuss a similar project</a></div>`;
+  <p class="modal-eyebrow">What was built</p><ul class="modal-detail">${p.detail.map(d=>`<li>${d}</li>`).join("")}</ul>
+  <p class="modal-eyebrow">Deliverables</p><ul class="deliverables">${p.deliverables.map(d=>`<li>${d}</li>`).join("")}</ul>
+  <p class="modal-eyebrow">Stack</p><div class="stack-chips">${p.stack.split("·").map(x=>`<span>${x.trim()}</span>`).join("")}</div>
+  ${p.downloads?`<p class="modal-eyebrow">Downloads — real files</p><div class="download-grid">${p.downloads.map(d=>`<a class="download-item" href="${d.href}" download>${d.label}<span>Download</span></a>`).join("")}</div>`:""}`;
+  document.getElementById("modalFoot").innerHTML=`
+  ${p.link?`<a class="btn btn-primary" href="${p.link}" target="_blank" rel="noopener">${p.linkLabel}</a>`:""}
+  ${p.downloads?`<a class="btn btn-ghost" href="${p.downloads[0].href}" download>Download pack</a>`:""}
+  <a class="btn btn-wa" href="https://wa.me/2349015183471?text=${encodeURIComponent("Hello Orwin Technology Limited, I want a project like "+p.title)}" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-ghost" href="#contact" data-close-link>Discuss similar</a>`;
   const modal=backdrop.querySelector(".modal");
   if(trigger&&!reducedMotion){
     const r=trigger.getBoundingClientRect();
@@ -279,7 +286,7 @@ function openModal(p,trigger){
     modalBody.querySelectorAll("[data-gtab]").forEach(t=>t.classList.toggle("is-active",t===tab));
     if(modalCarousel)modalCarousel.goToTab(tab.dataset.gtab);
   }));
-  modalBody.querySelector("[data-close-link]").addEventListener("click",closeModal);
+  document.getElementById("modalFoot").querySelector("[data-close-link]").addEventListener("click",closeModal);
 }
 function closeModal(){
   if(backdrop.hidden||modalClosing)return;
