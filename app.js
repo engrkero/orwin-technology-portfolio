@@ -1,7 +1,8 @@
 "use strict";
-/* Selected work — plain status text only: Active / Finished / Prototype /
-   In progress. Previews are screenshots of actual webpages, or the actual
-   files delivered. Nothing invented. */
+/* Orwin Technology Limited — Builder's Bench.
+   Project index rows expand in place. Status is plain text only:
+   Active / Finished / Prototype / In progress. Previews are screenshots
+   of actual webpages, or the actual files delivered. Nothing invented. */
 const S=(src,caption,cls)=>({src,caption,cls:cls||""});
 const BRAND_DOWNLOADS=[
 ["Full brand pack (ZIP, everything)","assets/downloads/orwin-technology-limited-brand-pack.zip"],
@@ -28,32 +29,35 @@ const BRAND_DOWNLOADS=[
 ["Handover note template (DOCX)","assets/downloads/handover-note.docx"],
 ["Support request template (DOCX)","assets/downloads/support-request.docx"]
 ].map(([label,href])=>({label,href}));
+
 const PROJECTS=[
 {id:"orwin",cat:"platform",status:"Active",
 title:"Örwin Multipurpose Cooperative Society LTD",
 meta:["Cooperative platform","ojoro.site"],
-summary:"A complete cooperative platform: member portal, rotational Ajo circles, loan workflows, airtime/data/bills with cashback, identity verification, receipts, and an Admin Command Center — with an AI assistant, Ezi, inside. Previews are screenshots of the actual public pages — the Direction 3 homepage redesign and the sign-in page — captured 27 December 2026.",
+summary:"A complete cooperative platform: member portal, rotational Ajo circles, loan workflows, airtime/data/bills with cashback, identity verification, receipts, and an Admin Command Center — with an AI assistant, Ezi, inside.",
+previewNote:"Screenshot preview — ojoro.site blocks embedding, so open it directly to use it.",
 note:"Legal truth until incorporation and transfer complete: the current registered technical partner remains Kero Graphics Studio Code (KGSC), CAC BN 8007907. Orwin Technology Limited is not claimed as registered yet.",
 slides:[
-S("assets/work/web/orwin-home-desktop.webp","Örwin homepage redesign — desktop screenshot"),
-S("assets/work/web/orwin-home-phone.webp","Örwin homepage redesign — phone screenshot"),
-S("assets/work/web/orwin-signin-desktop.webp","Örwin sign-in page — desktop screenshot (the dashboard route sends signed-out visitors here)"),
+S("assets/work/web/orwin-home-desktop.webp","Örwin homepage — desktop screenshot of the public page"),
+S("assets/work/web/orwin-home-phone.webp","Örwin homepage — phone screenshot of the public page"),
+S("assets/work/web/orwin-signin-desktop.webp","Örwin sign-in page — desktop screenshot"),
 S("assets/work/web/orwin-signin-phone.webp","Örwin sign-in page — phone screenshot")],
 detail:["Member portal with Basic KYC, physical verification (PPE) workflow, transfer-deposit funding account and wallet","Rotational Ajo circles with guarantors, charges, payouts and completion certificates","Loan application, underwriting audit and manual Admin approval workflow","Airtime, data, education PINs, cable and electricity with exact cashback maths","Admin Command Center: revenue truth, supplier prices, member management, notifications","Ezi AI assistant for members and Admin, receipts with unique IDs, responsive PWA","Money rules locked on the database: unique record before every debit, exactly-once credit and delivery"],
 deliverables:["Member portal + Admin Command Center","Ajo, loans, bill payments, cashback","Identity verification + PPE workflow","Ezi AI assistant","Receipts, records, audit trails"],
 stack:"React · TypeScript · Supabase/PostgreSQL · Edge Functions · Paystack · Vercel",
-link:"https://ojoro.site",linkLabel:"Visit ojoro.site"},
+link:"https://ojoro.site",linkLabel:"Open ojoro.site"},
 {id:"portfolio",cat:"platform",status:"Active",
 title:"This Portfolio Website",meta:["Web","rivug.store"],
-summary:"The site you are reading: a fast, build-free static portfolio with real webpage screenshots, light and dark themes, and WhatsApp-only contact. Previews are screenshots of this actual site.",
+summary:"The site you are reading: a fast, build-free static portfolio with real webpage screenshots, light and dark themes, and WhatsApp-only contact.",
+previewNote:"Screenshot preview of this design. Open rivug.store to use the site itself.",
 slides:[
 S("assets/work/web/portfolio-home-desktop.webp","rivug.store homepage — desktop screenshot"),
 S("assets/work/web/portfolio-home-phone.webp","rivug.store homepage — phone screenshot"),
 S("assets/work/web/portfolio-work-desktop.webp","rivug.store selected work — desktop screenshot")],
-detail:["Vanilla HTML, CSS and JavaScript — no framework, no build step","Real screenshots of actual webpages, plain status words","Light and dark themes, readable contrast in both","Responsive from 360px phones to desktop, reduced-motion support","Accessible project dialog: focus trap, Escape and backdrop close, bottom sheet on phones","WhatsApp-only contact: one tap opens a prefilled chat"],
+detail:["Vanilla HTML, CSS and JavaScript — no framework, no build step","Real screenshots of actual webpages, plain status words","Light and dark themes, readable contrast in both","Responsive from 320px phones to desktop, reduced-motion support","Keyboard-operable project rows: focus stays visible, Escape closes","WhatsApp-only contact: one tap opens a prefilled chat"],
 deliverables:["Static site, no build step","Project previews and downloads","Light and dark themes","WhatsApp contact"],
 stack:"HTML · CSS · JavaScript · Render Static Site",
-link:"https://rivug.store",linkLabel:"Visit rivug.store"},
+link:"https://rivug.store",linkLabel:"Open rivug.store"},
 {id:"brand",cat:"brand",status:"Finished",
 title:"Orwin Technology Limited Identity & Brand Pack",meta:["Brand system","Design"],
 summary:"The F1 Slash Ö identity: one ownable mark — the signature Ö dots, an emerald code-slash through two arcs — with logo variants, favicons, letterhead, cards, social, signage, T-shirt print files and editable DOCX templates. Previews are the actual logo files; download the real files below.",
@@ -65,7 +69,7 @@ S("assets/downloads/orwin-technology-limited-mark-navy.svg","Mark file — actua
 detail:["Brand strategy first: one mark, one idea; services sit in the descriptor line, not drawn into the logo","Logo system: primary, descriptor, stacked, mark-only and monochrome versions in SVG and PNG","Favicon and app-icon set, letterhead, business cards, invoice, social banners and signage","Editable DOCX templates: letterhead, invoice, quotation, receipt, proposal, authorisation, board resolution, company profile, service agreement, NDA, project brief, handover note, support request","T-shirt front, back, sleeve and left-chest print files for navy and white shirts, with print specifications","Brand guidelines: colours, typography, voice, clear space, minimum sizes, do and don't"],
 deliverables:["Logo system (SVG + PNG)","Favicon + app icons","Letterhead, invoice, cards, signage","Social banners and posts","T-shirt print files + spec","DOCX templates","Brand guidelines + sheet PDF"],
 stack:"Brand strategy · SVG identity · Print & document systems",
-downloads:BRAND_DOWNLOADS,downloadLabel:"Download brand pack"},
+downloads:BRAND_DOWNLOADS,downloadLabel:"Download the brand pack files"},
 {id:"sentinel",cat:"prototype",status:"Prototype",
 title:"Sentinel Anti-Theft Module",meta:["Prototype","Phase 0"],
 summary:"A trackable sentinel module concept for lawful device tracking and lock — Phase 0 software proof and a two-phone Android test build, designed before any own-phone hardware. Diagrams below are labelled prototype; no fake device photo.",
@@ -82,142 +86,269 @@ slides:[],detail:["Status: in progress","Details and visuals coming when ready"]
 deliverables:["In progress — not yet published"],stack:"In progress"}
 ];
 
-function carouselHTML(p,large){
-  if(!p.slides.length)return `<div class="carousel"><div class="empty-panel"><span class="status-line"><span class="status">${p.status}</span></span><strong>${p.title}</strong><span>Visuals coming when ready — nothing invented.</span></div></div>`;
-  return `<div class="carousel" data-carousel tabindex="0" role="region" aria-roledescription="carousel" aria-label="${p.title} preview">
-    ${p.slides.map((sl,i)=>`<figure class="slide ${sl.cls}${i===0?" is-active":""}"><img src="${sl.src}" alt="${sl.caption}" loading="${large||i===0?"eager":"lazy"}" decoding="async"></figure>`).join("")}
-    <div class="car-bar">
-      <button class="car-btn" type="button" data-prev aria-label="Previous preview">Prev</button>
-      <span class="car-count">1 / ${p.slides.length}</span>
-      <span class="car-caption">${p.slides[0].caption}</span>
-      <button class="car-btn" type="button" data-next aria-label="Next preview">Next</button>
-    </div>
-  </div>${large?`<div class="thumbs">${p.slides.map((sl,i)=>`<button type="button" class="thumb${i===0?" is-active":""}" data-thumb="${i}" aria-label="Preview ${i+1}: ${sl.caption}"><img src="${sl.src}" alt="" loading="lazy"></button>`).join("")}</div>`:""}`;
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function previewHTML(p){
+  if(!p.slides.length){
+    return `<div class="preview"><div class="preview-empty">
+      <span class="project-status">${esc(p.status)}</span>
+      <strong>${esc(p.title)}</strong>
+      <span>Visuals coming when ready — nothing invented.</span>
+    </div></div>`;
+  }
+  const figures=p.slides.map((sl,i)=>
+    `<figure class="${esc(sl.cls)}${i===0?" is-active":""}"><img src="${esc(sl.src)}" alt="${esc(sl.caption)}" loading="lazy" decoding="async"></figure>`
+  ).join("");
+  const bar=p.slides.length>1?`<div class="preview-bar">
+      <button class="car-btn" type="button" data-prev aria-label="Prev — previous preview of ${esc(p.title)}">Prev</button>
+      <span class="car-count" aria-live="polite">1 / ${p.slides.length}</span>
+      <span class="car-caption">${esc(p.slides[0].caption)}</span>
+      <button class="car-btn" type="button" data-next aria-label="Next — next preview of ${esc(p.title)}">Next</button>
+    </div>`:"";
+  return `<div><div class="preview" data-carousel role="group" aria-label="${esc(p.title)} preview">
+    <div class="preview-stage">${figures}</div>${bar}
+  </div>${p.previewNote?`<p class="preview-note">${esc(p.previewNote)}</p>`:""}</div>`;
 }
+
+function projectHTML(p){
+  const downloads=p.downloads?`<div class="downloads">
+      <h4>${esc(p.downloadLabel||"Downloads")}</h4>
+      <ul>${p.downloads.map(d=>`<li><a href="${esc(d.href)}" download>${esc(d.label)}</a></li>`).join("")}</ul>
+    </div>`:"";
+  const link=p.link?`<p><a class="btn btn-solid" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.linkLabel)} <span aria-hidden="true">↗</span></a></p>`:"";
+  return `<article class="project" data-cat="${esc(p.cat)}" id="project-${esc(p.id)}">
+    <h3 style="margin:0">
+      <button class="project-head" type="button" aria-expanded="false" aria-controls="panel-${esc(p.id)}" id="head-${esc(p.id)}">
+        <span><span class="project-title">${esc(p.title)}</span>
+        <span class="project-meta">${p.meta.map(esc).join(" · ")}</span></span>
+        <span class="project-status">${esc(p.status)}</span>
+        <span class="project-plus" aria-hidden="true">+</span>
+      </button>
+    </h3>
+    <div class="project-panel" id="panel-${esc(p.id)}" role="region" aria-labelledby="head-${esc(p.id)}" hidden>
+      <div class="project-panel-inner">
+        ${previewHTML(p)}
+        <div>
+          <p class="project-summary">${esc(p.summary)}</p>
+          ${p.note?`<p class="project-note">${esc(p.note)}</p>`:""}
+          <ul class="detail-list">${p.detail.map(d=>`<li>${esc(d)}</li>`).join("")}</ul>
+          <p class="deliverables">Delivered: ${p.deliverables.map(esc).join(" · ")}</p>
+          <p class="stack-line">${esc(p.stack)}</p>
+          ${link}
+          ${downloads}
+        </div>
+      </div>
+    </div>
+  </article>`;
+}
+
 function initCarousel(root,p){
-  const el=root.querySelector("[data-carousel]");if(!el)return;
-  const slides=[...el.querySelectorAll(".slide")],thumbs=[...root.querySelectorAll("[data-thumb]")];
+  const el=root.querySelector("[data-carousel]");if(!el||p.slides.length<2)return;
+  const figures=[...el.querySelectorAll("figure")];
   const caption=el.querySelector(".car-caption"),count=el.querySelector(".car-count");
   let idx=0;
   function show(n){
-    idx=(n+slides.length)%slides.length;
-    slides.forEach((sl,i)=>sl.classList.toggle("is-active",i===idx));
-    thumbs.forEach((t,i)=>t.classList.toggle("is-active",i===idx));
-    caption.textContent=p.slides[idx].caption;
-    count.textContent=(idx+1)+" / "+slides.length;
+    idx=(n+figures.length)%figures.length;
+    figures.forEach((f,i)=>f.classList.toggle("is-active",i===idx));
+    if(caption)caption.textContent=p.slides[idx].caption;
+    if(count)count.textContent=(idx+1)+" / "+figures.length;
   }
-  el.querySelector("[data-prev]").addEventListener("click",e=>{e.stopPropagation();show(idx-1)});
-  el.querySelector("[data-next]").addEventListener("click",e=>{e.stopPropagation();show(idx+1)});
-  thumbs.forEach(t=>t.addEventListener("click",()=>show(+t.dataset.thumb)));
-  el.addEventListener("keydown",e=>{
-    if(e.key==="ArrowLeft"){e.preventDefault();show(idx-1)}
-    if(e.key==="ArrowRight"){e.preventDefault();show(idx+1)}});
-  let startX=null;
-  el.addEventListener("pointerdown",e=>startX=e.clientX);
-  el.addEventListener("pointerup",e=>{
-    if(startX===null)return;const dx=e.clientX-startX;startX=null;
-    if(Math.abs(dx)>42)show(idx+(dx<0?1:-1))});
+  el.querySelector("[data-prev]").addEventListener("click",()=>show(idx-1));
+  el.querySelector("[data-next]").addEventListener("click",()=>show(idx+1));
 }
 
-const grid=document.getElementById("projectGrid");
-grid.innerHTML=PROJECTS.map(p=>`
-<article class="project" data-cat="${p.cat}">
-  ${carouselHTML(p,false)}
-  <div class="project-body">
-    <p class="status-line"><span class="status">${p.status}</span> · ${p.meta.join(" · ")}</p>
-    <h3>${p.title}</h3>
-    <p>${p.summary}</p>
-    <div class="project-actions">
-      <button class="btn" type="button" data-open="${p.id}">Preview &amp; details</button>
-      ${p.link?`<a class="quiet" href="${p.link}" target="_blank" rel="noopener">${p.linkLabel}</a>`:""}
-      ${p.downloads?`<a class="quiet" href="${p.downloads[0].href}" download>${p.downloadLabel}</a>`:""}
-    </div>
-  </div>
-</article>`).join("");
-PROJECTS.forEach((p,i)=>initCarousel(grid.children[i],p));
+const reduceMotion=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{
-  document.querySelectorAll(".filter").forEach(b=>{
-    b.classList.toggle("is-active",b===btn);
-    b.setAttribute("aria-pressed",b===btn?"true":"false")});
-  const f=btn.dataset.filter;
-  document.querySelectorAll(".project").forEach(card=>{
-    card.hidden=!(f==="all"||card.dataset.cat===f)});
-}));
-
-/* Project dialog */
-const backdrop=document.getElementById("modalBackdrop"),
-      modalBody=document.getElementById("modalBody"),
-      closeBtn=document.getElementById("modalClose");
-let lastFocus=null;
-function openModal(p){
-  lastFocus=document.activeElement;
-  document.getElementById("modalHead").innerHTML=
-    `<p class="status-line"><span class="status">${p.status}</span> · ${p.meta.join(" · ")}</p>
-     <h3 id="modalTitle">${p.title}</h3>`;
-  modalBody.innerHTML=`
-    ${carouselHTML(p,true)}
-    <p class="modal-summary">${p.summary}</p>
-    ${p.note?`<p class="legal-note">${p.note}</p>`:""}
-    <p class="modal-eyebrow">What was built</p>
-    <ul class="modal-detail">${p.detail.map(d=>`<li>${d}</li>`).join("")}</ul>
-    <p class="modal-eyebrow">Deliverables</p>
-    <ul class="modal-detail">${p.deliverables.map(d=>`<li>${d}</li>`).join("")}</ul>
-    <p class="modal-eyebrow">Stack</p><p class="modal-summary">${p.stack}</p>
-    ${p.downloads?`<p class="modal-eyebrow">Downloads — real files</p>
-      <div class="download-grid">${p.downloads.map(d=>`<a class="download-item" href="${d.href}" download>${d.label}<span>Download</span></a>`).join("")}</div>`:""}`;
-  document.getElementById("modalFoot").innerHTML=`
-    ${p.link?`<a class="btn" href="${p.link}" target="_blank" rel="noopener">${p.linkLabel}</a>`:""}
-    ${p.downloads?`<a class="btn btn-plain" href="${p.downloads[0].href}" download>Download pack</a>`:""}
-    <a class="btn btn-plain" href="https://wa.me/2349015183471?text=${encodeURIComponent("Hello Orwin Technology Limited, I want a project like "+p.title)}" target="_blank" rel="noopener">WhatsApp</a>`;
-  backdrop.hidden=false;
-  document.body.classList.add("modal-open");
-  modalBody.scrollTop=0;
-  initCarousel(modalBody,p);
-  closeBtn.focus();
-}
-function closeModal(){
-  backdrop.hidden=true;
-  document.body.classList.remove("modal-open");
-  if(lastFocus)lastFocus.focus();
-}
-grid.addEventListener("click",e=>{
-  const b=e.target.closest("[data-open]");
-  if(b)openModal(PROJECTS.find(p=>p.id===b.dataset.open))});
-closeBtn.addEventListener("click",closeModal);
-backdrop.addEventListener("click",e=>{if(e.target===backdrop)closeModal()});
-document.addEventListener("keydown",e=>{
-  if(backdrop.hidden)return;
-  if(e.key==="Escape")closeModal();
-  if(e.key==="Tab"){
-    const f=[...backdrop.querySelectorAll("button,a[href]")].filter(el=>el.offsetParent!==null);
-    if(!f.length)return;
-    const first=f[0],last=f[f.length-1];
-    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
-    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+function setOpen(article,open,focusHead){
+  const head=article.querySelector(".project-head");
+  const panel=article.querySelector(".project-panel");
+  article.classList.toggle("is-open",open);
+  head.setAttribute("aria-expanded",String(open));
+  if(open){
+    panel.hidden=false;
+    if(!reduceMotion&&panel.animate){
+      panel.animate(
+        [{opacity:0,transform:"translateY(-10px)"},{opacity:1,transform:"none"}],
+        {duration:320,easing:"ease-out"}
+      );
+    }
+  }else{
+    panel.hidden=true;
+    if(focusHead)head.focus();
   }
-});
+}
 
-/* Menu */
-const menuBtn=document.getElementById("menuBtn"),mobileMenu=document.getElementById("mobileMenu");
-menuBtn.addEventListener("click",()=>{
-  const open=mobileMenu.hidden;mobileMenu.hidden=!open;
-  menuBtn.setAttribute("aria-expanded",String(open));
-  menuBtn.setAttribute("aria-label",open?"Close menu":"Open menu")});
-mobileMenu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
-  mobileMenu.hidden=true;menuBtn.setAttribute("aria-expanded","false");
-  menuBtn.setAttribute("aria-label","Open menu")}));
+function initProjects(){
+  const index=document.getElementById("projectIndex");
+  if(!index)return;
+  index.innerHTML=PROJECTS.map(projectHTML).join("");
+  PROJECTS.forEach(p=>{
+    const article=document.getElementById("project-"+p.id);
+    initCarousel(article,p);
+    const head=article.querySelector(".project-head");
+    head.addEventListener("click",()=>{
+      const willOpen=!article.classList.contains("is-open");
+      index.querySelectorAll(".project.is-open").forEach(other=>{
+        if(other!==article)setOpen(other,false,false);
+      });
+      setOpen(article,willOpen,false);
+    });
+    article.addEventListener("keydown",e=>{
+      if(e.key==="Escape"&&article.classList.contains("is-open")){
+        setOpen(article,false,true);
+      }
+    });
+  });
+  // Open the first project so the work is visible without hunting.
+  const first=index.querySelector(".project");
+  if(first)setOpen(first,true,false);
 
-/* Theme */
-const themeBtn=document.getElementById("themeBtn");
-function paintThemeBtn(){
-  themeBtn.textContent=document.documentElement.dataset.theme==="dark"?"Light":"Dark";
-  themeBtn.setAttribute("aria-label","Switch to "+themeBtn.textContent.toLowerCase()+" theme");}
-paintThemeBtn();
-themeBtn.addEventListener("click",()=>{
-  const next=document.documentElement.dataset.theme==="dark"?"light":"dark";
-  document.documentElement.dataset.theme=next;
-  try{localStorage.setItem("orwin-theme",next)}catch(e){}
-  paintThemeBtn()});
+  document.querySelectorAll(".filter").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      document.querySelectorAll(".filter").forEach(b=>{
+        b.classList.toggle("is-active",b===btn);
+        b.setAttribute("aria-pressed",String(b===btn));
+      });
+      const f=btn.dataset.filter;
+      index.querySelectorAll(".project").forEach(article=>{
+        const show=f==="all"||article.dataset.cat===f;
+        article.hidden=!show;
+        if(!show&&article.classList.contains("is-open"))setOpen(article,false,false);
+      });
+    });
+  });
+}
 
-document.getElementById("year").textContent=new Date().getFullYear();
+function initTheme(){
+  const btn=document.getElementById("themeBtn");
+  if(!btn)return;
+  function label(){
+    const dark=document.documentElement.dataset.theme==="dark";
+    btn.textContent=dark?"Light":"Dark";
+    btn.setAttribute("aria-label",dark?"Light theme":"Dark theme");
+  }
+  label();
+  btn.addEventListener("click",()=>{
+    const next=document.documentElement.dataset.theme==="dark"?"light":"dark";
+    document.documentElement.dataset.theme=next;
+    try{localStorage.setItem("orwin-theme",next)}catch(e){}
+    label();
+  });
+}
+
+function initMenu(){
+  const btn=document.getElementById("menuBtn"),menu=document.getElementById("mobileMenu");
+  if(!btn||!menu)return;
+  function set(open){
+    menu.hidden=!open;
+    btn.setAttribute("aria-expanded",String(open));
+    btn.setAttribute("aria-label",open?"Close menu":"Open menu");
+  }
+  btn.addEventListener("click",()=>set(menu.hidden));
+  menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>set(false)));
+  document.addEventListener("keydown",e=>{
+    if(e.key==="Escape"&&!menu.hidden){set(false);btn.focus();}
+  });
+}
+
+/* 3D bench: CSS preserve-3d layers. Tilt + drag + scroll separation.
+   Static assembled mark for reduced-motion, data-saver and low-end phones.
+   Pauses when off-screen. Hero text and buttons never wait for this. */
+function initStage(){
+  const stage=document.getElementById("stage");
+  if(!stage)return;
+  const conn=navigator.connection||{};
+  const lowEnd=(navigator.deviceMemory&&navigator.deviceMemory<=2)||
+               (navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=2);
+  if(reduceMotion||conn.saveData||lowEnd){
+    stage.classList.add("is-static");
+    stage.style.setProperty("--sep","0.35");
+    stage.style.setProperty("--rx","6deg");
+    stage.style.setProperty("--ry","-12deg");
+    return;
+  }
+  let rx=8,ry=-14,targetRx=8,targetRy=-14,sep=0,targetSep=0;
+  let dragging=false,lastX=0,lastY=0,dragRy=0,dragRx=0,visible=true,raf=0;
+
+  function frame(){
+    rx+=(targetRx+dragRx-rx)*0.09;
+    ry+=(targetRy+dragRy-ry)*0.09;
+    sep+=(targetSep-sep)*0.08;
+    stage.style.setProperty("--rx",rx.toFixed(2)+"deg");
+    stage.style.setProperty("--ry",ry.toFixed(2)+"deg");
+    stage.style.setProperty("--sep",sep.toFixed(3));
+    if(visible&&(Math.abs(targetRx+dragRx-rx)>0.02||Math.abs(targetRy+dragRy-ry)>0.02||Math.abs(targetSep-sep)>0.002)){
+      raf=requestAnimationFrame(frame);
+    }else{raf=0;}
+  }
+  function kick(){if(!raf&&visible)raf=requestAnimationFrame(frame);}
+
+  function onScroll(){
+    const progress=Math.min(1,Math.max(0,(scrollY||0)/420));
+    targetSep=progress;
+    kick();
+  }
+  addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+
+  stage.addEventListener("pointermove",e=>{
+    if(dragging){
+      dragRy=Math.max(-46,Math.min(46,dragRy+(e.clientX-lastX)*0.35));
+      dragRx=Math.max(-24,Math.min(24,dragRx-(e.clientY-lastY)*0.25));
+      lastX=e.clientX;lastY=e.clientY;kick();
+      return;
+    }
+    if(e.pointerType!=="mouse")return;
+    const r=stage.getBoundingClientRect();
+    const px=(e.clientX-r.left)/r.width-0.5;
+    const py=(e.clientY-r.top)/r.height-0.5;
+    targetRy=-14+px*22;
+    targetRx=8-py*16;
+    kick();
+  });
+  stage.addEventListener("pointerdown",e=>{
+    dragging=true;lastX=e.clientX;lastY=e.clientY;
+    stage.setPointerCapture&&e.pointerId!==undefined&&stage.setPointerCapture(e.pointerId);
+  });
+  const endDrag=()=>{dragging=false;};
+  stage.addEventListener("pointerup",endDrag);
+  stage.addEventListener("pointercancel",endDrag);
+  stage.addEventListener("pointerleave",()=>{targetRx=8;targetRy=-14;kick();});
+
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(entries=>{
+      visible=entries[0].isIntersecting;
+      if(visible){onScroll();kick();}
+    },{threshold:0.02}).observe(stage);
+  }
+}
+
+function initReveal(){
+  if(reduceMotion||!("IntersectionObserver" in window))return;
+  const targets=document.querySelectorAll(".section-head,.facts,.process-strip,.principles,.about-facts,.contact");
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting){en.target.classList.add("is-in");io.unobserve(en.target);}
+    });
+  },{threshold:0.08,rootMargin:"0px 0px -6% 0px"});
+  targets.forEach(el=>{
+    if(el.getBoundingClientRect().top>innerHeight*0.92){
+      el.classList.add("will-reveal");
+      io.observe(el);
+    }
+  });
+  // Safety: never leave content hidden.
+  setTimeout(()=>document.querySelectorAll(".will-reveal").forEach(el=>el.classList.add("is-in")),4000);
+}
+
+function init(){
+  initTheme();
+  initMenu();
+  initProjects();
+  const year=document.getElementById("year");
+  if(year)year.textContent=String(new Date().getFullYear());
+  const idle=window.requestIdleCallback||(fn=>setTimeout(fn,60));
+  idle(()=>{initStage();initReveal();});
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);
+else init();
