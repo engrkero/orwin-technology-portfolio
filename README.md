@@ -36,12 +36,13 @@ Project previews on the site are screenshots of actual webpages, or the actual f
 
 ## Features
 
-- Direction 3 editorial design: white ground, Executive Navy, emerald, one gold accent
+- Builder's Bench design in the logo theme: Executive Navy #0B172A, Emerald #00B67A, Champagne Gold #C8A24A, Slate, white — workshop layout/type/3D deliberately separate from the Örwin Cooperative editorial site
 - Light and dark themes with readable contrast in both
 - Plain status words — Active, Finished, Prototype, In progress
 - Real webpage screenshots (Örwin public pages, rivug.store), no invented previews
 - Responsive first: checked at 360 / 390 / 430px and desktop, light and dark
-- Accessible project dialog, focus trap, reduced-motion support
+- Expandable project index rows, keyboard-operable, Escape closes, reduced-motion support
+- Interactive CSS-3D hero: the Slash Ö mark as Interface / System / Brand layers (static fallback for reduced-motion, data-saver and low-end phones)
 - WhatsApp-only contact: prefilled chat button and project-type links
 - SEO: canonical, Open Graph, Twitter cards, sitemap, robots, JSON-LD
 
@@ -60,8 +61,8 @@ Render Static Site · branch `main` · build command empty · publish directory 
 
 ```text
 index.html          page content, SEO, structured data
-styles.css          Direction 3 styling, light and dark themes
-app.js              projects, previews, filters, dialog, theme
+styles.css          Builder's Bench styling, light and dark themes
+app.js              projects, previews, filters, expanders, theme, 3D bench
 thank-you.html      plain page pointing to WhatsApp (noindex, not linked)
 robots.txt          crawler rules
 sitemap.xml         sitemap
