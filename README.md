@@ -1,22 +1,14 @@
-<div align="center">
-
-<img src="assets/work/brand/logo-primary.webp" alt="Orwin Technology Limited" width="520">
-
 # Orwin Technology Limited
 
 ### We build software that works.
 
 **ICT · Software · Web · UI/UX · Graphics**
 
-[![Live Site](https://img.shields.io/badge/Live-rivug.store-00B67A?style=for-the-badge)](https://rivug.store/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0901_518_3471-0B172A?style=for-the-badge)](https://wa.me/2349015183471)
-[![Calabar](https://img.shields.io/badge/Calabar-Cross_River,_Nigeria-C8A24A?style=for-the-badge)](#about)
+Website: https://rivug.store/
+WhatsApp: https://wa.me/2349015183471 (0901 518 3471)
+Calabar, Cross River State, Nigeria
 
-<img src="assets/work/portfolio/desktop.webp" alt="Orwin Technology Limited portfolio — desktop" width="860">
-
-</div>
-
----
+<img src="assets/work/web/portfolio-home-desktop.webp" alt="Orwin Technology Limited portfolio homepage — desktop screenshot" width="860">
 
 ## About
 
@@ -24,40 +16,34 @@ Portfolio website of **Orwin Technology Limited**, founded by **Onen Keren Godwi
 
 | Service | What it covers |
 |---|---|
-| 💻 Software development | Web apps, dashboards, admin systems, APIs |
-| 🌐 Web development | Fast, responsive, SEO-ready websites |
-| 🎨 UI/UX design | Interfaces people understand at first tap |
-| 🖌️ Graphics & branding | Logo systems, flyers, print-ready packs |
-| 🔌 ICT & API integration | Payments, identity, VTU, webhooks, reconciliation |
+| Software development | Web apps, dashboards, admin systems, APIs |
+| Web development | Fast, responsive, SEO-ready websites |
+| UI/UX design | Interfaces people understand at first tap |
+| Graphics & branding | Logo systems, print-ready packs |
+| ICT & API integration | Payments, identity, bill payments, webhooks, reconciliation |
 
 ## Selected work
 
-<div align="center">
-
-<img src="assets/work/orwin/app-home-v2.webp" alt="Örwin Multipurpose Cooperative Society LTD" width="280">
-<img src="assets/work/brand/brand-sheet.webp" alt="Orwin Technology Limited brand pack" width="280">
-<img src="assets/work/portfolio/phone.webp" alt="Portfolio on phone" width="160">
-
-</div>
+Project previews on the site are screenshots of actual webpages, or the actual files delivered. Status is written in plain words only.
 
 | Project | Status |
 |---|---|
-| **Örwin Multipurpose Cooperative Society LTD** — member portal, Ajo, VTU, Ezi AI, Admin Command Center | 🟢 Live |
-| **Orwin Technology Limited identity & brand pack** — logos, PDFs, SVG, DOCX, T-shirt print files | ✅ Finished |
-| **This portfolio website** — interactive showcase, galleries, downloads | 🟢 Live |
-| **Marketing & occasion design systems** | ✅ Finished |
-| **Sentinel anti-theft module** | 🧪 Prototype |
-| **GreenDeck** | 🚧 In progress |
+| **Örwin Multipurpose Cooperative Society LTD** — member portal, Ajo, bill payments, Ezi AI, Admin Command Center (ojoro.site) | Active |
+| **This portfolio website** — rivug.store | Active |
+| **Orwin Technology Limited identity & brand pack** — logos, PDFs, SVG, DOCX, T-shirt print files | Finished |
+| **Sentinel anti-theft module** | Prototype |
+| **GreenDeck** | In progress |
 
 ## Features
 
-- ✨ Interactive motion: nav pill glide, hero parallax, FLIP project filters, process line-draw
-- 🖼️ Real project slideshows, galleries, tabs and downloads — nothing forged
-- 📱 Responsive first: checked at 360 / 390 / 430px and desktop
-- ♿ Accessible modals, focus trap, reduced-motion support
-- 💬 WhatsApp-first contact: big prefilled chat button + project-type quick chips
-- 🔎 SEO: canonical, Open Graph, Twitter cards, sitemap, robots, JSON-LD structured data
-- ⭐ Favicon: SVG + ICO + Apple touch + app icons
+- Direction 3 editorial design: white ground, Executive Navy, emerald, one gold accent
+- Light and dark themes with readable contrast in both
+- Plain status words — Active, Finished, Prototype, In progress
+- Real webpage screenshots (ojoro.site, rivug.store), no invented previews
+- Responsive first: checked at 360 / 390 / 430px and desktop, light and dark
+- Accessible project dialog, focus trap, reduced-motion support
+- WhatsApp-only contact: prefilled chat button and project-type links
+- SEO: canonical, Open Graph, Twitter cards, sitemap, robots, JSON-LD
 
 ## Run locally
 
@@ -74,29 +60,25 @@ Render Static Site · branch `main` · build command empty · publish directory 
 
 ```text
 index.html          page content, SEO, structured data
-styles.css          F1 brand styling + responsive system
-app.js              projects, carousels, filters, modals
-thank-you.html      unused legacy page (noindex, not linked)
+styles.css          Direction 3 styling, light and dark themes
+app.js              projects, previews, filters, dialog, theme
+thank-you.html      plain page pointing to WhatsApp (noindex, not linked)
 robots.txt          crawler rules
 sitemap.xml         sitemap
 assets/             logo, favicons, portrait
-assets/work/        real project previews
+assets/work/web/    screenshots of actual webpages
+assets/work/sentinel/ prototype diagrams
 assets/downloads/   brand ZIP, PDFs, SVG logos, DOCX templates
+proof/              responsive proof screenshots
 ```
-
----
 
 ## Contact — WhatsApp only
 
-Keren removed the email contact form entirely (2026-12-26): no
-FormSubmit, no EmailJS, no form fields, no autoresponse promises.
-The contact section is WhatsApp-first:
+No contact form. The contact section is WhatsApp-only:
 
-- Big button opens `https://wa.me/2349015183471` prefilled with
+- Button opens `https://wa.me/2349015183471` prefilled with
   "Hello Orwin Technology Limited, I want to discuss a project."
-- Project-type quick chips (software/web app, website, UI/UX,
+- Project-type links (software/web app, website, UI/UX,
   logo/branding, ICT/API, something else) each open WhatsApp with a
   prefilled message for that type.
-- Phone 0901 518 3471 and Calabar location shown; email address kept
-  only as a plain `mailto:` text link.
-- `thank-you.html` remains in the repo unused and unlinked.
+- Phone 0901 518 3471 and Calabar location shown.

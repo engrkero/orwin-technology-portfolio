@@ -28,7 +28,7 @@
 <meta name="twitter:image" content="https://rivug.store/assets/og-keren-portrait.jpg">
 <meta name="twitter:image:alt" content="Portrait of Onen Keren Godwin, founder of Orwin Technology Limited">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://rivug.store/#organization","name":"Orwin Technology Limited","alternateName":"Orwin Tech","url":"https://rivug.store/","logo":"https://rivug.store/assets/icon-512.png","email":"kerenonen4@gmail.com","telephone":"+2349015183471","founder":{"@id":"https://rivug.store/#keren"},"address":{"@type":"PostalAddress","addressLocality":"Calabar","addressRegion":"Cross River State","addressCountry":"NG"},"sameAs":["https://github.com/engrkero","https://ojoro.site"]},{"@type":"Person","@id":"https://rivug.store/#keren","name":"Onen Keren Godwin","jobTitle":"Founder, Orwin Technology Limited","worksFor":{"@id":"https://rivug.store/#organization"},"address":{"@type":"PostalAddress","addressLocality":"Calabar","addressRegion":"Cross River State","addressCountry":"NG"}},{"@type":"WebSite","@id":"https://rivug.store/#website","url":"https://rivug.store/","name":"Orwin Technology Limited","publisher":{"@id":"https://rivug.store/#organization"},"inLanguage":"en-NG"},{"@type":"ProfessionalService","name":"Orwin Technology Limited","url":"https://rivug.store/","telephone":"+2349015183471","email":"kerenonen4@gmail.com","areaServed":{"@type":"Country","name":"Nigeria"},"address":{"@type":"PostalAddress","addressLocality":"Calabar","addressRegion":"Cross River State","addressCountry":"NG"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Software development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"UI/UX design"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Graphics and branding"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"ICT and API integration"}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://rivug.store/#organization","name":"Orwin Technology Limited","alternateName":"Orwin Tech","url":"https://rivug.store/","logo":"https://rivug.store/assets/icon-512.png","telephone":"+2349015183471","founder":{"@id":"https://rivug.store/#keren"},"address":{"@type":"PostalAddress","addressLocality":"Calabar","addressRegion":"Cross River State","addressCountry":"NG"},"sameAs":["https://github.com/engrkero","https://ojoro.site"]},{"@type":"Person","@id":"https://rivug.store/#keren","name":"Onen Keren Godwin","jobTitle":"Founder, Orwin Technology Limited","worksFor":{"@id":"https://rivug.store/#organization"},"address":{"@type":"PostalAddress","addressLocality":"Calabar","addressRegion":"Cross River State","addressCountry":"NG"}},{"@type":"WebSite","@id":"https://rivug.store/#website","url":"https://rivug.store/","name":"Orwin Technology Limited","publisher":{"@id":"https://rivug.store/#organization"},"inLanguage":"en-NG"},{"@type":"ProfessionalService","name":"Orwin Technology Limited","url":"https://rivug.store/","telephone":"+2349015183471","areaServed":{"@type":"Country","name":"Nigeria"},"address":{"@type":"PostalAddress","addressLocality":"Calabar","addressRegion":"Cross River State","addressCountry":"NG"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Software development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"UI/UX design"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Graphics and branding"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"ICT and API integration"}}]}]}
 </script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -37,241 +37,188 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add("js")</script>
+<script>
+(function(){var q=new URLSearchParams(location.search).get("theme"),s=null;
+try{s=localStorage.getItem("orwin-theme")}catch(e){}
+var t=(q==="dark"||q==="light")?q:((s==="dark"||s==="light")?s:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+document.documentElement.dataset.theme=t;})();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-<div class="bg-orbit" id="bgOrbit" aria-hidden="true"><span></span><span></span><i></i></div>
-<header class="site-header" id="top">
-  <div class="wrap header-in">
-    <a class="brand" href="#top" aria-label="Orwin Technology Limited — home"><img src="assets/mark.svg" alt="" width="48" height="48"><span class="brand-text"><strong>Orwin</strong><small>TECHNOLOGY LIMITED</small></span></a>
-    <nav class="main-nav" id="mainNav" aria-label="Main">
-      <span class="nav-pill" id="navPill" aria-hidden="true"></span>
-      <a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a>
-    </nav>
-    <div class="header-cta">
-      <a class="btn btn-primary btn-sm" href="#contact">Start a project</a>
-      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
-    <a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Start a project</a>
+<div class="wrap">
+<header class="nav-bar" id="top">
+  <a class="brand" href="#top" aria-label="Orwin Technology Limited — home">
+    <img src="assets/icon-192.png" alt="" width="40" height="40">
+    <span><strong>Orwin</strong><small>TECHNOLOGY LIMITED</small></span>
+  </a>
+  <nav class="main-nav" aria-label="Main">
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a>
   </nav>
+  <div class="nav-actions">
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch colour theme">Dark</button>
+    <a class="cta cta-small" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp <i aria-hidden="true">↗</i></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
 </header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
+  <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Start a project</a>
+</nav>
 
 <main id="main">
-<!-- HERO -->
-<section class="hero" id="hero">
-  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
-  <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
-  <div class="hero-orbit" aria-hidden="true"><span class="orbit-ring orbit-ring-a"></span><span class="orbit-ring orbit-ring-b"></span><span class="orbit-slash"></span><span class="orbit-dot orbit-dot-e"></span><span class="orbit-dot orbit-dot-b"></span></div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow hero-item" style="--d:0"><span class="dot dot-e"></span><span class="dot dot-b"></span> ICT · Software · Web · UI/UX · Graphics</p>
-      <h1 class="hero-item" style="--d:1">We build software<br>that <em>works.</em></h1>
-      <p class="lead hero-item" style="--d:2">I am <strong>Onen Keren Godwin</strong> — software and web developer, UI/UX and graphics designer, and a crypto-aware builder in Calabar, Nigeria. Through <strong>Orwin Technology Limited</strong> I design and build complete products: the interface people touch, the system behind it, and the brand around it.</p>
-      <div class="hero-actions hero-item" style="--d:3">
-        <a class="btn btn-primary" href="https://wa.me/2349015183471?text=Hello%20Keren%2C%20I%20want%20to%20discuss%20a%20project%20with%20Orwin%20Technology%20Limited." target="_blank" rel="noopener">Chat on WhatsApp</a>
-        <a class="btn btn-ghost" href="#work">See the work</a>
-      </div>
-      <ul class="hero-points hero-item" style="--d:4">
-        <li>Plain words, exact prices, honest timelines</li>
-        <li>Design and code from one builder — nothing lost between hands</li>
-        <li>Responsive first: every screen checked on real phone widths</li>
-      </ul>
+<section class="hero">
+  <div>
+    <p class="kick">ICT · Software · Web · UI/UX · Graphics</p>
+    <h1>We build software that <em>works.</em></h1>
+    <p class="lede">I am <strong>Onen Keren Godwin</strong> in Calabar, Nigeria. Through <strong>Orwin Technology Limited</strong> I design and build complete products: the interface people touch, the system behind it, and the brand around it.</p>
+    <div class="actions">
+      <a class="cta" href="https://wa.me/2349015183471?text=Hello%20Keren%2C%20I%20want%20to%20discuss%20a%20project%20with%20Orwin%20Technology%20Limited." target="_blank" rel="noopener">Start a project <i aria-hidden="true">↗</i></a>
+      <a class="quiet" href="#work">See the work</a>
     </div>
-    <figure class="hero-portrait reveal">
-      <div class="portrait-frame">
-        <img class="portrait-photo" src="assets/keren-portrait-900.webp" srcset="assets/keren-portrait-600.webp 600w, assets/keren-portrait-900.webp 900w" sizes="(max-width: 960px) calc(100vw - 32px), 460px" alt="Portrait of Onen Keren Godwin" width="900" height="1125" fetchpriority="high">
-        <img class="portrait-chip" src="assets/mark-on-navy.svg" alt="" width="54" height="54">
-        <figcaption>
-          <strong>Onen Keren Godwin</strong>
-          <span>Founder &amp; Lead Builder</span>
-          <span class="portrait-role">Orwin Technology Limited · Calabar, Nigeria</span>
-        </figcaption>
-      </div>
-      <div class="portrait-badge">Calabar, Cross River State, Nigeria</div>
-    </figure>
+    <ul class="hero-points">
+      <li>Plain words, exact prices, honest timelines</li>
+      <li>Design and code from one builder — nothing lost between hands</li>
+      <li>Responsive first: every screen checked on real phone widths</li>
+    </ul>
   </div>
-  <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack">
-    <span>Software development</span><span>Web development</span><span>UI/UX design</span><span>Graphics &amp; branding</span><span>API integration</span><span>ICT support</span><span>Crypto-aware products</span><span>Responsive by default</span>
-  </div></div>
+  <figure class="portrait">
+    <img src="assets/keren-portrait-900.webp" srcset="assets/keren-portrait-600.webp 600w, assets/keren-portrait-900.webp 900w" sizes="(max-width: 760px) calc(100vw - 48px), 420px" alt="Portrait of Onen Keren Godwin" width="900" height="1125" fetchpriority="high">
+    <figcaption><b>Onen Keren Godwin</b><span>Founder &amp; Lead Builder · Calabar, Nigeria</span></figcaption>
+  </figure>
 </section>
 
-<!-- STATS: truthful count-up strip -->
-<section class="stats" aria-label="Orwin Technology Limited at a glance">
-  <div class="wrap stats-grid">
-    <div class="stat"><strong class="stat-num" data-count="6">6</strong><span>Projects showcased</span></div>
-    <div class="stat"><strong class="stat-num" data-count="21">21</strong><span>Brand deliverables</span></div>
-    <div class="stat"><strong class="stat-num" data-count="5">5</strong><span>Core services</span></div>
-    <div class="stat"><strong class="stat-num" data-count="1">1</strong><span>Live cooperative platform</span></div>
+<div class="facts" aria-label="Orwin Technology Limited at a glance">
+  <div><b>5</b><span>Projects showcased</span></div>
+  <div><b>192</b><span>Brand pack files</span></div>
+  <div><b>6</b><span>Services</span></div>
+  <div><b>1</b><span>Cooperative platform</span></div>
+</div>
+
+<section id="work" class="section">
+  <p class="kick">Selected work</p>
+  <h2>Real pages, shown as they are.</h2>
+  <p class="sub">Project previews below are screenshots of actual webpages, or the actual files delivered. Every project is labelled in plain words: Active, Finished, Prototype or In progress.</p>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" class="filter" data-filter="platform" aria-pressed="false">Platforms</button>
+    <button type="button" class="filter" data-filter="brand" aria-pressed="false">Brand &amp; design</button>
+    <button type="button" class="filter" data-filter="prototype" aria-pressed="false">Prototypes</button>
   </div>
+  <div class="project-grid" id="projectGrid"></div>
 </section>
 
-<!-- SERVICES -->
 <section id="services" class="section">
-  <div class="wrap">
-    <p class="eyebrow reveal">Services</p>
-    <h2 class="reveal">One builder for the whole product</h2>
-    <p class="section-lead reveal">Most projects fail between hands — the designer, the developer and the brand person never meet. Here they are the same person, so what is designed is what gets built.</p>
-    <div class="grid cards-3">
-      <article class="card reveal"><div class="card-icon" aria-hidden="true">&lt;/&gt;</div><h3>Software development</h3><p>Complete web applications with real databases, user accounts, admin panels and payment flows — built to be used daily, not demoed once.</p><ul><li>Member portals &amp; dashboards</li><li>Admin command centres</li><li>Payments, receipts &amp; records</li></ul></article>
-      <article class="card reveal"><div class="card-icon" aria-hidden="true">◎</div><h3>Web development</h3><p>Fast, responsive websites and landing pages that load well on Nigerian networks and read clearly on a 360px phone.</p><ul><li>Business &amp; portfolio websites</li><li>Progressive web apps (PWA)</li><li>SEO &amp; social sharing setup</li></ul></article>
-      <article class="card reveal"><div class="card-icon" aria-hidden="true">▦</div><h3>UI/UX design</h3><p>Interfaces designed around the people who will actually use them — big tap targets, readable contrast, calm flows, no scatter.</p><ul><li>Product &amp; dashboard design</li><li>Mobile-first responsive systems</li><li>Design systems &amp; components</li></ul></article>
-      <article class="card reveal"><div class="card-icon" aria-hidden="true">✒</div><h3>Graphics &amp; branding</h3><p>Logos, brand identity, flyers and marketing packs with one clear idea — distinctive, scalable, and consistent everywhere.</p><ul><li>Logo &amp; identity systems</li><li>Flyers, banners &amp; social packs</li><li>Print-ready files (SVG/PDF)</li></ul></article>
-      <article class="card reveal"><div class="card-icon" aria-hidden="true">⇄</div><h3>ICT &amp; API integration</h3><p>Connecting your product to payment, identity, messaging and bill-payment providers — server-side, with keys kept secret and every transaction tracked.</p><ul><li>Payment &amp; virtual accounts</li><li>Identity verification flows</li><li>Webhooks &amp; reconciliation</li></ul></article>
-      <article class="card reveal"><div class="card-icon" aria-hidden="true">⬡</div><h3>Crypto-aware building</h3><p>Products designed by someone who understands wallets, chains and on-chain records — with the same discipline: exact amounts, no double-spend, full audit trail.</p><ul><li>Wallet-aware user flows</li><li>Transaction tracking &amp; receipts</li><li>Honest, no-hype product copy</li></ul></article>
-    </div>
+  <p class="kick">Services</p>
+  <h2>One builder for the whole product</h2>
+  <p class="sub">Most projects fail between hands — the designer, the developer and the brand person never meet. Here they are the same person, so what is designed is what gets built.</p>
+  <div class="ledger">
+    <article><h3>Software development</h3><p>Complete web applications with real databases, user accounts, admin panels and payment flows — built to be used daily.</p><p class="plain-list">Member portals and dashboards · Admin panels · Payments, receipts and records</p></article>
+    <article><h3>Web development</h3><p>Fast, responsive websites that load well on Nigerian networks and read clearly on a 360px phone.</p><p class="plain-list">Business and portfolio websites · Progressive web apps · SEO and social sharing setup</p></article>
+    <article><h3>UI/UX design</h3><p>Interfaces designed around the people who will actually use them — big tap targets, readable contrast, calm flows.</p><p class="plain-list">Product and dashboard design · Mobile-first responsive systems · Design systems</p></article>
+    <article><h3>Graphics &amp; branding</h3><p>Logos and brand identity with one clear idea — distinctive, scalable, and consistent everywhere.</p><p class="plain-list">Logo and identity systems · Social design · Print-ready files (SVG/PDF)</p></article>
+    <article><h3>ICT &amp; API integration</h3><p>Connecting your product to payment, identity, messaging and bill-payment providers — server-side, with keys kept secret.</p><p class="plain-list">Payment and virtual accounts · Identity verification flows · Webhooks and reconciliation</p></article>
+    <article><h3>Crypto-aware building</h3><p>Products designed by someone who understands wallets and on-chain records — exact amounts and a full audit trail.</p><p class="plain-list">Wallet-aware user flows · Transaction tracking and receipts · Honest, no-hype copy</p></article>
   </div>
 </section>
 
-<!-- WORK -->
-<section id="work" class="section section-mist">
-  <div class="wrap">
-    <p class="eyebrow reveal">Selected work</p>
-    <h2 class="reveal">Built, shipped, and in use</h2>
-    <p class="section-lead reveal">Real products, described exactly as they are. Tap any project for the full story.</p>
-    <div class="filters reveal" id="filters" role="group" aria-label="Filter projects">
-      <span class="chip-pill" id="chipPill" aria-hidden="true"></span>
-      <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
-      <button class="chip" data-filter="platform" aria-pressed="false">Platforms</button>
-      <button class="chip" data-filter="brand" aria-pressed="false">Brand &amp; design</button>
-      <button class="chip" data-filter="prototype" aria-pressed="false">Prototypes</button>
-    </div>
-    <div class="grid cards-2" id="projectGrid"></div>
-  </div>
-</section>
-
-<!-- PROCESS -->
 <section id="process" class="section">
-  <div class="wrap">
-    <p class="eyebrow reveal">Process</p>
-    <h2 class="reveal">How a project runs</h2>
-    <ol class="steps">
-      <li class="reveal"><span class="step-num">1</span><div><h3>Talk plainly</h3><p>You explain the problem in your own words. I restate it back until we agree on exactly what is being built — and what is not.</p></div></li>
-      <li class="reveal"><span class="step-num">2</span><div><h3>Price exactly</h3><p>One clear price with the full arithmetic shown: what is included, what it costs, how long it takes. No hidden fees later.</p></div></li>
-      <li class="reveal"><span class="step-num">3</span><div><h3>Design first</h3><p>You see the screens before code is written — phone width first, because that is where your users live.</p></div></li>
-      <li class="reveal"><span class="step-num">4</span><div><h3>Build completely</h3><p>No mockups passed off as products. Working features, wired end to end, with money and records locked on the database.</p></div></li>
-      <li class="reveal"><span class="step-num">5</span><div><h3>Prove it, then ship</h3><p>Tests, responsive checks at real phone widths, and a live deployment you can open yourself. Done means shown.</p></div></li>
-    </ol>
+  <p class="kick">Process</p>
+  <h2>How a project runs</h2>
+  <ol class="steps">
+    <li><span>1</span><div><h3>Talk plainly</h3><p>You explain the problem in your own words. I restate it back until we agree on exactly what is being built — and what is not.</p></div></li>
+    <li><span>2</span><div><h3>Price exactly</h3><p>One clear price with the full arithmetic shown: what is included, what it costs, how long it takes. No hidden fees later.</p></div></li>
+    <li><span>3</span><div><h3>Design first</h3><p>You see the screens before code is written — phone width first, because that is where your users are.</p></div></li>
+    <li><span>4</span><div><h3>Build completely</h3><p>Working features, wired end to end, with money and records locked on the database.</p></div></li>
+    <li><span>5</span><div><h3>Prove it, then ship</h3><p>Tests, responsive checks at real phone widths, and a deployment you can open yourself. Done means shown.</p></div></li>
+  </ol>
+</section>
+
+<section id="capabilities" class="section">
+  <p class="kick">Capabilities</p>
+  <h2>Tools of the trade</h2>
+  <div class="ledger">
+    <article><h3>Build</h3><p>React, TypeScript, Vite, Tailwind CSS, HTML/CSS/JS, Capacitor, PWA.</p></article>
+    <article><h3>Backend &amp; data</h3><p>Supabase, PostgreSQL, row-level security, Edge Functions, REST APIs, webhooks.</p></article>
+    <article><h3>Design &amp; delivery</h3><p>UI/UX systems, brand identity, SVG/print design, Vercel, Render, GitHub.</p></article>
+  </div>
+  <div class="principles">
+    <h3>Working principles</h3>
+    <ul>
+      <li><strong>Database-locked rules.</strong> Money, access and identity rules are enforced on the server — inspecting a page must never let anyone loot a business.</li>
+      <li><strong>Every payment tracked.</strong> A unique record before any debit, a receipt after, and no double charge, double credit or double delivery.</li>
+      <li><strong>Readability first, branding second.</strong> If text cannot be read on a small phone in sunlight, the design is not finished.</li>
+      <li><strong>Honest status.</strong> What is active is called active; what is pending is called pending. No invented numbers, ever.</li>
+    </ul>
   </div>
 </section>
 
-<!-- CAPABILITIES -->
-<section class="section section-mist" id="capabilities">
-  <div class="wrap">
-    <p class="eyebrow reveal">Capabilities</p>
-    <h2 class="reveal">Tools of the trade</h2>
-    <div class="grid cards-3">
-      <article class="card reveal"><h3>Build</h3><p class="tags"><span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>HTML/CSS/JS</span><span>Capacitor</span><span>PWA</span></p></article>
-      <article class="card reveal"><h3>Backend &amp; data</h3><p class="tags"><span>Supabase</span><span>PostgreSQL</span><span>Row-level security</span><span>Edge Functions</span><span>REST APIs</span><span>Webhooks</span></p></article>
-      <article class="card reveal"><h3>Design &amp; delivery</h3><p class="tags"><span>UI/UX systems</span><span>Brand identity</span><span>SVG/print design</span><span>Vercel</span><span>Render</span><span>GitHub</span></p></article>
-    </div>
-    <div class="principles reveal">
-      <h3>Working principles</h3>
-      <ul>
-        <li><strong>Database-locked rules.</strong> Money, access and identity rules are enforced on the server — inspecting a page must never let anyone loot a business.</li>
-        <li><strong>Every payment tracked.</strong> A unique record before any debit, a receipt after, and no double charge, double credit or double delivery.</li>
-        <li><strong>Readability first, branding second.</strong> If text cannot be read on a small phone in sunlight, the design is not finished.</li>
-        <li><strong>Honest status.</strong> What is live is called live; what is pending is called pending. No invented numbers, ever.</li>
-      </ul>
-    </div>
+<section id="about" class="section about-grid">
+  <div>
+    <p class="kick">About</p>
+    <h2>Builder first,<br>salesman second.</h2>
+    <p>I am Onen Keren Godwin, based in Calabar, Cross River State. I build across the full stack of a product: the brand people recognise, the interface they touch, the software behind it, and the records that prove every naira moved correctly.</p>
+    <p>My largest build is the Örwin Cooperative Platform — a cooperative system with member portals, Ajo circles, loan workflows, bill payments, identity verification, an admin command centre and an AI assistant. Building it taught the rule I now apply to every project: <strong>if it is not locked on the database, it is not finished.</strong></p>
+    <p>Orwin Technology Limited is my technology company: ICT, software, web, UI/UX and graphics for Nigerian businesses, cooperatives and founders who want working products without inflated talk.</p>
+    <p><a class="quiet" href="#contact">Work with me</a></p>
+  </div>
+  <aside class="about-facts" aria-label="Quick facts">
+    <dl>
+      <div><dt>Name</dt><dd>Onen Keren Godwin</dd></div>
+      <div><dt>Company</dt><dd>Orwin Technology Limited</dd></div>
+      <div><dt>Base</dt><dd>Calabar, Cross River State, Nigeria</dd></div>
+      <div><dt>Focus</dt><dd>ICT · Software · Web · UI/UX · Graphics</dd></div>
+      <div><dt>Tagline</dt><dd>We build software that works.</dd></div>
+    </dl>
+  </aside>
+</section>
+
+<section id="faq" class="section narrow">
+  <p class="kick">FAQ</p>
+  <h2>Straight answers</h2>
+  <div class="faq">
+    <details><summary>What does a project cost?</summary><p>It depends on scope, and you will see the full arithmetic before we start: what is included, what each part costs, and the total. No hidden fees appear later.</p></details>
+    <details><summary>Do you design and build, or only one?</summary><p>Both. The same person designs the interface and writes the code, so nothing is lost between a designer and a developer.</p></details>
+    <details><summary>Will it work on small phones?</summary><p>Yes — responsiveness is the first priority. Every screen is checked at real phone widths (360–430px) before it is called done.</p></details>
+    <details><summary>Can you connect payments or other APIs?</summary><p>Yes. Payment, identity, messaging and bill-payment integrations are done server-side, with secret keys never exposed in the browser and every transaction tracked exactly once.</p></details>
+    <details><summary>How do we start?</summary><p>Tap a WhatsApp button and tell me what you want to build. We talk plainly, agree the exact scope and price, then design before code.</p></details>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about" class="section">
-  <div class="wrap about-grid">
-    <div class="reveal">
-      <p class="eyebrow">About</p>
-      <h2>Builder first,<br>salesman second.</h2>
-      <p>I am Onen Keren Godwin, based in Calabar, Cross River State. I build across the full stack of a product: the brand people recognise, the interface they touch, the software behind it, and the records that prove every naira moved correctly.</p>
-      <p>My largest build is the Örwin Cooperative Platform — a live cooperative system with member portals, Ajo circles, loan workflows, bill payments, identity verification, an admin command centre and an AI assistant. Building it taught the rule I now apply to every project: <strong>if it is not locked on the database, it is not finished.</strong></p>
-      <p>Orwin Technology Limited is my technology company: ICT, software, web, UI/UX and graphics for Nigerian businesses, cooperatives and founders who want working products without inflated talk.</p>
-      <a class="btn btn-ghost" href="#contact">Work with me</a>
-    </div>
-    <aside class="about-card reveal" aria-label="Quick facts">
-      <img class="about-photo" src="assets/keren-portrait-600.webp" alt="Portrait of Onen Keren Godwin" width="600" height="750" loading="lazy">
-      <img class="about-mark" src="assets/mark.svg" alt="" width="72" height="72">
-      <dl>
-        <div><dt>Name</dt><dd>Onen Keren Godwin</dd></div>
-        <div><dt>Company</dt><dd>Orwin Technology Limited</dd></div>
-        <div><dt>Base</dt><dd>Calabar, Cross River State, Nigeria</dd></div>
-        <div><dt>Focus</dt><dd>ICT · Software · Web · UI/UX · Graphics</dd></div>
-        <div><dt>Tagline</dt><dd>We build software that works.</dd></div>
-      </dl>
-    </aside>
+<section id="contact" class="contact">
+  <div>
+    <h2>Tell me what you are building.</h2>
+    <p>No form, no stress. Tap WhatsApp and your message opens ready to send — straight to my inbox. I reply personally, usually the same day.</p>
+    <p class="contact-lines">WhatsApp / Call: <a href="tel:+2349015183471">0901 518 3471</a><br>Calabar, Cross River State, Nigeria</p>
   </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq" class="section section-mist">
-  <div class="wrap narrow">
-    <p class="eyebrow reveal">FAQ</p>
-    <h2 class="reveal">Straight answers</h2>
-    <div class="faq reveal">
-      <details><summary>What does a project cost?</summary><p>It depends on scope, and you will see the full arithmetic before we start: what is included, what each part costs, and the total. No hidden fees appear later.</p></details>
-      <details><summary>Do you design and build, or only one?</summary><p>Both. The same person designs the interface and writes the code, so nothing is lost between a designer and a developer.</p></details>
-      <details><summary>Will it work on small phones?</summary><p>Yes — responsiveness is the first priority. Every screen is checked at real phone widths (360–430px) before it is called done.</p></details>
-      <details><summary>Can you connect payments or other APIs?</summary><p>Yes. Payment, identity, messaging and bill-payment integrations are done server-side, with secret keys never exposed in the browser and every transaction tracked exactly once.</p></details>
-      <details><summary>How do we start?</summary><p>Tap a WhatsApp button below and tell me what you want to build. We talk plainly, agree the exact scope and price, then design before code.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="section">
-  <div class="wrap contact-grid">
-    <div class="reveal">
-      <p class="eyebrow">Contact</p>
-      <h2>Tell me what<br>you want to build.</h2>
-      <p class="section-lead">No form, no stress. Tap WhatsApp and your message opens ready to send — straight to my inbox.</p>
-      <ul class="contact-list">
-        <li><span>WhatsApp / Call</span><a href="tel:+2349015183471">0901 518 3471</a></li>
-        <li><span>Email</span><a class="contact-email" href="mailto:kerenonen4@gmail.com">kerenonen4@gmail.com</a></li>
-        <li><span>Location</span><strong>Calabar, Cross River State, Nigeria</strong></li>
-      </ul>
-    </div>
-    <div class="wa-card reveal">
-      <p class="wa-card-eyebrow">Fastest way to reach me</p>
-      <h3>Chat on WhatsApp</h3>
-      <p>One tap opens WhatsApp with your message already written. Just press send.</p>
-      <a class="wa-big" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">
-        <svg viewBox="0 0 32 32" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 28l6.6-1.7c1.5.8 3.1 1.2 4.8 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3a9.7 9.7 0 0 1-1.5-5.2C7.4 10.2 11.3 6.4 16 6.4s8.6 3.8 8.6 8.5-3.8 8.8-8.6 8.8zm4.7-6.3c-.3-.1-1.5-.8-1.8-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a7.2 7.2 0 0 1-3.6-3.1c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a12.6 12.6 0 0 0 4.9 4.3c1.8.8 2.5.9 3.4.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
-        <span>Start WhatsApp chat<small>0901 518 3471</small></span>
-      </a>
-      <p class="wa-chips-label">Or pick your project type:</p>
-      <div class="wa-chips">
-        <a class="wa-chip" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20software%20/%20web%20application%20project." target="_blank" rel="noopener">Software / web app<span aria-hidden="true">↗</span></a>
-        <a class="wa-chip" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener">Website<span aria-hidden="true">↗</span></a>
-        <a class="wa-chip" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20UI/UX%20design%20project." target="_blank" rel="noopener">UI/UX design<span aria-hidden="true">↗</span></a>
-        <a class="wa-chip" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20logo%2C%20branding%20or%20graphics." target="_blank" rel="noopener">Logo / branding<span aria-hidden="true">↗</span></a>
-        <a class="wa-chip" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20ICT%20/%20API%20integration." target="_blank" rel="noopener">ICT / API integration<span aria-hidden="true">↗</span></a>
-        <a class="wa-chip" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">Something else<span aria-hidden="true">↗</span></a>
-      </div>
-      <p class="wa-note">I reply personally — usually the same day. Calabar, Cross River State, Nigeria.</p>
+  <div>
+    <a class="wa-big" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">Start WhatsApp chat</a>
+    <p class="wa-label">Or pick your project type:</p>
+    <div class="wa-links">
+      <a href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20software%20/%20web%20application%20project." target="_blank" rel="noopener">Software / web app ↗</a>
+      <a href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener">Website ↗</a>
+      <a href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20UI/UX%20design%20project." target="_blank" rel="noopener">UI/UX design ↗</a>
+      <a href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20logo%2C%20branding%20or%20graphics." target="_blank" rel="noopener">Logo / branding ↗</a>
+      <a href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20ICT%20/%20API%20integration." target="_blank" rel="noopener">ICT / API integration ↗</a>
+      <a href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">Something else ↗</a>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap footer-in">
-    <div class="footer-brand"><img src="assets/mark-on-navy.svg" alt="" width="52" height="52"><span class="brand-text brand-text-light"><strong>Orwin</strong><small>TECHNOLOGY LIMITED</small></span></div>
-    <p>ICT · Software · Web · UI/UX · Graphics<br>We build software that works.</p>
-    <nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-    <p class="footer-small">© <span id="year">2026</span> Orwin Technology Limited · Onen Keren Godwin · Calabar, Nigeria</p>
-  </div>
+<footer>
+  <span>Orwin Technology Limited · Calabar, Nigeria</span>
+  <nav aria-label="Footer"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <span>Call / WhatsApp <a href="tel:+2349015183471">0901 518 3471</a></span>
+  <span>© <span id="year">2026</span> Onen Keren Godwin</span>
 </footer>
+</div>
 
 <a class="wa-float" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Orwin Technology Limited on WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 28l6.6-1.7c1.5.8 3.1 1.2 4.8 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3a9.7 9.7 0 0 1-1.5-5.2C7.4 10.2 11.3 6.4 16 6.4s8.6 3.8 8.6 8.5-3.8 8.8-8.6 8.8zm4.7-6.3c-.3-.1-1.5-.8-1.8-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a7.2 7.2 0 0 1-3.6-3.1c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a12.6 12.6 0 0 0 4.9 4.3c1.8.8 2.5.9 3.4.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg></a>
-<button class="back-top" id="backTop" type="button" aria-label="Back to top" hidden><span aria-hidden="true">↑</span></button>
+
 <div class="modal-backdrop" id="modalBackdrop" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-handle" aria-hidden="true"></div>
     <div class="modal-head" id="modalHead"></div>
-    <button class="modal-close" id="modalClose" aria-label="Close project details">×</button>
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">×</button>
     <div class="modal-body" id="modalBody"></div>
     <div class="modal-foot" id="modalFoot"></div>
   </div>
