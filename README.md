@@ -39,7 +39,7 @@ Project previews on the site are screenshots of actual webpages, or the actual f
 - Direction 3 editorial design: white ground, Executive Navy, emerald, one gold accent
 - Light and dark themes with readable contrast in both
 - Plain status words — Active, Finished, Prototype, In progress
-- Real webpage screenshots (ojoro.site, rivug.store), no invented previews
+- Real webpage screenshots (Örwin public pages, rivug.store), no invented previews
 - Responsive first: checked at 360 / 390 / 430px and desktop, light and dark
 - Accessible project dialog, focus trap, reduced-motion support
 - WhatsApp-only contact: prefilled chat button and project-type links

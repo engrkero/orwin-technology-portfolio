@@ -23,19 +23,22 @@ const BRAND_DOWNLOADS=[
 ["Board resolution (DOCX)","assets/downloads/board-resolution.docx"],
 ["Company profile (DOCX)","assets/downloads/company-profile.docx"],
 ["Service agreement (DOCX)","assets/downloads/service-agreement.docx"],
-["NDA template (DOCX)","assets/downloads/nda.docx"]
+["NDA template (DOCX)","assets/downloads/nda.docx"],
+["Project brief template (DOCX)","assets/downloads/project-brief.docx"],
+["Handover note template (DOCX)","assets/downloads/handover-note.docx"],
+["Support request template (DOCX)","assets/downloads/support-request.docx"]
 ].map(([label,href])=>({label,href}));
 const PROJECTS=[
 {id:"orwin",cat:"platform",status:"Active",
 title:"Örwin Multipurpose Cooperative Society LTD",
 meta:["Cooperative platform","ojoro.site"],
-summary:"A complete cooperative platform: member portal, rotational Ajo circles, loan workflows, airtime/data/bills with cashback, identity verification, receipts, and an Admin Command Center — with an AI assistant, Ezi, inside. Previews are screenshots of the actual ojoro.site pages, captured 27 December 2026.",
+summary:"A complete cooperative platform: member portal, rotational Ajo circles, loan workflows, airtime/data/bills with cashback, identity verification, receipts, and an Admin Command Center — with an AI assistant, Ezi, inside. Previews are screenshots of the actual public pages — the Direction 3 homepage redesign and the sign-in page — captured 27 December 2026.",
 note:"Legal truth until incorporation and transfer complete: the current registered technical partner remains Kero Graphics Studio Code (KGSC), CAC BN 8007907. Orwin Technology Limited is not claimed as registered yet.",
 slides:[
-S("assets/work/web/orwin-home-desktop.webp","ojoro.site homepage — desktop screenshot"),
-S("assets/work/web/orwin-home-phone.webp","ojoro.site homepage — phone screenshot"),
-S("assets/work/web/orwin-signin-desktop.webp","ojoro.site sign-in page — desktop screenshot (the dashboard route sends signed-out visitors here)"),
-S("assets/work/web/orwin-signin-phone.webp","ojoro.site sign-in page — phone screenshot")],
+S("assets/work/web/orwin-home-desktop.webp","Örwin homepage redesign — desktop screenshot"),
+S("assets/work/web/orwin-home-phone.webp","Örwin homepage redesign — phone screenshot"),
+S("assets/work/web/orwin-signin-desktop.webp","Örwin sign-in page — desktop screenshot (the dashboard route sends signed-out visitors here)"),
+S("assets/work/web/orwin-signin-phone.webp","Örwin sign-in page — phone screenshot")],
 detail:["Member portal with Basic KYC, physical verification (PPE) workflow, transfer-deposit funding account and wallet","Rotational Ajo circles with guarantors, charges, payouts and completion certificates","Loan application, underwriting audit and manual Admin approval workflow","Airtime, data, education PINs, cable and electricity with exact cashback maths","Admin Command Center: revenue truth, supplier prices, member management, notifications","Ezi AI assistant for members and Admin, receipts with unique IDs, responsive PWA","Money rules locked on the database: unique record before every debit, exactly-once credit and delivery"],
 deliverables:["Member portal + Admin Command Center","Ajo, loans, bill payments, cashback","Identity verification + PPE workflow","Ezi AI assistant","Receipts, records, audit trails"],
 stack:"React · TypeScript · Supabase/PostgreSQL · Edge Functions · Paystack · Vercel",
@@ -59,7 +62,7 @@ S("assets/downloads/orwin-technology-limited-primary-navy.svg","Primary logo fil
 S("assets/downloads/orwin-technology-limited-primary-white.svg","Primary logo on navy — actual SVG","contain dark-slide"),
 S("assets/downloads/orwin-technology-limited-stacked-navy.svg","Stacked logo file — actual SVG","contain"),
 S("assets/downloads/orwin-technology-limited-mark-navy.svg","Mark file — actual SVG","contain")],
-detail:["Brand strategy first: one mark, one idea; services sit in the descriptor line, not drawn into the logo","Logo system: primary, descriptor, stacked, mark-only and monochrome versions in SVG and PNG","Favicon and app-icon set, letterhead, business cards, invoice, social banners and signage","Editable DOCX templates: letterhead, invoice, quotation, receipt, proposal, authorisation, board resolution, company profile, service agreement, NDA","T-shirt front, back, sleeve and left-chest print files for navy and white shirts, with print specifications","Brand guidelines: colours, typography, voice, clear space, minimum sizes, do and don't"],
+detail:["Brand strategy first: one mark, one idea; services sit in the descriptor line, not drawn into the logo","Logo system: primary, descriptor, stacked, mark-only and monochrome versions in SVG and PNG","Favicon and app-icon set, letterhead, business cards, invoice, social banners and signage","Editable DOCX templates: letterhead, invoice, quotation, receipt, proposal, authorisation, board resolution, company profile, service agreement, NDA, project brief, handover note, support request","T-shirt front, back, sleeve and left-chest print files for navy and white shirts, with print specifications","Brand guidelines: colours, typography, voice, clear space, minimum sizes, do and don't"],
 deliverables:["Logo system (SVG + PNG)","Favicon + app icons","Letterhead, invoice, cards, signage","Social banners and posts","T-shirt print files + spec","DOCX templates","Brand guidelines + sheet PDF"],
 stack:"Brand strategy · SVG identity · Print & document systems",
 downloads:BRAND_DOWNLOADS,downloadLabel:"Download brand pack"},
