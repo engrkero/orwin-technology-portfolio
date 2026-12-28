@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" width="1240" height="1754">
+<rect width="1240" height="1754" fill="#0B172A"/>
+<g transform="translate(680,-210) scale(3.4166666666666665)"><circle cx="94" cy="26" r="13" fill="#13243F"/><circle cx="146" cy="26" r="13" fill="#13243F"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#13243F" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#13243F" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#13243F" stroke-width="21" stroke-linecap="round"/></g>
+<rect x="0" y="0" width="1240" height="14" rx="0" fill="#00B67A"/>
+<rect x="0" y="14" width="1240" height="7" rx="0" fill="#C8A24A"/>
+<g transform="translate(92.0,65.5) scale(0.8541666666666666)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="329.8" y="150.86200000000002" font-family="'DejaVu Sans',Arial,sans-serif" font-size="86.1" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin</text>
+<rect x="333.8" y="183.375" width="86.1" height="4.1" rx="3" fill="#C8A24A"/>
+<text x="329.8" y="229.19660000000002" font-family="'DejaVu Sans',Arial,sans-serif" font-size="31.98" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin Technology Limited</text>
+<text x="329.8" y="260.74199999999996" font-family="'DejaVu Sans',Arial,sans-serif" font-size="19.475" font-weight="400" fill="#CBD5E1" text-anchor="start" letter-spacing="3.4850000000000003">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<text x="92" y="419.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#C8A24A" text-anchor="start" letter-spacing="7.199999999999999">CALABAR · NIGERIA</text>
+<text x="92" y="573.44" font-family="'DejaVu Sans',Arial,sans-serif" font-size="132" font-weight="700" fill="#FFFFFF" text-anchor="start">We build</text>
+<text x="92" y="717.44" font-family="'DejaVu Sans',Arial,sans-serif" font-size="132" font-weight="700" fill="#FFFFFF" text-anchor="start">software</text>
+<text x="92" y="861.44" font-family="'DejaVu Sans',Arial,sans-serif" font-size="132" font-weight="700" fill="#00B67A" text-anchor="start">that works.</text>
+<rect x="96" y="918" width="150" height="10" rx="5" fill="#C8A24A"/>
+<text x="92" y="987.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#C8A24A" text-anchor="start">01</text>
+<text x="178" y="994.64" font-family="'DejaVu Sans',Arial,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">Software development</text>
+<line x1="92" y1="1018" x2="1148" y2="1018" stroke="#263652" stroke-width="2"/>
+<text x="92" y="1075.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#C8A24A" text-anchor="start">02</text>
+<text x="178" y="1082.64" font-family="'DejaVu Sans',Arial,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">Web development</text>
+<line x1="92" y1="1106" x2="1148" y2="1106" stroke="#263652" stroke-width="2"/>
+<text x="92" y="1163.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#C8A24A" text-anchor="start">03</text>
+<text x="178" y="1170.64" font-family="'DejaVu Sans',Arial,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">UI/UX design</text>
+<line x1="92" y1="1194" x2="1148" y2="1194" stroke="#263652" stroke-width="2"/>
+<text x="92" y="1251.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#C8A24A" text-anchor="start">04</text>
+<text x="178" y="1258.64" font-family="'DejaVu Sans',Arial,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">Graphics &amp; branding</text>
+<line x1="92" y1="1282" x2="1148" y2="1282" stroke="#263652" stroke-width="2"/>
+<text x="92" y="1339.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#C8A24A" text-anchor="start">05</text>
+<text x="178" y="1346.64" font-family="'DejaVu Sans',Arial,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">ICT support</text>
+<line x1="92" y1="1370" x2="1148" y2="1370" stroke="#263652" stroke-width="2"/>
+<text x="92" y="1427.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#C8A24A" text-anchor="start">06</text>
+<text x="178" y="1434.64" font-family="'DejaVu Sans',Arial,sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">Integrations</text>
+<line x1="92" y1="1458" x2="1148" y2="1458" stroke="#263652" stroke-width="2"/>
+<rect x="0" y="1518" width="1240" height="236" rx="0" fill="#00B67A"/>
+<text x="92" y="1608.8" font-family="'DejaVu Sans',Arial,sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="start">Start a project</text>
+<text x="92" y="1689.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="52" font-weight="700" fill="#FFFFFF" text-anchor="start">WhatsApp 0901 518 3471</text>
+<text x="1148" y="1676.96" font-family="'DejaVu Sans',Arial,sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="end">rivug.store</text>
+<text x="1148" y="1599.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#D1FAE5" text-anchor="end">Orwin Technology Limited</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 800" width="2400" height="800">
+<rect width="2400" height="800" fill="#0B172A"/>
+<g transform="translate(1880,-260) scale(3.75)"><circle cx="94" cy="26" r="13" fill="#13243F"/><circle cx="146" cy="26" r="13" fill="#13243F"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#13243F" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#13243F" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#13243F" stroke-width="21" stroke-linecap="round"/></g>
+<rect x="0" y="0" width="2400" height="12" rx="0" fill="#00B67A"/>
+<rect x="0" y="12" width="2400" height="6" rx="0" fill="#C8A24A"/>
+<g transform="translate(388.91312500000004,115.0) scale(1.7916666666666667)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="887.713125" y="294.052" font-family="'DejaVu Sans',Arial,sans-serif" font-size="180.6" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin</text>
+<rect x="891.713125" y="362.25" width="180.6" height="8.6" rx="3" fill="#C8A24A"/>
+<text x="887.713125" y="458.3636" font-family="'DejaVu Sans',Arial,sans-serif" font-size="67.08" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin Technology Limited</text>
+<text x="887.713125" y="524.532" font-family="'DejaVu Sans',Arial,sans-serif" font-size="40.85" font-weight="400" fill="#CBD5E1" text-anchor="start" letter-spacing="7.3100000000000005">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<line x1="150" y1="612" x2="2250" y2="612" stroke="#263652" stroke-width="2"/>
+<text x="150" y="688.48" font-family="'DejaVu Sans',Arial,sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" text-anchor="start">We build software that works.</text>
+<text x="2250" y="682.96" font-family="'DejaVu Sans',Arial,sans-serif" font-size="38" font-weight="400" fill="#CBD5E1" text-anchor="end">Calabar, Nigeria  ·  WhatsApp 0901 518 3471  ·  rivug.store</text>
+</svg>
