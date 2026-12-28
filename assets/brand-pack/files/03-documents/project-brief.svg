@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1654 2339" width="1654" height="2339">
+<rect width="1654" height="2339" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1654" height="14" rx="0" fill="#00B67A"/>
+<rect x="0" y="14" width="1654" height="6" rx="0" fill="#C8A24A"/>
+<g transform="translate(110,58) scale(0.625)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="294" y="132.76" font-family="'DejaVu Sans',Arial,sans-serif" font-size="78.0" font-weight="700" fill="#0B172A" text-anchor="start">Orwin</text>
+<rect x="298" y="157.0" width="108.0" height="7" rx="3" fill="#C8A24A"/>
+<text x="294" y="200.53" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27.75" font-weight="700" fill="#0B172A" text-anchor="start">Orwin Technology Limited</text>
+<text x="294" y="228.25" font-family="'DejaVu Sans',Arial,sans-serif" font-size="18.75" font-weight="400" fill="#475569" text-anchor="start">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<text x="1544" y="106.48" font-family="'DejaVu Sans',Arial,sans-serif" font-size="44" font-weight="700" fill="#0B172A" text-anchor="end">PROJECT BRIEF</text>
+<text x="1544" y="152.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#475569" text-anchor="end">Ref. BRF-[0000]</text>
+<text x="1544" y="195.0" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="400" fill="#475569" text-anchor="end">Calabar, Nigeria  ·  WhatsApp 0901 518 3471</text>
+<text x="1544" y="229.0" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="400" fill="#475569" text-anchor="end">rivug.store</text>
+<line x1="110" y1="292" x2="1544" y2="292" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="340" width="1434" height="58" rx="0" fill="#0B172A"/>
+<text x="128" y="377.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Field</text>
+<text x="628" y="377.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Your answer</text>
+<line x1="110" y1="398" x2="1544" y2="398" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="340" x2="610" y2="398" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="398" width="1434" height="58" rx="0" fill="#FFFFFF"/>
+<text x="128" y="435.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Client / organisation</text>
+<text x="628" y="435.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Name]</text>
+<line x1="110" y1="456" x2="1544" y2="456" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="398" x2="610" y2="456" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="456" width="1434" height="58" rx="0" fill="#F1F5F9"/>
+<text x="128" y="493.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Contact person</text>
+<text x="628" y="493.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Name · phone · email]</text>
+<line x1="110" y1="514" x2="1544" y2="514" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="456" x2="610" y2="514" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="514" width="1434" height="58" rx="0" fill="#FFFFFF"/>
+<text x="128" y="551.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Project title</text>
+<text x="628" y="551.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Title]</text>
+<line x1="110" y1="572" x2="1544" y2="572" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="514" x2="610" y2="572" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="572" width="1434" height="58" rx="0" fill="#F1F5F9"/>
+<text x="128" y="609.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">What are we building?</text>
+<text x="628" y="609.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Website / app / brand / other]</text>
+<line x1="110" y1="630" x2="1544" y2="630" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="572" x2="610" y2="630" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="630" width="1434" height="58" rx="0" fill="#FFFFFF"/>
+<text x="128" y="667.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Who will use it?</text>
+<text x="628" y="667.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Your customers / members / staff]</text>
+<line x1="110" y1="688" x2="1544" y2="688" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="630" x2="610" y2="688" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="688" width="1434" height="58" rx="0" fill="#F1F5F9"/>
+<text x="128" y="725.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Must-have features</text>
+<text x="628" y="725.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[List the essentials]</text>
+<line x1="110" y1="746" x2="1544" y2="746" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="688" x2="610" y2="746" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="746" width="1434" height="58" rx="0" fill="#FFFFFF"/>
+<text x="128" y="783.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Nice-to-have</text>
+<text x="628" y="783.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[List extras, if budget allows]</text>
+<line x1="110" y1="804" x2="1544" y2="804" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="746" x2="610" y2="804" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="804" width="1434" height="58" rx="0" fill="#F1F5F9"/>
+<text x="128" y="841.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Examples you like</text>
+<text x="628" y="841.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Links + what you like about each]</text>
+<line x1="110" y1="862" x2="1544" y2="862" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="804" x2="610" y2="862" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="862" width="1434" height="58" rx="0" fill="#FFFFFF"/>
+<text x="128" y="899.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Budget range</text>
+<text x="628" y="899.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[₦ range]</text>
+<line x1="110" y1="920" x2="1544" y2="920" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="862" x2="610" y2="920" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="920" width="1434" height="58" rx="0" fill="#F1F5F9"/>
+<text x="128" y="957.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Deadline</text>
+<text x="628" y="957.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Date + why]</text>
+<line x1="110" y1="978" x2="1544" y2="978" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="920" x2="610" y2="978" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="978" width="1434" height="58" rx="0" fill="#FFFFFF"/>
+<text x="128" y="1015.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Content ready?</text>
+<text x="628" y="1015.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Logo, text, photos — yes / partly / no]</text>
+<line x1="110" y1="1036" x2="1544" y2="1036" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="978" x2="610" y2="1036" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="1080" width="1434" height="160" rx="14" fill="#ECFDF5"/>
+<text x="146" y="1133.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#0B172A" text-anchor="start">What happens next</text>
+<text x="146" y="1178.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Send this brief on WhatsApp (0901 518 3471). We reply with questions, then a written proposal with</text>
+<text x="146" y="1217.99" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">exact scope, timeline and price stages.</text>
+<line x1="110" y1="2221" x2="1544" y2="2221" stroke="#CBD5E1" stroke-width="2"/>
+<g transform="translate(110,2243) scale(0.18333333333333332)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="172" y="2267.08" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="700" fill="#0B172A" text-anchor="start">Orwin Technology Limited — We build software that works.</text>
+<text x="172" y="2300.16" font-family="'DejaVu Sans',Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Calabar, Nigeria  ·  WhatsApp 0901 518 3471  ·  rivug.store</text>
+<text x="1544" y="2281.08" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="end">Page 1 of 1</text>
+</svg>

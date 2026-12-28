@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1654 2339" width="1654" height="2339">
+<rect width="1654" height="2339" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1654" height="14" rx="0" fill="#00B67A"/>
+<rect x="0" y="14" width="1654" height="6" rx="0" fill="#C8A24A"/>
+<g transform="translate(110,58) scale(0.625)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="294" y="132.76" font-family="'DejaVu Sans',Arial,sans-serif" font-size="78.0" font-weight="700" fill="#0B172A" text-anchor="start">Orwin</text>
+<rect x="298" y="157.0" width="108.0" height="7" rx="3" fill="#C8A24A"/>
+<text x="294" y="200.53" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27.75" font-weight="700" fill="#0B172A" text-anchor="start">Orwin Technology Limited</text>
+<text x="294" y="228.25" font-family="'DejaVu Sans',Arial,sans-serif" font-size="18.75" font-weight="400" fill="#475569" text-anchor="start">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<text x="1544" y="106.48" font-family="'DejaVu Sans',Arial,sans-serif" font-size="44" font-weight="700" fill="#0B172A" text-anchor="end">LETTER OF AUTHORISATION</text>
+<text x="1544" y="152.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#475569" text-anchor="end">Ref. AUT-[0000]</text>
+<text x="1544" y="195.0" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="400" fill="#475569" text-anchor="end">Calabar, Nigeria  ·  WhatsApp 0901 518 3471</text>
+<text x="1544" y="229.0" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="400" fill="#475569" text-anchor="end">rivug.store</text>
+<line x1="110" y1="292" x2="1544" y2="292" stroke="#CBD5E1" stroke-width="2"/>
+<text x="110" y="360.24" font-family="'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="700" fill="#475569" text-anchor="start">DATE</text>
+<line x1="110" y1="392" x2="630" y2="392" stroke="#CBD5E1" stroke-width="2"/>
+<text x="110" y="446.24" font-family="'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="700" fill="#475569" text-anchor="start">TO</text>
+<line x1="110" y1="478" x2="1110" y2="478" stroke="#CBD5E1" stroke-width="2"/>
+<text x="110" y="549.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="400" fill="#1E293B" text-anchor="start">Dear Sir/Madam,</text>
+<text x="110" y="619.1" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="400" fill="#1E293B" text-anchor="start">I, Onen Keren Godwin, Founder &amp; Lead Builder of Orwin Technology Limited, hereby authorise</text>
+<text x="110" y="662.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="400" fill="#1E293B" text-anchor="start">[full name of authorised person], [ID type and number], to [state exactly what they may do —</text>
+<text x="110" y="706.1" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="400" fill="#1E293B" text-anchor="start">e.g. collect documents / represent the company] on behalf of Orwin Technology Limited.</text>
+<rect x="110" y="750.0" width="1434" height="58" rx="0" fill="#0B172A"/>
+<text x="128" y="787.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Authorised person</text>
+<text x="628" y="787.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">[Full name]</text>
+<line x1="110" y1="808.0" x2="1544" y2="808.0" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="750.0" x2="610" y2="808.0" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="808.0" width="1434" height="58" rx="0" fill="#FFFFFF"/>
+<text x="128" y="845.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">ID</text>
+<text x="628" y="845.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Type and number]</text>
+<line x1="110" y1="866.0" x2="1544" y2="866.0" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="808.0" x2="610" y2="866.0" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="866.0" width="1434" height="58" rx="0" fill="#F1F5F9"/>
+<text x="128" y="903.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Valid from / to</text>
+<text x="628" y="903.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Date] – [Date]</text>
+<line x1="110" y1="924.0" x2="1544" y2="924.0" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="866.0" x2="610" y2="924.0" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="110" y="924.0" width="1434" height="58" rx="0" fill="#FFFFFF"/>
+<text x="128" y="961.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">Scope</text>
+<text x="628" y="961.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="400" fill="#1E293B" text-anchor="start">[Exactly what is authorised — nothing more]</text>
+<line x1="110" y1="982.0" x2="1544" y2="982.0" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="610" y1="924.0" x2="610" y2="982.0" stroke="#CBD5E1" stroke-width="2"/>
+<text x="110" y="1051.76" font-family="'DejaVu Sans',Arial,sans-serif" font-size="28" font-weight="400" fill="#475569" text-anchor="start">Please verify by WhatsApp before acting on this letter if anything is unclear.</text>
+<text x="110" y="1133.28" font-family="'DejaVu Sans',Arial,sans-serif" font-size="29" font-weight="400" fill="#1E293B" text-anchor="start">Yours faithfully,</text>
+<line x1="110" y1="1216.6" x2="670" y2="1216.6" stroke="#0B172A" stroke-width="2"/>
+<text x="110" y="1256.36" font-family="'DejaVu Sans',Arial,sans-serif" font-size="28" font-weight="700" fill="#0B172A" text-anchor="start">Onen Keren Godwin</text>
+<text x="110" y="1293.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="400" fill="#475569" text-anchor="start">Founder &amp; Lead Builder</text>
+<text x="110" y="1330.6799999999998" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="start">Signature &amp; date: ________________________________</text>
+<g transform="translate(1354,1166.6) scale(0.7083333333333334)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="1439" y="1371.0" font-family="'DejaVu Sans',Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="middle">ORWIN TECHNOLOGY</text>
+<line x1="110" y1="2221" x2="1544" y2="2221" stroke="#CBD5E1" stroke-width="2"/>
+<g transform="translate(110,2243) scale(0.18333333333333332)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="172" y="2267.08" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="700" fill="#0B172A" text-anchor="start">Orwin Technology Limited — We build software that works.</text>
+<text x="172" y="2300.16" font-family="'DejaVu Sans',Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Calabar, Nigeria  ·  WhatsApp 0901 518 3471  ·  rivug.store</text>
+<text x="1544" y="2281.08" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="end">Page 1 of 1</text>
+</svg>
