@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1012 638" width="1012" height="638">
+<rect width="1012" height="638" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1012" height="150" rx="0" fill="#0B172A"/>
+<rect x="0" y="150" width="1012" height="7" rx="0" fill="#00B67A"/>
+<g transform="translate(44,22) scale(0.43333333333333335)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="182" y="73.83359999999999" font-family="'DejaVu Sans',Arial,sans-serif" font-size="54.08" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin</text>
+<rect x="186" y="90.64" width="74.88" height="7" rx="3" fill="#C8A24A"/>
+<text x="968" y="68.84" font-family="'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="end">Orwin Technology Limited</text>
+<text x="968" y="107.16" font-family="'DejaVu Sans',Arial,sans-serif" font-size="23" font-weight="400" fill="#C8A24A" text-anchor="end">STAFF IDENTITY CARD</text>
+<rect x="56" y="206" width="300" height="380" rx="16" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+<text x="206" y="395.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#475569" text-anchor="middle">PHOTO</text>
+<text x="404" y="235.32" font-family="'DejaVu Sans',Arial,sans-serif" font-size="21" font-weight="700" fill="#00B67A" text-anchor="start">NAME</text>
+<text x="404" y="279.28" font-family="'DejaVu Sans',Arial,sans-serif" font-size="34" font-weight="700" fill="#0B172A" text-anchor="start">[Full name]</text>
+<text x="404" y="339.32" font-family="'DejaVu Sans',Arial,sans-serif" font-size="21" font-weight="700" fill="#00B67A" text-anchor="start">ROLE</text>
+<text x="404" y="383.28" font-family="'DejaVu Sans',Arial,sans-serif" font-size="34" font-weight="700" fill="#0B172A" text-anchor="start">[Job title]</text>
+<text x="404" y="443.32" font-family="'DejaVu Sans',Arial,sans-serif" font-size="21" font-weight="700" fill="#00B67A" text-anchor="start">ID NUMBER</text>
+<text x="404" y="487.28" font-family="'DejaVu Sans',Arial,sans-serif" font-size="34" font-weight="700" fill="#0B172A" text-anchor="start">ORW-[0000]</text>
+<text x="404" y="547.32" font-family="'DejaVu Sans',Arial,sans-serif" font-size="21" font-weight="700" fill="#00B67A" text-anchor="start">VALID UNTIL</text>
+<text x="404" y="591.28" font-family="'DejaVu Sans',Arial,sans-serif" font-size="34" font-weight="700" fill="#0B172A" text-anchor="start">[MM/YYYY]</text>
+</svg>

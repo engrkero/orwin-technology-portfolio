@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 600" width="1050" height="600">
+<rect width="1050" height="600" fill="#0B172A"/>
+<rect x="0" y="0" width="1050" height="10" rx="0" fill="#00B67A"/>
+<rect x="0" y="10" width="1050" height="5" rx="0" fill="#C8A24A"/>
+<g transform="translate(64,64) scale(0.7083333333333334)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="268" y="148.728" font-family="'DejaVu Sans',Arial,sans-serif" font-size="88.4" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin</text>
+<rect x="272" y="176.2" width="122.39999999999999" height="7" rx="3" fill="#C8A24A"/>
+<text x="268" y="225.534" font-family="'DejaVu Sans',Arial,sans-serif" font-size="31.45" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin Technology Limited</text>
+<text x="268" y="256.95" font-family="'DejaVu Sans',Arial,sans-serif" font-size="21.25" font-weight="400" fill="#CBD5E1" text-anchor="start">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<text x="64" y="400.48" font-family="'DejaVu Sans',Arial,sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" text-anchor="start">Onen Keren Godwin</text>
+<text x="64" y="451.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="400" fill="#C8A24A" text-anchor="start">Founder &amp; Lead Builder</text>
+<text x="64" y="518.68" font-family="'DejaVu Sans',Arial,sans-serif" font-size="29" font-weight="400" fill="#CBD5E1" text-anchor="start">WhatsApp 0901 518 3471  ·  rivug.store</text>
+<text x="64" y="562.68" font-family="'DejaVu Sans',Arial,sans-serif" font-size="29" font-weight="400" fill="#CBD5E1" text-anchor="start">Calabar, Nigeria</text>
+</svg>

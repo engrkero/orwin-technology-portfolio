@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 600" width="1050" height="600">
+<rect width="1050" height="600" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1050" height="10" rx="0" fill="#00B67A"/>
+<rect x="0" y="10" width="1050" height="5" rx="0" fill="#C8A24A"/>
+<g transform="translate(375,70) scale(1.25)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="525" y="468.88" font-family="'DejaVu Sans',Arial,sans-serif" font-size="64" font-weight="700" fill="#0B172A" text-anchor="middle">Orwin</text>
+<rect x="455" y="492" width="140" height="7" rx="3" fill="#C8A24A"/>
+<text x="525" y="549.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="400" fill="#475569" text-anchor="middle">We build software that works.</text>
+</svg>
