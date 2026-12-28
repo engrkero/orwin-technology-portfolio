@@ -96,6 +96,12 @@ check("og:image is bench share image", html.includes("https://rivug.store/assets
 check("FAQ structured data present", html.includes('"FAQPage"'));
 check("pricing + estimator sections present", html.includes('id="pricing"') && html.includes('id="estimator"') && html.includes('id="estimatorForm"'));
 check("estimator WhatsApp summary wired", js.includes("wa.me/2349015183471") && /estimator/i.test(js));
+const priceRanges = ["₦350,000 – ₦850,000","₦850,000 – ₦2,500,000","₦1,800,000 – ₦6,000,000+","₦3,500,000 – ₦10,000,000+","₦400,000 – ₦1,500,000","₦250,000 – ₦900,000","From ₦250,000 per integration"];
+for (const r of priceRanges) check(`homepage price range present: ${r}`, html.includes(r));
+check("estimator shows matching starting range", html.includes('id="summaryRange"') && js.includes("estimatorRange") && js.includes("₦3,500,000 – ₦10,000,000+"));
+check("third-party costs separate at cost stated", /Third-party costs/.test(html) && /separate/.test(html));
+for (const [pg, r] of [["services/software-development.html","₦1,800,000 – ₦6,000,000+"],["services/web-development.html","₦350,000 – ₦850,000"],["services/ui-ux-design.html","₦400,000 – ₦1,500,000"],["services/graphics-branding.html","₦250,000 – ₦900,000"]])
+  check(`service page range: ${pg}`, read(pg).includes(r));
 check("company profile + CV downloads linked and exist",
   html.includes("assets/downloads/orwin-technology-company-profile.pdf") &&
   html.includes("assets/downloads/onen-keren-godwin-builder-cv.pdf") &&
