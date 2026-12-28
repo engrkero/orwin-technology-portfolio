@@ -39,7 +39,7 @@ check("no rivug.site anywhere", !/rivug\.site/.test(html + js + css + sitemap + 
 // 4. Contact truth.
 check("WhatsApp number wa.me/2349015183471", html.includes("wa.me/2349015183471"));
 check("display number 0901 518 3471", html.includes("0901 518 3471"));
-check("no email form / mailto", !/<form|mailto:/i.test(html));
+check("no email form / mailto (estimator form allowed)", !/mailto:|formsubmit/i.test(html));
 
 // 5. Legal truth.
 check("KGSC legal note present", js.includes("Kero Graphics Studio Code (KGSC), CAC BN 8007907"));
@@ -87,8 +87,36 @@ const oldPalette = new RegExp(["E457"+"2E","C743"+"1D","B23A"+"14","FF8A"+"5C","
 check("no previous-palette hexes or colour word in source",
   !oldPalette.test(html + js + css + thankyou + manifest + readme));
 check("theme-color matches light ground", html.includes('name="theme-color" content="#F8FAFC"'));
+const manifestJson = JSON.parse(manifest);
 check("manifest colours match logo theme",
-  manifest.includes('"background_color": "#F8FAFC"') && manifest.includes('"theme_color": "#0B172A"'));
+  manifestJson.background_color === "#F8FAFC" && manifestJson.theme_color === "#0B172A");
+
+// 12. Upgrades 2026-12-28: OG bench image, pages, estimator, downloads, PWA.
+check("og:image is bench share image", html.includes("https://rivug.store/assets/og-bench-1200x630.png") && existsSync(join(root,"assets/og-bench-1200x630.png")));
+check("FAQ structured data present", html.includes('"FAQPage"'));
+check("pricing + estimator sections present", html.includes('id="pricing"') && html.includes('id="estimator"') && html.includes('id="estimatorForm"'));
+check("estimator WhatsApp summary wired", js.includes("wa.me/2349015183471") && /estimator/i.test(js));
+check("company profile + CV downloads linked and exist",
+  html.includes("assets/downloads/orwin-technology-company-profile.pdf") &&
+  html.includes("assets/downloads/onen-keren-godwin-builder-cv.pdf") &&
+  existsSync(join(root,"assets/downloads/orwin-technology-company-profile.pdf")) &&
+  existsSync(join(root,"assets/downloads/onen-keren-godwin-builder-cv.pdf")));
+const pages = ["work/orwin-cooperative.html","services/software-development.html","services/web-development.html","services/ui-ux-design.html","services/graphics-branding.html","notes/index.html","notes/cooperative-before-going-digital.html","notes/money-rules-in-the-database.html","offline.html"];
+for (const pg of pages) {
+  const body = existsSync(join(root,pg)) ? read(pg) : "";
+  check(`page exists + no Live label: ${pg}`, body.length > 500 && !/\blive\b/i.test(strip(body)));
+}
+for (const u of ["/work/orwin-cooperative","/services/software-development","/services/web-development","/services/ui-ux-design","/services/graphics-branding","/notes/","/notes/cooperative-before-going-digital","/notes/money-rules-in-the-database"])
+  check(`sitemap has ${u}`, sitemap.includes(`https://rivug.store${u}<`));
+check("case study linked from work row data", js.includes('caseStudy:"/work/orwin-cooperative"'));
+check("service worker + install prompt + analytics wired",
+  html.includes("/install-prompt.js") && html.includes("/analytics.js") && html.includes('register("/sw.js")') &&
+  existsSync(join(root,"sw.js")) && existsSync(join(root,"install-prompt.js")) && existsSync(join(root,"analytics.js")));
+check("analytics disabled by default", /enabled\s*:\s*false/.test(read("analytics.js")));
+const renderYaml = read("render.yaml");
+check("render headers + clean-url rewrites, no catch-all",
+  renderYaml.includes("Content-Security-Policy") && renderYaml.includes("/work/orwin-cooperative.html") &&
+  !/source:\s*\/\*\s*\n\s*destination:\s*\/index\.html/.test(renderYaml));
 
 console.log(failures ? `\n${failures} check(s) FAILED` : "\nAll checks passed");
 process.exit(failures ? 1 : 0);
