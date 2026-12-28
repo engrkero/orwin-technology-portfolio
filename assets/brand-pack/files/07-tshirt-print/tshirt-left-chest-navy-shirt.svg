@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<g transform="translate(340,250) scale(2.1666666666666665)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="600" y="914.32" font-family="'DejaVu Sans',Arial,sans-serif" font-size="96" font-weight="700" fill="#FFFFFF" text-anchor="middle">Orwin</text>
+<rect x="538" y="956" width="124" height="8" rx="4" fill="#C8A24A"/>
+</svg>
