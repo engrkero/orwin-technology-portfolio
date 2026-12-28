@@ -26,8 +26,8 @@
   --shadow:#0B172A;
   --stage-panel:rgba(255,255,255,.22);
   --focus:#007A52;
-  --pad:clamp(18px,4.5vw,56px);
-  --max:1280px;
+  --pad:clamp(16px,4.5vw,56px);
+  --max:min(1440px,100%);
 }
 html[data-theme="dark"]{
   --paper:#060D1C; --panel:#0B172A; --panel-2:#12233C;
@@ -42,7 +42,8 @@ html[data-theme="dark"]{
 }
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
 body{
   margin:0;background:var(--paper);color:var(--ink);
   font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -84,7 +85,7 @@ a{color:inherit}
 .top-actions{display:flex;align-items:center;gap:10px}
 
 .btn{
-  display:inline-flex;align-items:center;gap:8px;min-height:48px;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;max-width:100%;white-space:normal;text-align:center;overflow-wrap:anywhere;
   padding:12px 22px;border:2px solid var(--line);border-radius:4px;
   font-family:"Archivo",sans-serif;font-weight:750;font-size:16px;text-decoration:none;cursor:pointer;
   box-shadow:4px 4px 0 var(--shadow);
@@ -240,10 +241,12 @@ h1{
   border-top:2px solid var(--line);border-bottom:2px solid var(--line);
   display:grid;grid-template-columns:repeat(4,1fr);
 }
-.facts div{padding:18px var(--pad) 20px;border-left:1px solid var(--line-soft)}
+.facts div{padding:18px clamp(14px,2.5vw,28px) 20px;border-left:1px solid var(--line-soft);min-width:0}
+.facts div:first-child{padding-left:var(--pad)}
+.facts div:last-child{padding-right:var(--pad)}
 .facts div:first-child{border-left:none}
 .facts b{display:block;font-size:clamp(30px,4vw,44px);font-weight:860;font-stretch:112%;line-height:1}
-.facts span{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.facts span{display:block;font-family:"IBM Plex Mono",monospace;font-size:11.5px;line-height:1.45;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);overflow-wrap:break-word}
 
 /* ---------- Sections ---------- */
 .section{max-width:var(--max);margin:0 auto;padding:clamp(52px,8vw,96px) var(--pad) 0}
@@ -318,18 +321,18 @@ p{margin:0 0 16px}
 .preview-stage{position:relative;background:var(--panel-2)}
 .preview-stage figure{margin:0;display:none}
 .preview-stage figure.is-active{display:block}
-.preview-stage img{width:100%;aspect-ratio:16/10.5;object-fit:cover;object-position:top}
+.preview-stage img{width:100%;height:auto;max-height:min(72vh,760px);object-fit:contain;object-position:center;background:var(--panel-2)}
 .preview-stage figure.contain img{object-fit:contain;padding:22px;background:var(--panel)}
 .preview-stage figure.contain.dark-slide img{background:#0B172A}
 .preview-empty{padding:44px 28px;min-height:240px;display:flex;flex-direction:column;gap:10px;justify-content:center}
 .preview-empty strong{font-size:26px;font-weight:820}
 .preview-empty span{color:var(--ink-2)}
 .preview-bar{
-  display:flex;align-items:center;gap:12px;border-top:2px solid var(--line);
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;border-top:2px solid var(--line);
   padding:10px 12px;background:var(--panel);
 }
 .car-btn{
-  min-height:44px;min-width:64px;padding:8px 14px;border:2px solid var(--line);border-radius:4px;
+  min-height:52px;min-width:72px;flex:none;padding:8px 14px;border:2px solid var(--line);border-radius:4px;
   background:var(--paper);color:var(--ink);cursor:pointer;
   font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
   box-shadow:3px 3px 0 var(--shadow);transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease;
@@ -338,7 +341,7 @@ p{margin:0 0 16px}
 .car-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--shadow)}
 .car-btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:3px 3px 0 var(--shadow)}
 .car-count{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;white-space:nowrap}
-.car-caption{font-size:13.5px;color:var(--ink-2);line-height:1.4}
+.car-caption{font-size:13.5px;color:var(--ink-2);line-height:1.4;min-width:0;overflow-wrap:break-word}
 .preview-note{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-2);margin:12px 2px 0;letter-spacing:.03em}
 .noscript-list{font-size:18px;line-height:1.9}
 
@@ -481,6 +484,9 @@ footer a[href^="tel:"]:hover{color:var(--accent-ink)}
 
 /* ---------- Responsive ---------- */
 @media (max-width:1024px){
+  .main-nav{display:none}
+  .menu-btn{display:block}
+  .top-actions .btn-small{display:none}
   .process-strip{grid-template-columns:repeat(3,1fr)}
   .process-strip article:nth-child(4){border-left:none;border-top:1px solid var(--line-soft)}
   .process-strip article:nth-child(5){border-top:1px solid var(--line-soft)}
@@ -503,7 +509,11 @@ footer a[href^="tel:"]:hover{color:var(--accent-ink)}
   .menu-btn{display:block}
   .top-actions .btn-small{display:none}
   .facts{grid-template-columns:1fr 1fr}
-  .facts div{border-top:1px solid var(--line-soft)}
+  .facts div{padding:16px 14px 18px;border-top:1px solid var(--line-soft)}
+  .facts div:first-child{padding-left:18px}
+  .facts div:last-child{padding-right:18px}
+  .facts b{font-size:clamp(26px,8vw,36px)}
+  .facts span{font-size:10.5px;letter-spacing:.07em}
   .facts div:nth-child(-n+2){border-top:none}
   .facts div:nth-child(3){border-left:none}
   .process-strip{grid-template-columns:1fr}
@@ -519,7 +529,7 @@ footer a[href^="tel:"]:hover{color:var(--accent-ink)}
   .project-plus{grid-row:1 / span 2;grid-column:2}
   .hero-bench{padding-bottom:104px}
   .portrait{width:min(52%,220px);left:0}
-  .car-caption{display:none}
+  .car-caption{flex-basis:100%;order:4}
   .brand-text small{font-size:9px;letter-spacing:.14em;white-space:nowrap}
   .bench-line{font-size:11px;letter-spacing:.1em}
   .bench-line::after{flex-basis:24px}
@@ -634,3 +644,13 @@ footer a[href^="tel:"]:hover{color:var(--accent-ink)}
 .download-links{display:flex;gap:18px;flex-wrap:wrap}
 
 .project-links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* Large screens: use the width, keep readable gutters */
+@media (min-width:1440px){
+  :root{--pad:64px}
+}
+@media (max-width:430px){
+  .actions .btn,.actions .text-link{width:100%;justify-content:center}
+  .preview-bar{gap:8px}
+  .car-btn{min-width:64px;padding:8px 10px}
+}
