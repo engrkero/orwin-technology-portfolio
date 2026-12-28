@@ -224,8 +224,9 @@ function initTheme(){
   if(!btn)return;
   function label(){
     const dark=document.documentElement.dataset.theme==="dark";
-    btn.textContent=dark?"Light":"Dark";
-    btn.setAttribute("aria-label",dark?"Light theme":"Dark theme");
+    const labelText=dark?"Switch to light theme":"Switch to dark theme";
+    btn.setAttribute("aria-label",labelText);
+    btn.setAttribute("title",labelText);
   }
   label();
   btn.addEventListener("click",()=>{
