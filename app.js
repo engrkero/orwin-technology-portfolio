@@ -45,7 +45,7 @@ S("assets/work/web/orwin-signin-phone.webp","Örwin sign-in page — phone scree
 detail:["Member portal with Basic KYC, physical verification (PPE) workflow, transfer-deposit funding account and wallet","Rotational Ajo circles with guarantors, charges, payouts and completion certificates","Loan application, underwriting audit and manual Admin approval workflow","Airtime, data, education PINs, cable and electricity with exact cashback maths","Admin Command Center: revenue truth, supplier prices, member management, notifications","Ezi AI assistant for members and Admin, receipts with unique IDs, responsive PWA","Money rules locked on the database: unique record before every debit, exactly-once credit and delivery"],
 deliverables:["Member portal + Admin Command Center","Ajo, loans, bill payments, cashback","Identity verification + PPE workflow","Ezi AI assistant","Receipts, records, audit trails"],
 stack:"React · TypeScript · Supabase/PostgreSQL · Edge Functions · Paystack · Vercel",
-link:"https://ojoro.site",linkLabel:"Open ojoro.site"},
+link:"https://ojoro.site",linkLabel:"Open ojoro.site",caseStudy:"/work/orwin-cooperative",caseStudyLabel:"Read the case study"},
 {id:"portfolio",cat:"platform",status:"Active",
 title:"This Portfolio Website",meta:["Web","rivug.store"],
 summary:"The site you are reading: a fast, build-free static portfolio with real webpage screenshots, light and dark themes, and WhatsApp-only contact.",
@@ -115,7 +115,7 @@ function projectHTML(p){
       <h4>${esc(p.downloadLabel||"Downloads")}</h4>
       <ul>${p.downloads.map(d=>`<li><a href="${esc(d.href)}" download>${esc(d.label)}</a></li>`).join("")}</ul>
     </div>`:"";
-  const link=p.link?`<p><a class="btn btn-solid" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.linkLabel)} <span aria-hidden="true">↗</span></a></p>`:"";
+  const link=p.link?`<p class="project-links"><a class="btn btn-solid" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.linkLabel)} <span aria-hidden="true">↗</span></a>${p.caseStudy?` <a class="btn btn-ghost" href="${esc(p.caseStudy)}">${esc(p.caseStudyLabel)} <span aria-hidden="true">→</span></a>`:""}</p>`:"";
   return `<article class="project" data-cat="${esc(p.cat)}" id="project-${esc(p.id)}">
     <h3 style="margin:0">
       <button class="project-head" type="button" aria-expanded="false" aria-controls="panel-${esc(p.id)}" id="head-${esc(p.id)}">
@@ -353,3 +353,60 @@ function init(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);
 else init();
+
+/* Project estimator: choices build a WhatsApp summary only.
+   No price is ever calculated or shown — the exact quote comes
+   after the conversation, with the full arithmetic. */
+/* estimator-pure:start */
+function buildEstimatorMessage(sel){
+  const lines=["Hello Orwin Technology Limited, I want to discuss a project."];
+  const details=[];
+  if(sel.projectType)details.push("Project type: "+sel.projectType);
+  if(sel.scope)details.push("Size / scope: "+sel.scope);
+  if(sel.features&&sel.features.length)details.push("Must-have features: "+sel.features.join(", "));
+  if(sel.timeline)details.push("Timeline: "+sel.timeline);
+  if(details.length){
+    lines.push("",...details,"","Please give me an exact quote after we talk.");
+  }
+  return lines.join("\n");
+}
+function buildEstimatorUrl(sel){
+  return "https://wa.me/2349015183471?text="+encodeURIComponent(buildEstimatorMessage(sel));
+}
+/* estimator-pure:end */
+
+function initEstimator(){
+  const form=document.getElementById("estimatorForm");
+  const send=document.getElementById("estimatorSend");
+  if(!form||!send)return;
+  const out={
+    projectType:document.getElementById("summaryType"),
+    scope:document.getElementById("summaryScope"),
+    features:document.getElementById("summaryFeatures"),
+    timeline:document.getElementById("summaryTimeline")
+  };
+  function selection(){
+    const picked=name=>{
+      const el=form.querySelector('input[name="'+name+'"]:checked');
+      return el?el.value:"";
+    };
+    return {
+      projectType:picked("projectType"),
+      scope:picked("scope"),
+      features:[...form.querySelectorAll('input[name="feature"]:checked')].map(el=>el.value),
+      timeline:picked("timeline")
+    };
+  }
+  function update(){
+    const sel=selection();
+    if(out.projectType)out.projectType.textContent=sel.projectType||"Not chosen yet";
+    if(out.scope)out.scope.textContent=sel.scope||"Not chosen yet";
+    if(out.features)out.features.textContent=sel.features.length?sel.features.join(", "):"None selected yet";
+    if(out.timeline)out.timeline.textContent=sel.timeline||"Not chosen yet";
+    send.href=buildEstimatorUrl(sel);
+  }
+  form.addEventListener("change",update);
+  update();
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initEstimator);
+else initEstimator();

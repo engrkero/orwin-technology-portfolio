@@ -44,7 +44,12 @@ Project previews on the site are screenshots of actual webpages, or the actual f
 - Expandable project index rows, keyboard-operable, Escape closes, reduced-motion support
 - Interactive CSS-3D hero: the Slash Ö mark as Interface / System / Brand layers (static fallback for reduced-motion, data-saver and low-end phones)
 - WhatsApp-only contact: prefilled chat button and project-type links
-- SEO: canonical, Open Graph, Twitter cards, sitemap, robots, JSON-LD
+- SEO: canonical, Open Graph, Twitter cards, sitemap, robots, JSON-LD (incl. FAQ)
+- Örwin Cooperative case study, 4 service pages, notes section (2 articles)
+- Price guidance (no invented figures) + project estimator that sends a summary on WhatsApp
+- Company profile + builder CV PDF downloads; Builder's Bench share image (assets/og-bench-1200x630.png)
+- PWA: service worker, offline page, dismissible install prompt; security/cache headers in render.yaml
+- Visit counting prepared but disabled (analytics.js) pending owner account decision
 
 ## Run locally
 
@@ -70,7 +75,10 @@ assets/             logo, favicons, portrait
 assets/work/web/    screenshots of actual webpages
 assets/work/sentinel/ prototype diagrams
 assets/downloads/   brand ZIP, PDFs, SVG logos, DOCX templates
-proof/              responsive proof screenshots
+work/ services/ notes/  case study, service pages, notes articles
+pages.css           subpage additions
+sw.js offline.html  PWA service worker + offline fallback
+proof/              responsive proof screenshots (gitignored)
 ```
 
 ## Contact — WhatsApp only
