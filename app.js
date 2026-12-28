@@ -354,10 +354,34 @@ function init(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);
 else init();
 
-/* Project estimator: choices build a WhatsApp summary only.
-   No price is ever calculated or shown — the exact quote comes
-   after the conversation, with the full arithmetic. */
+/* Project estimator: choices build a WhatsApp summary and show the
+   matching professional starting range. The exact quote still comes
+   after the conversation, in writing, with the full arithmetic. */
 /* estimator-pure:start */
+function estimatorRange(sel){
+  const f=(sel.features||[]);
+  const has=name=>f.includes(name);
+  switch(sel.projectType){
+    case "Website":
+      if(has("Payments")||has("API integration")||/^Large/.test(sel.scope||""))
+        return "₦850,000 – ₦2,500,000 (website with booking / online store)";
+      return "₦350,000 – ₦850,000 (business website)";
+    case "Software / web app":
+      if(/^Large/.test(sel.scope||"")||(has("User accounts")&&has("Payments")&&has("Admin panel")))
+        return "₦3,500,000 – ₦10,000,000+ (complex platform)";
+      return "₦1,800,000 – ₦6,000,000+ (custom web application / portal / dashboard)";
+    case "UI/UX design":
+      return "₦400,000 – ₦1,500,000 (UI/UX design)";
+    case "Logo / branding":
+      return "₦250,000 – ₦900,000 (logo & brand identity)";
+    case "ICT / API integration":
+      return "From ₦250,000 per integration";
+    case "Something else":
+      return "Depends on scope — see the starting ranges above";
+    default:
+      return "";
+  }
+}
 function buildEstimatorMessage(sel){
   const lines=["Hello Orwin Technology Limited, I want to discuss a project."];
   const details=[];
@@ -365,6 +389,8 @@ function buildEstimatorMessage(sel){
   if(sel.scope)details.push("Size / scope: "+sel.scope);
   if(sel.features&&sel.features.length)details.push("Must-have features: "+sel.features.join(", "));
   if(sel.timeline)details.push("Timeline: "+sel.timeline);
+  const range=estimatorRange(sel);
+  if(range)details.push("Starting range shown on site: "+range);
   if(details.length){
     lines.push("",...details,"","Please give me an exact quote after we talk.");
   }
@@ -383,7 +409,8 @@ function initEstimator(){
     projectType:document.getElementById("summaryType"),
     scope:document.getElementById("summaryScope"),
     features:document.getElementById("summaryFeatures"),
-    timeline:document.getElementById("summaryTimeline")
+    timeline:document.getElementById("summaryTimeline"),
+    range:document.getElementById("summaryRange")
   };
   function selection(){
     const picked=name=>{
@@ -403,6 +430,7 @@ function initEstimator(){
     if(out.scope)out.scope.textContent=sel.scope||"Not chosen yet";
     if(out.features)out.features.textContent=sel.features.length?sel.features.join(", "):"None selected yet";
     if(out.timeline)out.timeline.textContent=sel.timeline||"Not chosen yet";
+    if(out.range)out.range.textContent=estimatorRange(sel)||"Choose a project type to see the starting range";
     send.href=buildEstimatorUrl(sel);
   }
   form.addEventListener("change",update);

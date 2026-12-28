@@ -545,6 +545,10 @@ footer a[href^="tel:"]:hover{color:var(--accent-ink)}
 }
 
 /* ---------- Price guidance + project estimator ---------- */
+.price-ranges{margin:0 0 18px}
+.price-row{align-items:center}
+.price-amount{font-size:clamp(19px,2.4vw,26px)!important;font-weight:840!important;color:var(--ink)!important;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.pricing-note{color:var(--ink-2);font-size:16px;max-width:52em;margin:0 0 34px}
 .pricing-grid{
   display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);
   gap:clamp(28px,5vw,56px);align-items:start;
@@ -624,6 +628,7 @@ footer a[href^="tel:"]:hover{color:var(--accent-ink)}
   .estimator-options{grid-template-columns:1fr}
   .estimator-option{min-height:56px}
   .pricing-actions .btn{width:100%;justify-content:center}
+  .price-amount{white-space:normal;text-align:left}
 }
 
 .download-links{display:flex;gap:18px;flex-wrap:wrap}
