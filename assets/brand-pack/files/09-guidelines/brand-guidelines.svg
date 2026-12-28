@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1654 2339" width="1654" height="2339">
+<rect width="1654" height="2339" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1654" height="640" rx="0" fill="#0B172A"/>
+<rect x="0" y="640" width="1654" height="10" rx="0" fill="#00B67A"/>
+<rect x="0" y="650" width="1654" height="6" rx="0" fill="#C8A24A"/>
+<g transform="translate(110,80) scale(0.75)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="324" y="169.712" font-family="'DejaVu Sans',Arial,sans-serif" font-size="93.60000000000001" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin</text>
+<rect x="328" y="198.8" width="129.6" height="7" rx="3" fill="#C8A24A"/>
+<text x="324" y="251.036" font-family="'DejaVu Sans',Arial,sans-serif" font-size="33.3" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin Technology Limited</text>
+<text x="324" y="284.3" font-family="'DejaVu Sans',Arial,sans-serif" font-size="22.5" font-weight="400" fill="#CBD5E1" text-anchor="start">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<text x="110" y="473.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="80" font-weight="700" fill="#FFFFFF" text-anchor="start">Brand Guidelines</text>
+<text x="110" y="541.44" font-family="'DejaVu Sans',Arial,sans-serif" font-size="32" font-weight="400" fill="#C8A24A" text-anchor="start">Identity &amp; Brand Pack v2 · 28 December 2026</text>
+<rect x="110" y="744" width="10" height="38" rx="0" fill="#00B67A"/>
+<text x="138" y="771.28" font-family="'DejaVu Sans',Arial,sans-serif" font-size="34" font-weight="700" fill="#0B172A" text-anchor="start">The logo</text>
+<rect x="110" y="806" width="700" height="330" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<g transform="translate(160,876) scale(0.5833333333333334)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="334" y="945.776" font-family="'DejaVu Sans',Arial,sans-serif" font-size="72.8" font-weight="700" fill="#0B172A" text-anchor="start">Orwin</text>
+<rect x="338" y="968.4" width="100.8" height="7" rx="3" fill="#C8A24A"/>
+<text x="334" y="1009.028" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25.9" font-weight="700" fill="#0B172A" text-anchor="start">Orwin Technology Limited</text>
+<text x="334" y="1034.8999999999999" font-family="'DejaVu Sans',Arial,sans-serif" font-size="17.5" font-weight="400" fill="#475569" text-anchor="start">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<text x="160" y="1111.92" font-family="'DejaVu Sans',Arial,sans-serif" font-size="26" font-weight="700" fill="#0B172A" text-anchor="start">Primary — navy on white</text>
+<rect x="844" y="806" width="700" height="330" rx="14" fill="#0B172A"/>
+<g transform="translate(894,876) scale(0.5833333333333334)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="1068" y="945.776" font-family="'DejaVu Sans',Arial,sans-serif" font-size="72.8" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin</text>
+<rect x="1072" y="968.4" width="100.8" height="7" rx="3" fill="#C8A24A"/>
+<text x="1068" y="1009.028" font-family="'DejaVu Sans',Arial,sans-serif" font-size="25.9" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin Technology Limited</text>
+<text x="1068" y="1034.8999999999999" font-family="'DejaVu Sans',Arial,sans-serif" font-size="17.5" font-weight="400" fill="#CBD5E1" text-anchor="start">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<text x="894" y="1111.92" font-family="'DejaVu Sans',Arial,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="start">Reversed — white on navy</text>
+<rect x="110" y="1186" width="700" height="300" rx="14" fill="#F1F5F9"/>
+<g transform="translate(360,1216) scale(0.8333333333333334)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="160" y="1457.92" font-family="'DejaVu Sans',Arial,sans-serif" font-size="26" font-weight="700" fill="#0B172A" text-anchor="start">Mark only — avatars, favicons, stamps</text>
+<rect x="844" y="1186" width="700" height="300" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="894" y="1226" width="600" height="200" rx="0" fill="none" stroke="#00B67A" stroke-width="3"/>
+<g transform="translate(1044,1241) scale(0.7083333333333334)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="894" y="1457.92" font-family="'DejaVu Sans',Arial,sans-serif" font-size="26" font-weight="700" fill="#0B172A" text-anchor="start">Clear space = height of one dot, all round</text>
+<text x="110" y="1568.68" font-family="'DejaVu Sans',Arial,sans-serif" font-size="29" font-weight="400" fill="#1E293B" text-anchor="start">Always use the supplied logo files. Never redraw, stretch, recolour, add shadows or place the navy</text>
+<text x="110" y="1610.73" font-family="'DejaVu Sans',Arial,sans-serif" font-size="29" font-weight="400" fill="#1E293B" text-anchor="start">logo on a dark background. Minimum size: 28 mm wide in print, 110 px on screen (mark alone: 16</text>
+<text x="110" y="1652.78" font-family="'DejaVu Sans',Arial,sans-serif" font-size="29" font-weight="400" fill="#1E293B" text-anchor="start">px).</text>
+<line x1="110" y1="2221" x2="1544" y2="2221" stroke="#CBD5E1" stroke-width="2"/>
+<g transform="translate(110,2243) scale(0.18333333333333332)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#0B172A" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#0B172A" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="172" y="2267.08" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="700" fill="#0B172A" text-anchor="start">Orwin Technology Limited — We build software that works.</text>
+<text x="172" y="2300.16" font-family="'DejaVu Sans',Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Calabar, Nigeria  ·  WhatsApp 0901 518 3471  ·  rivug.store</text>
+<text x="1544" y="2281.08" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="end">Page 1 of 3</text>
+</svg>
