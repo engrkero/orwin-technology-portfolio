@@ -1,3 +1,21 @@
+# Orwin Technology Limited portfolio — Render static site (rivug.store)
+#
+# Routing: NO catch-all rewrite. The old `/* -> /index.html` rewrite would
+# swallow the new multi-pages (work/, services/, notes/, ...). Render static
+# serving now resolves real files and directory index pages directly, and
+# unknown paths return a genuine 404 instead of a soft-404 homepage.
+# If a future page is a bare file (e.g. work.html) that needs a clean URL,
+# add one explicit rewrite per page here — never a /* catch-all.
+#
+# Headers apply only on Render deploy; they cannot be verified locally.
+# CSP note: script-src keeps 'unsafe-inline' ONLY because index.html carries
+# a small inline theme-boot script (sets data-theme before first paint to
+# avoid a flash). If that script is ever moved to an external file, drop
+# 'unsafe-inline'. style-src is 'self' only: inline <style> blocks and
+# style="" attributes are blocked — all page CSS must live in styles.css
+# (offline.html therefore links styles.css; install-prompt.js styles via
+# CSSOM, which CSP does not block). When analytics is enabled (see
+# analytics.js), add the chosen provider origin to script-src/connect-src.
 services:
   - type: web
     name: orwin-technology-portfolio
@@ -6,5 +24,76 @@ services:
     staticPublishPath: .
     routes:
       - type: rewrite
-        source: /*
-        destination: /index.html
+        source: /work/orwin-cooperative
+        destination: /work/orwin-cooperative.html
+      - type: rewrite
+        source: /services/software-development
+        destination: /services/software-development.html
+      - type: rewrite
+        source: /services/web-development
+        destination: /services/web-development.html
+      - type: rewrite
+        source: /services/ui-ux-design
+        destination: /services/ui-ux-design.html
+      - type: rewrite
+        source: /services/graphics-branding
+        destination: /services/graphics-branding.html
+      - type: rewrite
+        source: /notes/cooperative-before-going-digital
+        destination: /notes/cooperative-before-going-digital.html
+      - type: rewrite
+        source: /notes/money-rules-in-the-database
+        destination: /notes/money-rules-in-the-database.html
+    headers:
+      # --- Security headers on every response ---
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: "camera=(), microphone=(), geolocation=()"
+      # --- Cache: HTML always revalidates (no stale-page trap) ---
+      - path: /
+        name: Cache-Control
+        value: "no-cache, must-revalidate"
+      - path: /*.html
+        name: Cache-Control
+        value: "no-cache, must-revalidate"
+      # Service worker + manifest must never be served stale.
+      - path: /sw.js
+        name: Cache-Control
+        value: "no-cache, must-revalidate"
+      - path: /site.webmanifest
+        name: Cache-Control
+        value: "no-cache, must-revalidate"
+      # Unversioned root JS/CSS: revalidate so fixes land immediately.
+      - path: /*.js
+        name: Cache-Control
+        value: "no-cache, must-revalidate"
+      - path: /*.css
+        name: Cache-Control
+        value: "no-cache, must-revalidate"
+      # Crawler files: short cache so sitemap/robots updates propagate.
+      - path: /robots.txt
+        name: Cache-Control
+        value: "public, max-age=3600"
+      - path: /sitemap.xml
+        name: Cache-Control
+        value: "public, max-age=3600"
+      # --- Cache: assets (fonts, images, icons) long + immutable ---
+      # Caveat: filenames under /assets are not content-hashed, so replacing
+      # a file at the same URL (e.g. a regenerated brand-pack download) will
+      # not reach returning visitors until the year expires. Rename the file
+      # when its contents change, or shorten this rule for /assets/downloads/*.
+      - path: /assets/*
+        name: Cache-Control
+        value: "public, max-age=31536000, immutable"

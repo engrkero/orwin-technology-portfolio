@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline — Orwin Technology Limited</title>
+<meta name="description" content="You are offline. Orwin Technology Limited — ICT, software, web, UI/UX and graphics, Calabar, Nigeria.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B172A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<!-- No inline <style>: the Render CSP is style-src 'self'. This page reuses
+     the cached styles.css bench classes; the small script below only adds
+     layout via CSSOM, which CSP does not block. -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="main">
+<section class="section" id="offlineCard">
+  <p class="bench-line">Orwin Technology Limited — Offline</p>
+  <h1>No connection<br>right now.</h1>
+  <p class="lede">This page could not load because your device is offline. Check your data or Wi-Fi, then try again — the bench will still be here.</p>
+  <div class="actions">
+    <button class="btn btn-solid" id="retryBtn" type="button">Try again</button>
+    <a class="btn btn-ghost" href="https://wa.me/2349015183471?text=Hello%20Orwin%20Technology%20Limited%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp 0901 518 3471</a>
+  </div>
+  <p>Call / WhatsApp: <a href="tel:+2349015183471">0901 518 3471</a><br>
+  Calabar, Cross River State, Nigeria</p>
+</section>
+</main>
+<script>
+(function () {
+  var card = document.getElementById("offlineCard");
+  if (card) {
+    card.style.maxWidth = "720px";
+    card.style.margin = "0 auto";
+    card.style.paddingTop = "64px";
+    card.style.paddingBottom = "64px";
+  }
+  function retry() { window.location.reload(); }
+  var btn = document.getElementById("retryBtn");
+  if (btn) btn.addEventListener("click", retry);
+  // Come back automatically the moment the connection returns.
+  window.addEventListener("online", retry);
+})();
+</script>
+</body>
+</html>
