@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+<rect width="1080" height="1080" fill="#0B172A"/>
+<g transform="translate(650,-150) scale(2.5833333333333335)"><circle cx="94" cy="26" r="13" fill="#13243F"/><circle cx="146" cy="26" r="13" fill="#13243F"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#13243F" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#13243F" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#13243F" stroke-width="21" stroke-linecap="round"/></g>
+<rect x="0" y="0" width="1080" height="12" rx="0" fill="#00B67A"/>
+<rect x="0" y="12" width="1080" height="6" rx="0" fill="#C8A24A"/>
+<g transform="translate(80.0,55.0) scale(0.7916666666666666)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="300.4" y="134.11599999999999" font-family="'DejaVu Sans',Arial,sans-serif" font-size="79.8" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin</text>
+<rect x="304.4" y="164.25" width="79.8" height="4" rx="3" fill="#C8A24A"/>
+<text x="300.4" y="206.7188" font-family="'DejaVu Sans',Arial,sans-serif" font-size="29.64" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin Technology Limited</text>
+<text x="300.4" y="235.956" font-family="'DejaVu Sans',Arial,sans-serif" font-size="18.05" font-weight="400" fill="#CBD5E1" text-anchor="start" letter-spacing="3.2300000000000004">ICT · SOFTWARE · WEB · UI/UX · GRAPHICS</text>
+<text x="80" y="374.08" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="700" fill="#C8A24A" text-anchor="start" letter-spacing="5.76">ORWIN TECHNOLOGY LIMITED · CALABAR</text>
+<text x="80" y="491.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="80" font-weight="700" fill="#FFFFFF" text-anchor="start">[Your headline</text>
+<text x="80" y="589.6" font-family="'DejaVu Sans',Arial,sans-serif" font-size="80" font-weight="700" fill="#00B67A" text-anchor="start">goes here.]</text>
+<rect x="84" y="638" width="120" height="8" rx="4" fill="#C8A24A"/>
+<text x="80" y="716.04" font-family="'DejaVu Sans',Arial,sans-serif" font-size="37" font-weight="400" fill="#CBD5E1" text-anchor="start">[One or two plain sentences. Say what it is,</text>
+<text x="80" y="769.6899999999999" font-family="'DejaVu Sans',Arial,sans-serif" font-size="37" font-weight="400" fill="#CBD5E1" text-anchor="start">who it helps, and what to do next.]</text>
+<line x1="80" y1="852" x2="1000" y2="852" stroke="#263652" stroke-width="2"/>
+<text x="80" y="898.08" font-family="'DejaVu Sans',Arial,sans-serif" font-size="24" font-weight="700" fill="#CBD5E1" text-anchor="start" letter-spacing="2">SOFTWARE  ·  WEB  ·  UI/UX  ·  GRAPHICS  ·  ICT</text>
+<rect x="80" y="940" width="920" height="88" rx="16" fill="#00B67A"/>
+<text x="540" y="997.28" font-family="'DejaVu Sans',Arial,sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">WhatsApp 0901 518 3471  ·  rivug.store</text>
+</svg>

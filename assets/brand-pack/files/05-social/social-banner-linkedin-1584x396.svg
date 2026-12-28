@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="1584" height="396">
+<rect width="1584" height="396" fill="#0B172A"/>
+<g transform="translate(1203.94,-147.12) scale(2.5541666666666667)"><circle cx="94" cy="26" r="13" fill="#13243F"/><circle cx="146" cy="26" r="13" fill="#13243F"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#13243F" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#13243F" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#13243F" stroke-width="21" stroke-linecap="round"/></g>
+<rect x="0" y="0" width="1584" height="10" rx="0" fill="#00B67A"/>
+<rect x="0" y="10" width="1584" height="5" rx="0" fill="#C8A24A"/>
+<g transform="translate(87.0,93.0) scale(0.7583333333333333)"><circle cx="94" cy="26" r="13" fill="#00B67A"/><circle cx="146" cy="26" r="13" fill="#3B82F6"/><path d="M187.7 115.4 A72 72 0 0 1 88.4 204.7" fill="none" stroke="#FFFFFF" stroke-width="34"/><path d="M55.3 171.6 A72 72 0 1 1 187.7 115.4" fill="none" stroke="#FFFFFF" stroke-width="34"/><line x1="94" y1="184" x2="146" y2="96" stroke="#00B67A" stroke-width="21" stroke-linecap="round"/></g>
+<text x="298.12" y="168.7848" font-family="'DejaVu Sans',Arial,sans-serif" font-size="76.44" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin</text>
+<rect x="302.12" y="197.64999999999998" width="76.44" height="4" rx="3" fill="#C8A24A"/>
+<text x="298.12" y="250.16064" font-family="'DejaVu Sans',Arial,sans-serif" font-size="28.392" font-weight="700" fill="#FFFFFF" text-anchor="start">Orwin Technology Limited</text>
+<line x1="750" y1="87" x2="750" y2="308" stroke="#263652" stroke-width="2"/>
+<text x="798" y="136.4" font-family="'DejaVu Sans',Arial,sans-serif" font-size="45" font-weight="700" fill="#FFFFFF" text-anchor="start">We build software</text>
+<text x="798" y="194.4" font-family="'DejaVu Sans',Arial,sans-serif" font-size="45" font-weight="700" fill="#00B67A" text-anchor="start">that works.</text>
+<text x="798" y="310.76" font-family="'DejaVu Sans',Arial,sans-serif" font-size="28" font-weight="700" fill="#C8A24A" text-anchor="start">rivug.store  ·  WhatsApp 0901 518 3471</text>
+</svg>
