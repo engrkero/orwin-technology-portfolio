@@ -13,7 +13,7 @@
  */
 "use strict";
 
-var CACHE_VERSION = "v1";
+var CACHE_VERSION = "v2-20261228";
 var SHELL_CACHE = "orwin-shell-" + CACHE_VERSION;
 var ASSET_CACHE = "orwin-assets-" + CACHE_VERSION;
 
