@@ -5,36 +5,59 @@
    of actual webpages, or the actual files delivered. Nothing invented. */
 const S=(src,caption,cls)=>({src,caption,cls:cls||""});
 const BRAND_DOWNLOADS=[
-["Full brand pack (ZIP, everything)","assets/downloads/orwin-technology-limited-brand-pack.zip"],
-["Letterhead (PDF)","assets/downloads/letterhead-a4.pdf"],
-["Invoice (PDF)","assets/downloads/invoice-a4.pdf"],
-["Brand sheet (PDF)","assets/downloads/brand-sheet.pdf"],
-["Primary logo (SVG)","assets/downloads/orwin-technology-limited-primary-navy.svg"],
-["Primary logo on navy (SVG)","assets/downloads/orwin-technology-limited-primary-white.svg"],
-["Stacked logo (SVG)","assets/downloads/orwin-technology-limited-stacked-navy.svg"],
-["Mark (SVG)","assets/downloads/orwin-technology-limited-mark-navy.svg"],
-["Favicon (SVG)","assets/downloads/favicon.svg"],
-["App icon (SVG)","assets/downloads/app-icon-1024.svg"],
-["Letterhead template (DOCX)","assets/downloads/letterhead.docx"],
-["Invoice template (DOCX)","assets/downloads/invoice.docx"],
-["Quotation template (DOCX)","assets/downloads/quotation.docx"],
-["Receipt template (DOCX)","assets/downloads/receipt.docx"],
-["Proposal template (DOCX)","assets/downloads/proposal.docx"],
-["Letter of authorisation (DOCX)","assets/downloads/letter-of-authorisation.docx"],
-["Board resolution (DOCX)","assets/downloads/board-resolution.docx"],
-["Company profile (DOCX)","assets/downloads/company-profile.docx"],
-["Service agreement (DOCX)","assets/downloads/service-agreement.docx"],
-["NDA template (DOCX)","assets/downloads/nda.docx"],
-["Project brief template (DOCX)","assets/downloads/project-brief.docx"],
-["Handover note template (DOCX)","assets/downloads/handover-note.docx"],
-["Support request template (DOCX)","assets/downloads/support-request.docx"]
+["Full brand pack v2 (ZIP, all 236 files)","assets/downloads/orwin-technology-limited-brand-pack-v2.zip"],
+["Brand book (PDF, 53 pages)","assets/downloads/orwin-technology-limited-brand-book.pdf"],
+["Letterhead (PDF)","assets/brand-pack/files/03-documents/letterhead.pdf"],
+["Invoice (PDF)","assets/brand-pack/files/03-documents/invoice.pdf"],
+["Master Services Agreement (PDF, 9 pages)","assets/brand-pack/files/03-documents/service-agreement.pdf"],
+["Brand guidelines (PDF)","assets/brand-pack/files/09-guidelines/brand-guidelines.pdf"],
+["Colour & type sheet (PDF)","assets/brand-pack/files/09-guidelines/colour-and-type-sheet.pdf"],
+["Primary logo (SVG)","assets/brand-pack/files/01-logo/orwin-technology-limited-primary-navy.svg"],
+["Primary logo on navy (SVG)","assets/brand-pack/files/01-logo/orwin-technology-limited-primary-white.svg"],
+["Stacked logo (SVG)","assets/brand-pack/files/01-logo/orwin-technology-limited-stacked-navy.svg"],
+["Mark (SVG)","assets/brand-pack/files/01-logo/orwin-technology-limited-mark-navy.svg"],
+["Favicon (SVG)","assets/brand-pack/files/02-favicon-app-icon/favicon.svg"],
+["App icon (PNG)","assets/brand-pack/files/02-favicon-app-icon/app-icon-1024.png"],
+["Letterhead template (DOCX)","assets/brand-pack/files/10-docx-templates/letterhead.docx"],
+["Invoice template (DOCX)","assets/brand-pack/files/10-docx-templates/invoice.docx"],
+["Quotation template (DOCX)","assets/brand-pack/files/10-docx-templates/quotation.docx"],
+["Receipt template (DOCX)","assets/brand-pack/files/10-docx-templates/receipt.docx"],
+["Proposal template (DOCX)","assets/brand-pack/files/10-docx-templates/proposal.docx"],
+["Letter of authorisation (DOCX)","assets/brand-pack/files/10-docx-templates/letter-of-authorisation.docx"],
+["Board resolution (DOCX)","assets/brand-pack/files/10-docx-templates/board-resolution.docx"],
+["Company profile (DOCX)","assets/brand-pack/files/10-docx-templates/company-profile.docx"],
+["Service agreement (DOCX)","assets/brand-pack/files/10-docx-templates/service-agreement.docx"],
+["NDA template (DOCX)","assets/brand-pack/files/10-docx-templates/nda.docx"],
+["Project brief template (DOCX)","assets/brand-pack/files/10-docx-templates/project-brief.docx"],
+["Handover note template (DOCX)","assets/brand-pack/files/10-docx-templates/handover-note.docx"],
+["Support request template (DOCX)","assets/brand-pack/files/10-docx-templates/support-request.docx"]
+].map(([label,href])=>({label,href}));
+
+const COOP_DOWNLOADS=[
+["Cooperative brand pack v2 (ZIP, all 284 files)","assets/downloads/orwin-cooperative-brand-pack-v2.zip"],
+["Cooperative brand book (PDF, 73 pages)","assets/downloads/orwin-cooperative-brand-book.pdf"],
+["Cooperative letterhead (PDF)","assets/cooperative-brand-pack/files/03-documents/letterhead.pdf"],
+["Member ID card front (PDF)","assets/cooperative-brand-pack/files/04-cards-id-certificate/id-card-front.pdf"],
+["Ajo Completion Certificate (PDF)","assets/cooperative-brand-pack/files/04-cards-id-certificate/certificate.pdf"],
+["Brand guidelines (PDF)","assets/cooperative-brand-pack/files/09-guidelines/brand-guidelines.pdf"],
+["Crest logo (SVG)","assets/cooperative-brand-pack/files/01-logo/orwin-cooperative-primary-navy.svg"],
+["Crest logo on navy (SVG)","assets/cooperative-brand-pack/files/01-logo/orwin-cooperative-primary-white.svg"]
+].map(([label,href])=>({label,href}));
+
+const WALLET_DOWNLOADS=[
+["Orwin Wallet logo pack (ZIP, 27 files)","assets/downloads/orwin-wallet-logo-pack.zip"],
+["Approved logo (SVG)","assets/work/wallet/orwin-wallet-mark-navy.svg"],
+["Monochrome black logo (SVG)","assets/work/wallet/orwin-wallet-mark-mono-black.svg"],
+["Monochrome white logo (SVG)","assets/work/wallet/orwin-wallet-mark-mono-white.svg"],
+["Logo representations sheet (WebP)","assets/work/wallet/wallet-logo-representations.webp"],
+["Orwin Wallet roadmap (PDF)","assets/downloads/orwin-wallet-roadmap.pdf"]
 ].map(([label,href])=>({label,href}));
 
 const PROJECTS=[
 {id:"orwin",cat:"platform",status:"Active",
 title:"Örwin Multipurpose Cooperative Society LTD",
 meta:["Cooperative platform","ojoro.site"],
-summary:"A complete cooperative platform: member portal, rotational Ajo circles, loan workflows, airtime/data/bills with cashback, identity verification, receipts, and an Admin Command Center — with an AI assistant, Ezi, inside.",
+summary:"A complete cooperative platform and its full identity: 104 branding items and 284 files — crest suite, Admin-matched documents, member ID, certificates and print — listed under Cooperative branding. The platform: member portal, rotational Ajo circles, loan workflows, airtime/data/bills with cashback, identity verification, receipts, and an Admin Command Center — with an AI assistant, Ezi, inside.",
 previewNote:"Screenshot preview — ojoro.site blocks embedding, so open it directly to use it.",
 note:"Legal truth until incorporation and transfer complete: the current registered technical partner remains Kero Graphics Studio Code (KGSC), CAC BN 8007907. Orwin Technology Limited is not claimed as registered yet.",
 slides:[
@@ -42,10 +65,24 @@ S("assets/work/web/orwin-home-desktop.webp","Örwin homepage — desktop screens
 S("assets/work/web/orwin-home-phone.webp","Örwin homepage — phone screenshot of the public page"),
 S("assets/work/web/orwin-signin-desktop.webp","Örwin sign-in page — desktop screenshot"),
 S("assets/work/web/orwin-signin-phone.webp","Örwin sign-in page — phone screenshot")],
-detail:["Member portal with Basic KYC, physical verification (PPE) workflow, transfer-deposit funding account and wallet","Rotational Ajo circles with guarantors, charges, payouts and completion certificates","Loan application, underwriting audit and manual Admin approval workflow","Airtime, data, education PINs, cable and electricity with exact cashback maths","Admin Command Center: revenue truth, supplier prices, member management, notifications","Ezi AI assistant for members and Admin, receipts with unique IDs, responsive PWA","Money rules locked on the database: unique record before every debit, exactly-once credit and delivery"],
-deliverables:["Member portal + Admin Command Center","Ajo, loans, bill payments, cashback","Identity verification + PPE workflow","Ezi AI assistant","Receipts, records, audit trails"],
+detail:["Member portal with Basic KYC, physical verification (PPE) workflow, transfer-deposit funding account and wallet","Rotational Ajo circles with guarantors, charges, payouts and completion certificates","Loan application, underwriting audit and manual Admin approval workflow","Airtime, data, education PINs, cable and electricity with exact cashback maths","Admin Command Center: revenue truth, supplier prices, member management, notifications","Ezi AI assistant for members and Admin, receipts with unique IDs, responsive PWA","Money rules locked on the database: unique record before every debit, exactly-once credit and delivery","Full cooperative identity: crest suite, 20 Admin-matched documents, ID card, certificate, social, signage and print — every file listed on the Cooperative branding page"],
+deliverables:["Cooperative brand pack — 104 items, 284 files","Member portal + Admin Command Center","Ajo, loans, bill payments, cashback","Identity verification + PPE workflow","Ezi AI assistant","Receipts, records, audit trails"],
 stack:"React · TypeScript · Supabase/PostgreSQL · Edge Functions · Paystack · Vercel",
-link:"https://ojoro.site",linkLabel:"Open ojoro.site",caseStudy:"/work/orwin-cooperative",caseStudyLabel:"Read the case study"},
+link:"https://ojoro.site",linkLabel:"Open ojoro.site",caseStudy:"/work/orwin-cooperative",caseStudyLabel:"Read the case study — branding inside",downloads:COOP_DOWNLOADS,downloadLabel:"Download cooperative branding"},
+{id:"wallet",cat:"platform",status:"Active",
+title:"Orwin Wallet",meta:["Crypto wallet","Merchant API","wallet.rivug.store"],
+summary:"A self-custody crypto wallet with merchant payment API and its own approved identity: origami medallion logo judged in monochrome, real coin logos, passkey/PIN/password unlock, Emergency Lock, market charts, and transparent pricing — 20 USDC merchant activation, 0.8% merchant payments, 0.1% day-to-day sends capped at $5.",
+previewNote:"Screenshot preview of the actual wallet pages. Open wallet.rivug.store to use it.",
+slides:[
+S("assets/work/wallet/wallet-landing-phone.webp","Orwin Wallet landing page — phone screenshot"),
+S("assets/work/wallet/wallet-home-coins.webp","Orwin Wallet home with real coin logos — phone screenshot"),
+S("assets/work/wallet/wallet-send.webp","Orwin Wallet send flow, coin first — phone screenshot"),
+S("assets/work/wallet/wallet-merchant.webp","Orwin Wallet merchant dashboard — phone screenshot"),
+S("assets/work/wallet/wallet-logo-representations.webp","Orwin Wallet logo representations sheet","contain")],
+detail:["Self-custody: each user controls their own addresses; no general wallet holds customer money","Send coin-first with scan-to-fill address/network/amount; receive QR only; general and per-coin history","Merchant API: keys, invoices, unique watch-only addresses, signed webhooks, checkout, OpenAPI and examples","Pricing in plain figures: 20 USDC activation, 0.8% merchant fee, 0.1% day-to-day send fee with $5 cap","Strict security: encrypted vault, passkey/PIN/password, 25th-word passphrase warning flow, two-factor sensitive actions, Emergency Lock","Approved logo system proofed in monochrome, stamp, engraving, favicon and app-icon representations; downloadable logo pack","Gated roadmap: EVM chains, Solana, Bitcoin/Tron, dApp connect, swap/buy, audit and compliance"],
+deliverables:["Self-custody wallet","Merchant payment API","Checkout + webhooks","Pricing and treasury ledger design","Security and Emergency Lock","Logo system + downloadable pack","Multi-chain gated roadmap"],
+stack:"JavaScript · EVM signing · REST API · HMAC webhooks · Render",
+link:"https://wallet.rivug.store",linkLabel:"Open wallet.rivug.store",caseStudy:"/work/orwin-wallet",caseStudyLabel:"Read the wallet case study — branding inside",downloads:WALLET_DOWNLOADS,downloadLabel:"Download wallet branding"},
 {id:"portfolio",cat:"platform",status:"Active",
 title:"This Portfolio Website",meta:["Web","rivug.store"],
 summary:"The site you are reading: a fast, build-free static portfolio with real webpage screenshots, light and dark themes, and WhatsApp-only contact.",
@@ -60,16 +97,16 @@ stack:"HTML · CSS · JavaScript · Render Static Site",
 link:"https://rivug.store",linkLabel:"Open rivug.store"},
 {id:"brand",cat:"brand",status:"Finished",
 title:"Orwin Technology Limited Identity & Brand Pack",meta:["Brand system","Design"],
-summary:"The F1 Slash Ö identity: one ownable mark — the signature Ö dots, an emerald code-slash through two arcs — with logo variants, favicons, letterhead, cards, social, signage, T-shirt print files and editable DOCX templates. Previews are the actual logo files; download the real files below.",
+summary:"The F1 Slash Ö identity: one ownable mark — the signature Ö dots, an emerald code-slash through two arcs — carried through 86 items and 236 files: 18 logo variants, app icons, 13 documents, cards, social, signage, T-shirt print files, guidelines and 13 editable Word templates. Open the brand pack page to inspect and download every single file.",
 slides:[
-S("assets/downloads/orwin-technology-limited-primary-navy.svg","Primary logo file — actual SVG","contain"),
-S("assets/downloads/orwin-technology-limited-primary-white.svg","Primary logo on navy — actual SVG","contain dark-slide"),
-S("assets/downloads/orwin-technology-limited-stacked-navy.svg","Stacked logo file — actual SVG","contain"),
-S("assets/downloads/orwin-technology-limited-mark-navy.svg","Mark file — actual SVG","contain")],
-detail:["Brand strategy first: one mark, one idea; services sit in the descriptor line, not drawn into the logo","Logo system: primary, descriptor, stacked, mark-only and monochrome versions in SVG and PNG","Favicon and app-icon set, letterhead, business cards, invoice, social banners and signage","Editable DOCX templates: letterhead, invoice, quotation, receipt, proposal, authorisation, board resolution, company profile, service agreement, NDA, project brief, handover note, support request","T-shirt front, back, sleeve and left-chest print files for navy and white shirts, with print specifications","Brand guidelines: colours, typography, voice, clear space, minimum sizes, do and don't"],
-deliverables:["Logo system (SVG + PNG)","Favicon + app icons","Letterhead, invoice, cards, signage","Social banners and posts","T-shirt print files + spec","DOCX templates","Brand guidelines + sheet PDF"],
+S("assets/brand-pack/files/01-logo/orwin-technology-limited-primary-navy.svg","Primary logo file — actual SVG","contain"),
+S("assets/brand-pack/files/01-logo/orwin-technology-limited-primary-white.svg","Primary logo on navy — actual SVG","contain dark-slide"),
+S("assets/brand-pack/files/01-logo/orwin-technology-limited-stacked-navy.svg","Stacked logo file — actual SVG","contain"),
+S("assets/brand-pack/files/01-logo/orwin-technology-limited-mark-navy.svg","Mark file — actual SVG","contain")],
+detail:["Brand strategy first: one mark, one idea; services sit in the descriptor line, not drawn into the logo","Logo system: 18 variants — primary, stacked and mark-only in colour, transparent and monochrome, SVG and PNG","Favicon and app-icon set, 13 documents including the standardised letterhead and 9-page Master Services Agreement, business and ID cards, certificate, social set and signage","Editable DOCX templates: letterhead, invoice, quotation, receipt, proposal, authorisation, board resolution, company profile, service agreement, NDA, project brief, handover note, support request","T-shirt front, back, sleeve and left-chest print files for navy and white shirts, with print specifications","Brand guidelines and colour-and-type sheet: colours, typography, voice, clear space, minimum sizes, do and don't — plus a 53-page brand book binding the whole pack into one PDF"],
+deliverables:["18 logo variants (SVG + PNG)","Favicon + app icons","13 documents (PDF/PNG/SVG)","Cards, ID, certificate","Social + signage + flyers","T-shirt print files + spec","13 Word templates","Guidelines + 53-page brand book"],
 stack:"Brand strategy · SVG identity · Print & document systems",
-downloads:BRAND_DOWNLOADS,downloadLabel:"Download the brand pack files"},
+caseStudy:"/brand-pack",caseStudyLabel:"Open the full brand pack — every file",downloads:BRAND_DOWNLOADS,downloadLabel:"Download brand pack files"},
 {id:"sentinel",cat:"prototype",status:"Prototype",
 title:"Sentinel Anti-Theft Module",meta:["Prototype","Phase 0"],
 summary:"A trackable sentinel module concept for lawful device tracking and lock — Phase 0 software proof and a two-phone Android test build, designed before any own-phone hardware. Diagrams below are labelled prototype; no fake device photo.",
@@ -115,7 +152,7 @@ function projectHTML(p){
       <h4>${esc(p.downloadLabel||"Downloads")}</h4>
       <ul>${p.downloads.map(d=>`<li><a href="${esc(d.href)}" download>${esc(d.label)}</a></li>`).join("")}</ul>
     </div>`:"";
-  const link=p.link?`<p class="project-links"><a class="btn btn-solid" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.linkLabel)} <span aria-hidden="true">↗</span></a>${p.caseStudy?` <a class="btn btn-ghost" href="${esc(p.caseStudy)}">${esc(p.caseStudyLabel)} <span aria-hidden="true">→</span></a>`:""}</p>`:"";
+  const link=(p.link||p.caseStudy)?`<p class="project-links">${p.link?`<a class="btn btn-solid" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.linkLabel)} <span aria-hidden="true">↗</span></a>`:""}${p.caseStudy?` <a class="btn ${p.link?"btn-ghost":"btn-solid"}" href="${esc(p.caseStudy)}">${esc(p.caseStudyLabel)} <span aria-hidden="true">→</span></a>`:""}</p>`:"";
   return `<article class="project" data-cat="${esc(p.cat)}" id="project-${esc(p.id)}">
     <h3 style="margin:0">
       <button class="project-head" type="button" aria-expanded="false" aria-controls="panel-${esc(p.id)}" id="head-${esc(p.id)}">

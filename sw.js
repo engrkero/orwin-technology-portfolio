@@ -5,8 +5,9 @@
  *    then to /offline.html. Fresh HTML always wins when online.
  *  - /assets/* (fonts, images, icons): cache-first.
  *  - Root CSS/JS: stale-while-revalidate (instant, then refreshed).
- *  - Downloads (/assets/downloads/*): network only — never cached
- *    (large files, and a regenerated brand pack must never be stale).
+ *  - Downloads (/assets/downloads/* and /assets/brand-pack/files/*):
+ *    network only — never cached (large files, and a regenerated
+ *    brand pack must never be stale). Thumbnails may cache.
  * Bump CACHE_VERSION whenever the precache list changes; old caches
  * are deleted on activate.
  */
@@ -73,7 +74,9 @@ self.addEventListener("message", function (event) {
 });
 
 function isDownload(pathname) {
-  return pathname.indexOf("/assets/downloads/") === 0;
+  return pathname.indexOf("/assets/downloads/") === 0 ||
+    pathname.indexOf("/assets/brand-pack/files/") === 0 ||
+    pathname.indexOf("/assets/cooperative-brand-pack/files/") === 0;
 }
 
 function networkFirstNavigation(event) {
