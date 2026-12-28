@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" width="1240" height="1754">
+<rect width="1240" height="1754" fill="#FFFFFF"/>
+<rect x="0" y="0" width="843" height="14" rx="0" fill="#0B172A"/>
+<rect x="843" y="0" width="273" height="14" rx="0" fill="#C8A24A"/>
+<rect x="1116" y="0" width="124" height="14" rx="0" fill="#00B67A"/>
+<g opacity="0.05"><g transform="translate(421.5,678.5) scale(3.3083)"><rect x="3" y="3" width="114" height="114" rx="26" fill="#060D1C"/><rect x="9" y="9" width="102" height="102" rx="20" fill="none" stroke="#C8A24A" stroke-width="2" stroke-opacity="0.85"/><circle cx="46" cy="28" r="6.5" fill="#00B67A"/><circle cx="74" cy="28" r="6.5" fill="#3B82F6"/><ellipse cx="60" cy="69" rx="25" ry="29" fill="none" stroke="#FFFFFF" stroke-width="11"/></g></g>
+<g transform="translate(76.0,40.0) scale(0.8000)"><rect x="3" y="3" width="114" height="114" rx="26" fill="#060D1C"/><rect x="9" y="9" width="102" height="102" rx="20" fill="none" stroke="#C8A24A" stroke-width="2" stroke-opacity="0.85"/><circle cx="46" cy="28" r="6.5" fill="#00B67A"/><circle cx="74" cy="28" r="6.5" fill="#3B82F6"/><ellipse cx="60" cy="69" rx="25" ry="29" fill="none" stroke="#FFFFFF" stroke-width="11"/></g>
+<text x="192" y="62" font-family="Liberation Sans,Arial,sans-serif" font-size="22" font-weight="700" fill="#0B172A" text-anchor="start">ÖRWIN MULTIPURPOSE COOPERATIVE SOCIETY LTD</text>
+<text x="192" y="98" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Technical Partner: Kero Graphics Studio Code • CAC BN 8007907</text>
+<text x="192" y="126" font-family="Liberation Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#0B172A" text-anchor="start">MEMBERSHIP APPLICATION FORM  |  REF: #ORW-________</text>
+<line x1="792" y1="40" x2="792" y2="140" stroke="#CBD5E1" stroke-width="2"/>
+<text x="812" y="53" font-family="Liberation Sans,Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">IPPA Main Campus, UNICAL, Calabar, Cross River State</text>
+<text x="812" y="84" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#0B172A" text-anchor="start">+234 901 518 3471</text>
+<text x="812" y="109" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" fill="#475569" text-anchor="start">support@orwin.africa</text>
+<text x="812" y="131" font-family="Liberation Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#C8A24A" text-anchor="start">Live portal: ojoro.site • Verify: orwin.africa/verify</text>
+<rect x="76" y="152" width="1088" height="4" rx="0" fill="#0B172A"/>
+<rect x="76" y="159" width="1088" height="2" rx="0" fill="#C8A24A"/>
+<text x="76" y="207" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#0B172A" text-anchor="start">Membership Application Form</text>
+<text x="76" y="258" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="400" fill="#1E293B" text-anchor="start">COOPERATIVE MEMBER AGREEMENT — application. Use this form to apply to join Örwin</text>
+<text x="76" y="293" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="400" fill="#1E293B" text-anchor="start">Multipurpose Cooperative Society LTD. Fill every section in clear writing. Identity details are checked</text>
+<text x="76" y="328" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="400" fill="#1E293B" text-anchor="start">through NIMC verification before full membership is approved.</text>
+<rect x="76" y="361" width="6" height="30" rx="0" fill="#00B67A"/>
+<text x="96" y="381" font-family="Liberation Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#0B172A" text-anchor="start">1. Personal details</text>
+<text x="76" y="423" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Surname</text>
+<line x1="76" y1="459" x2="420" y2="459" stroke="#CBD5E1" stroke-width="2"/>
+<text x="448" y="423" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">First name</text>
+<line x1="448" y1="459" x2="792" y2="459" stroke="#CBD5E1" stroke-width="2"/>
+<text x="820" y="423" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Other name</text>
+<line x1="820" y1="459" x2="1164" y2="459" stroke="#CBD5E1" stroke-width="2"/>
+<text x="76" y="495" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Date of birth (DD/MM/YYYY)</text>
+<line x1="76" y1="531" x2="420" y2="531" stroke="#CBD5E1" stroke-width="2"/>
+<text x="448" y="495" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Gender</text>
+<line x1="448" y1="531" x2="792" y2="531" stroke="#CBD5E1" stroke-width="2"/>
+<text x="820" y="495" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Marital status</text>
+<line x1="820" y1="531" x2="1164" y2="531" stroke="#CBD5E1" stroke-width="2"/>
+<text x="76" y="567" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Phone number (WhatsApp)</text>
+<line x1="76" y1="603" x2="606" y2="603" stroke="#CBD5E1" stroke-width="2"/>
+<text x="634" y="567" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Email address</text>
+<line x1="634" y1="603" x2="1164" y2="603" stroke="#CBD5E1" stroke-width="2"/>
+<text x="76" y="639" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Residential address</text>
+<line x1="76" y1="675" x2="1164" y2="675" stroke="#CBD5E1" stroke-width="2"/>
+<text x="76" y="711" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Town / City</text>
+<line x1="76" y1="747" x2="606" y2="747" stroke="#CBD5E1" stroke-width="2"/>
+<text x="634" y="711" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">State</text>
+<line x1="634" y1="747" x2="1164" y2="747" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="76" y="783" width="6" height="30" rx="0" fill="#00B67A"/>
+<text x="96" y="803" font-family="Liberation Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#0B172A" text-anchor="start">2. Identity</text>
+<text x="76" y="845" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">NIN (11 digits)</text>
+<line x1="76" y1="881" x2="606" y2="881" stroke="#CBD5E1" stroke-width="2"/>
+<text x="634" y="845" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">BVN (last 4 digits only on paper)</text>
+<line x1="634" y1="881" x2="1164" y2="881" stroke="#CBD5E1" stroke-width="2"/>
+<text x="76" y="917" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Occupation / Business</text>
+<line x1="76" y1="953" x2="606" y2="953" stroke="#CBD5E1" stroke-width="2"/>
+<text x="634" y="917" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Employer or business name</text>
+<line x1="634" y1="953" x2="1164" y2="953" stroke="#CBD5E1" stroke-width="2"/>
+<text x="76" y="989" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Work / business address</text>
+<line x1="76" y1="1025" x2="1164" y2="1025" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="76" y="1061" width="6" height="30" rx="0" fill="#00B67A"/>
+<text x="96" y="1081" font-family="Liberation Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#0B172A" text-anchor="start">3. Next of kin</text>
+<text x="76" y="1123" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Full name</text>
+<line x1="76" y1="1159" x2="606" y2="1159" stroke="#CBD5E1" stroke-width="2"/>
+<text x="634" y="1123" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Relationship</text>
+<line x1="634" y1="1159" x2="1164" y2="1159" stroke="#CBD5E1" stroke-width="2"/>
+<text x="76" y="1195" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Phone number</text>
+<line x1="76" y1="1231" x2="606" y2="1231" stroke="#CBD5E1" stroke-width="2"/>
+<text x="634" y="1195" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Address</text>
+<line x1="634" y1="1231" x2="1164" y2="1231" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="76" y="1267" width="6" height="30" rx="0" fill="#00B67A"/>
+<text x="96" y="1287" font-family="Liberation Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#0B172A" text-anchor="start">4. Membership choices</text>
+<rect x="78" y="1317" width="22" height="22" rx="4" fill="none" stroke="#0B172A" stroke-width="2"/>
+<text x="120" y="1332" font-family="Liberation Sans,Arial,sans-serif" font-size="23" font-weight="400" fill="#1E293B" text-anchor="start">I want to join an Ajo savings circle.</text>
+<rect x="78" y="1356" width="22" height="22" rx="4" fill="none" stroke="#0B172A" stroke-width="2"/>
+<text x="120" y="1371" font-family="Liberation Sans,Arial,sans-serif" font-size="23" font-weight="400" fill="#1E293B" text-anchor="start">I am interested in cooperative loans in future (separate application and manual approval apply).</text>
+<rect x="78" y="1395" width="22" height="22" rx="4" fill="none" stroke="#0B172A" stroke-width="2"/>
+<text x="120" y="1410" font-family="Liberation Sans,Arial,sans-serif" font-size="23" font-weight="400" fill="#1E293B" text-anchor="start">I want everyday services such as airtime, data and bill payments.</text>
+<text x="76" y="1452" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Preferred Ajo amount (₦)</text>
+<line x1="76" y1="1488" x2="606" y2="1488" stroke="#CBD5E1" stroke-width="2"/>
+<text x="634" y="1452" font-family="Liberation Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#475569" text-anchor="start">Preferred cycle (daily / weekly / monthly)</text>
+<line x1="634" y1="1488" x2="1164" y2="1488" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="76" y="1524" width="6" height="30" rx="0" fill="#00B67A"/>
+<text x="96" y="1544" font-family="Liberation Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#0B172A" text-anchor="start">5. Declaration</text>
+<text x="76" y="1590" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="400" fill="#1E293B" text-anchor="start">I confirm that the information on this form is true. I understand that membership is approved only after</text>
+<rect x="76" y="1662" width="1088" height="3" rx="0" fill="#0B172A"/>
+<rect x="76" y="1668" width="1088" height="2" rx="0" fill="#C8A24A"/>
+<text x="76" y="1695" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="400" fill="#475569" text-anchor="start">Örwin Multipurpose Cooperative Society LTD • Verify: https://orwin.africa/verify</text>
+<text x="1164" y="1695" font-family="Liberation Sans,Arial,sans-serif" font-size="18" font-weight="700" fill="#475569" text-anchor="end">Page 1 of 2</text>
+<text x="76" y="1720" font-family="Liberation Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#475569" text-anchor="start">IPPA Main Campus, UNICAL, Calabar, Cross River State  •  +234 901 518 3471</text>
+</svg>
