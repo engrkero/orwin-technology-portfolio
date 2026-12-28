@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<ellipse cx="500" cy="575" rx="478" ry="158" fill="none" stroke="#0A0A0C" stroke-width="46" transform="rotate(-24 500 575)"/>
+<polygon points="800.3,699.4 624.4,875.3 581.1,770.9 695.9,656.1" fill="#0A0A0C"/>
+<polygon points="624.4,875.3 375.6,875.3 418.9,770.9 581.1,770.9" fill="#0A0A0C"/>
+<polygon points="375.6,875.3 199.7,699.4 304.1,656.1 418.9,770.9" fill="#0A0A0C"/>
+<polygon points="199.7,699.4 199.7,450.6 304.1,493.9 304.1,656.1" fill="#0A0A0C"/>
+<polygon points="199.7,450.6 375.6,274.7 418.9,379.1 304.1,493.9" fill="#0A0A0C"/>
+<polygon points="375.6,274.7 624.4,274.7 581.1,379.1 418.9,379.1" fill="#0A0A0C"/>
+<polygon points="624.4,274.7 800.3,450.6 695.9,493.9 581.1,379.1" fill="#0A0A0C"/>
+<polygon points="800.3,450.6 800.3,699.4 695.9,656.1 695.9,493.9" fill="#0A0A0C"/>
+<polygon points="695.9,656.1 581.1,770.9 418.9,770.9 304.1,656.1 304.1,493.9 418.9,379.1 581.1,379.1 695.9,493.9" fill="none"/>
+<circle cx="500" cy="575" r="148" fill="#0A0A0C"/>
+<circle cx="500" cy="537" r="54" fill="#FFFFFF"/>
+<polygon points="470,577 530,577 552,667 448,667" fill="#FFFFFF"/>
+<circle cx="415" cy="150" r="58" fill="#0A0A0C"/>
+<circle cx="585" cy="150" r="58" fill="#0A0A0C"/>
+</svg>
